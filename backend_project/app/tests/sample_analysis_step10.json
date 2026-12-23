@@ -1,0 +1,215 @@
+{
+  "project_id": "proj_test_777",
+  "title": "Plant Leaf Disease Detection",
+  "domain": "Computer Vision",
+  "detected_domain": "Computer Vision",
+  "domain_source": "Automated Taxonomy",
+  "description": "Build a computer vision system to detect plant diseases from leaf images.",
+  "analysis": {
+    "project_title": "Plant Leaf Disease Detection",
+    "domain": "Computer Vision",
+    "feasibility_score": 88,
+    "project_summary": "Deep learning system for early agricultural blight identification.",
+    "innovation_highlights": [
+      "Self-supervised leaf attention",
+      "Lightweight edge deployment"
+    ],
+    "final_recommendation": "High academic and practical feasibility. Proceed with transfer learning.",
+    "risk_analysis": [
+      "Lighting variability in outdoor field conditions"
+    ]
+  },
+  "papers": [
+    {
+      "id": "openalex_w12345",
+      "title": "Deep Learning for Plant Disease Detection: A Survey",
+      "authors": "Smith et al.",
+      "year": "2023",
+      "domain": "Computer Vision",
+      "url": "https://openalex.org/w12345",
+      "summary": "Benchmarking CNN and Vision Transformer architectures on crop datasets."
+    }
+  ],
+  "datasets": [
+    {
+      "id": "ds_leaf_99",
+      "name": "PlantVillage Benchmark Dataset",
+      "domain": "Computer Vision",
+      "task": "Image Classification",
+      "source": "https://example.org/plantvillage",
+      "description": "54,306 images of healthy and diseased plant leaves across 38 classes."
+    }
+  ],
+  "algorithms": [
+    {
+      "id": "algo_resnet50",
+      "name": "ResNet-50",
+      "category": "Deep Learning",
+      "complexity": "Medium",
+      "problem_types": "Image Classification",
+      "source": "knowledge_base"
+    }
+  ],
+  "technologies": [
+    {
+      "name": "PyTorch",
+      "category": "Deep Learning Framework",
+      "purpose": "Model training and inference",
+      "reason": "De-facto ecosystem standard for computer vision.",
+      "relationship_to_algorithm": "Implements ResNet layers.",
+      "source": "implementation_reasoning"
+    },
+    {
+      "name": "FastAPI",
+      "category": "API Framework",
+      "purpose": "Inference endpoint",
+      "reason": "Asynchronous REST endpoint handling.",
+      "source": "implementation_reasoning"
+    }
+  ],
+  "complexity": {
+    "score": 60.2,
+    "level": "High",
+    "estimated_effort": {
+      "min_hours": 120,
+      "max_hours": 220,
+      "unit": "hours",
+      "estimated_weeks": "7-11 weeks (part-time, ~15-20 hrs/week)"
+    },
+    "factors": [
+      {
+        "factor": "Algorithm Complexity",
+        "score": 83.0,
+        "weight": 0.25,
+        "reason": "Convolutional feature extraction adds training overhead."
+      },
+      {
+        "factor": "Data Complexity",
+        "score": 70.0,
+        "weight": 0.2,
+        "reason": "Image dataset requires spatial resizing and augmentations."
+      }
+    ],
+    "key_challenges": [
+      "Outdoor lighting variability",
+      "Class imbalance in blight categories"
+    ],
+    "assumptions": [
+      "GPU acceleration available",
+      "Dataset available in RGB format"
+    ],
+    "limitations": [
+      "Inference latency on ultra-low-power edge devices is unknown"
+    ]
+  },
+  "roadmap": {
+    "project_title": "Plant Leaf Disease Detection",
+    "project_goal": "Deliver a validated Computer Vision solution for plant disease detection.",
+    "domain": "Computer Vision",
+    "total_estimated_duration": "7-11 weeks (part-time, ~15-20 hrs/week)",
+    "total_estimated_hours": {
+      "min": 120,
+      "max": 220
+    },
+    "source": "deterministic_fallback",
+    "phases": [
+      {
+        "phase_id": "phase_1",
+        "phase": 1,
+        "name": "Problem Formulation & Literature Review",
+        "objective": "Establish research baselines and benchmark targets.",
+        "duration": "Weeks 1-2 (20-35 hours)",
+        "duration_hours": {
+          "min": 20,
+          "max": 35
+        },
+        "tasks": [
+          "Review OpenAlex papers",
+          "Set up Git environment"
+        ],
+        "deliverables": [
+          "Project charter",
+          "Literature summary"
+        ],
+        "dependencies": [],
+        "validation": [
+          "Stakeholder metric sign-off"
+        ],
+        "milestone": "M1: Project Charter Established"
+      },
+      {
+        "phase_id": "phase_2",
+        "phase": 2,
+        "name": "Image Ingestion & Augmentation",
+        "objective": "Clean and augment leaf photographs.",
+        "duration": "Weeks 3-5 (35-60 hours)",
+        "duration_hours": {
+          "min": 35,
+          "max": 60
+        },
+        "tasks": [
+          "Download PlantVillage",
+          "Apply Albumentations transforms"
+        ],
+        "deliverables": [
+          "Normalized image dataset"
+        ],
+        "dependencies": [
+          "phase_1"
+        ],
+        "validation": [
+          "Class balance verification"
+        ],
+        "milestone": "M2: Data Pipeline Validated"
+      }
+    ],
+    "milestones": [
+      {
+        "milestone_id": "m1",
+        "name": "Charter Established",
+        "target_phase": "phase_1",
+        "criteria": "Sign-off"
+      }
+    ],
+    "deliverables": [
+      "Project charter",
+      "Literature summary",
+      "Normalized image dataset"
+    ],
+    "dependencies": [
+      {
+        "from_phase": "phase_1",
+        "to_phase": "phase_2",
+        "reason": "Data needs problem scope."
+      }
+    ],
+    "validation_strategy": [
+      "Test split isolation",
+      "Cross-entropy loss convergence"
+    ],
+    "risks": [
+      {
+        "risk": "Class imbalance in rare disease classes",
+        "phase": "phase_2",
+        "mitigation": "Apply SMOTE or weighted loss"
+      }
+    ],
+    "evidence": {
+      "domain": "Computer Vision",
+      "papers": [
+        "openalex_w12345"
+      ],
+      "datasets": [
+        "ds_leaf_99"
+      ],
+      "algorithms": [
+        "algo_resnet50"
+      ],
+      "similar_projects": [
+        "project_001"
+      ],
+      "complexity_score": 60.2,
+      "complexity_level": "High"
+    }
+  }
+}

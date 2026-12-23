@@ -1,0 +1,62 @@
+{
+  "source": "OpenAlex",
+  "topics": [
+    "machine learning",
+    "deep learning",
+    "natural language processing",
+    "computer vision",
+    "artificial intelligence",
+    "generative artificial intelligence",
+    "large language models",
+    "retrieval augmented generation",
+    "explainable artificial intelligence",
+    "artificial intelligence healthcare"
+  ],
+  "papers_requested_per_topic": 50,
+  "total_raw_records": 500,
+  "duplicate_records_removed": 22,
+  "total_unique_papers": 478,
+  "topics_summary": {
+    "machine learning": {
+      "requested": 50,
+      "retrieved": 50
+    },
+    "deep learning": {
+      "requested": 50,
+      "retrieved": 50
+    },
+    "natural language processing": {
+      "requested": 50,
+      "retrieved": 50
+    },
+    "computer vision": {
+      "requested": 50,
+      "retrieved": 50
+    },
+    "artificial intelligence": {
+      "requested": 50,
+      "retrieved": 50
+    },
+    "generative artificial intelligence": {
+      "requested": 50,
+      "retrieved": 50
+    },
+    "large language models": {
+      "requested": 50,
+      "retrieved": 50
+    },
+    "retrieval augmented generation": {
+      "requested": 50,
+      "retrieved": 50
+    },
+    "explainable artificial intelligence": {
+      "requested": 50,
+      "retrieved": 50
+    },
+    "artificial intelligence healthcare": {
+      "requested": 50,
+      "retrieved": 50
+    }
+  },
+  "output_file": "data\\papers.json"
+}

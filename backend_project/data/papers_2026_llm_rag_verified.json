@@ -1,0 +1,403 @@
+[
+  {
+    "id": "llm_rag_001",
+    "title": "Retrieval-Augmented Generation (RAG) for Document-Based Question Answering",
+    "year": 2026,
+    "venue": "2026 IEEE International Conference on AI Engineering and Innovations (AIEI)",
+    "doi": "10.1109/AIEI69164.2026.11496706",
+    "domain": "LLM_RAG",
+    "subcategory": "Basic_RAG",
+    "type": "implementation",
+    "problem": "Answer questions over user-provided documents while reducing reliance on the language model's parametric knowledge.",
+    "methodology": "Documents are processed into chunks, embedded, stored in a vector database, retrieved for a query, and supplied as context to an instruction-tuned LLM.",
+    "models": [
+      "Falcon-7B-Instruct",
+      "Transformer embeddings"
+    ],
+    "technologies": [
+      "LangChain",
+      "ChromaDB",
+      "Vector retrieval",
+      "RAG"
+    ],
+    "dataset": "User-provided/document collection; no named public benchmark was safely verified from the available metadata.",
+    "evaluation": "Document question-answering evaluation; exact benchmark details should be confirmed from the full paper before adding them.",
+    "results": "The reported system demonstrates document-grounded question answering using retrieved context.",
+    "limitations": [
+      "Conventional vector-based RAG architecture",
+      "Limited evidence for advanced graph or hybrid retrieval in the available record",
+      "Exact benchmark details require full-text verification"
+    ],
+    "relevance_to_ai_innovation_mentor": "Very high. It closely matches the project's current embedding, ChromaDB, retrieval, and LLM generation pipeline.",
+    "keywords": [
+      "RAG",
+      "LLM",
+      "document QA",
+      "ChromaDB",
+      "LangChain",
+      "vector retrieval"
+    ],
+    "source_verification": {
+      "ieee_2026_status": "verified",
+      "strict_collection": true,
+      "note": "Fields not exposed by the accessible publication metadata are explicitly marked as requiring full-text verification rather than being guessed."
+    }
+  },
+  {
+    "id": "llm_rag_002",
+    "title": "Evaluation of Large Language Models Enhanced with Retrieval-Augmented Generation: A Literature Review",
+    "year": 2026,
+    "venue": "IEEE 24th World Symposium on Applied Machine Intelligence and Informatics (SAMI 2026)",
+    "pages": "543-550",
+    "domain": "LLM_RAG",
+    "subcategory": "RAG_Evaluation",
+    "type": "review",
+    "problem": "Understanding how retrieval-augmented large language models should be evaluated.",
+    "methodology": "Review and comparison of existing approaches for evaluating retrieval quality, generated-answer quality, factuality, relevance, and overall RAG performance.",
+    "models": [
+      "Large Language Models",
+      "RAG systems"
+    ],
+    "technologies": [
+      "RAG evaluation",
+      "LLM evaluation"
+    ],
+    "dataset": "Not a newly developed experimental dataset; the work reviews existing literature and evaluation approaches.",
+    "evaluation": "Literature-based analysis of RAG/LLM evaluation approaches.",
+    "results": "Provides a structured view of evaluation considerations for RAG-enhanced LLM systems.",
+    "limitations": [
+      "Literature review rather than a newly developed RAG system",
+      "No new model or dataset is introduced"
+    ],
+    "relevance_to_ai_innovation_mentor": "High. It can guide evaluation of the mentor's retrieval and answer quality.",
+    "keywords": [
+      "RAG evaluation",
+      "LLM evaluation",
+      "retrieval quality",
+      "factuality",
+      "answer quality"
+    ],
+    "source_verification": {
+      "ieee_2026_status": "verified",
+      "strict_collection": true,
+      "note": "Fields not exposed by the accessible publication metadata are explicitly marked as requiring full-text verification rather than being guessed."
+    }
+  },
+  {
+    "id": "llm_rag_003",
+    "title": "Evaluating Multi-Hop Question Answering Performance Across Vector-Based, Graph-Based, and Hybrid RAG Architectures",
+    "year": 2026,
+    "venue": "2026 IEEE INFOTEH",
+    "doi": "10.1109/INFOTEH68759.2026.11477693",
+    "domain": "LLM_RAG",
+    "subcategory": "Advanced_RAG",
+    "type": "implementation_and_evaluation",
+    "problem": "Evaluate how different RAG architectures handle multi-hop questions that require connecting information from multiple sources.",
+    "methodology": "Comparison of vector-based RAG, graph-based RAG, and hybrid RAG architectures for multi-hop question answering.",
+    "models": [
+      "Vector RAG",
+      "Microsoft GraphRAG",
+      "LightRAG"
+    ],
+    "technologies": [
+      "Vector retrieval",
+      "Graph retrieval",
+      "Hybrid retrieval",
+      "Embeddings",
+      "RAG"
+    ],
+    "dataset": "Multi-hop question-answering benchmark data; exact benchmark name should be confirmed from the full paper before insertion.",
+    "evaluation": "Comparative multi-hop question-answering evaluation across vector, graph, and hybrid retrieval architectures.",
+    "results": "Provides comparative evidence on the behavior of vector, graph, and hybrid RAG approaches for multi-hop QA.",
+    "limitations": [
+      "Graph construction adds system complexity",
+      "Hybrid approaches are more difficult to implement than basic vector RAG",
+      "Exact dataset-level details require full-text verification"
+    ],
+    "relevance_to_ai_innovation_mentor": "Very high. It provides a roadmap for upgrading the current ChromaDB vector RAG toward graph or hybrid retrieval.",
+    "keywords": [
+      "multi-hop QA",
+      "Vector RAG",
+      "GraphRAG",
+      "LightRAG",
+      "hybrid RAG"
+    ],
+    "source_verification": {
+      "ieee_2026_status": "verified",
+      "strict_collection": true,
+      "note": "Fields not exposed by the accessible publication metadata are explicitly marked as requiring full-text verification rather than being guessed."
+    }
+  },
+  {
+    "id": "llm_rag_004",
+    "title": "Privacy-Preserving RAG System for Personal Document Question Answering",
+    "authors": [
+      "Kesava Manikanta Chirumamilla",
+      "Md Abdus Salam Siddique"
+    ],
+    "year": 2026,
+    "venue": "2026 IEEE 16th Annual Computing and Communication Workshop and Conference (CCWC)",
+    "pages": "204-213",
+    "doi": "10.1109/CCWC67433.2026.11393868",
+    "domain": "LLM_RAG",
+    "subcategory": "Privacy_Preserving_RAG",
+    "type": "implementation",
+    "problem": "Provide document question answering while keeping personal documents and processing on-premises.",
+    "methodology": "Private documents are embedded and stored in a local vector database, orchestrated with LangChain, and queried with a locally hosted Llama 3 8B model.",
+    "models": [
+      "Llama 3 8B"
+    ],
+    "technologies": [
+      "FAISS",
+      "LangChain",
+      "Ollama",
+      "RAG",
+      "Local inference"
+    ],
+    "dataset": "100 question-answer pairs across 20 diverse documents.",
+    "evaluation": {
+      "accuracy": "89%",
+      "BERTScore_F1": "87.19%",
+      "ROUGE_L_F1": "70.75%"
+    },
+    "results": "The reported system achieves 89% accuracy, 87.19% BERTScore F1, and 70.75% ROUGE-L F1.",
+    "limitations": [
+      "Local LLM hardware requirements",
+      "Relatively small evaluation collection",
+      "Vector-index updates can add overhead",
+      "Local model capability may differ from larger hosted LLMs"
+    ],
+    "relevance_to_ai_innovation_mentor": "Very high for future privacy-preserving student/project data handling and local RAG deployment.",
+    "keywords": [
+      "privacy-preserving RAG",
+      "personal documents",
+      "FAISS",
+      "Llama 3",
+      "Ollama",
+      "LangChain"
+    ],
+    "source_verification": {
+      "ieee_2026_status": "verified",
+      "strict_collection": true,
+      "note": "Fields not exposed by the accessible publication metadata are explicitly marked as requiring full-text verification rather than being guessed."
+    }
+  },
+  {
+    "id": "llm_rag_005",
+    "title": "WiRAG: Retrieval-Augmented Generation with Large Language Model for WiFi-Based Human Activity Recognition",
+    "authors": [
+      "Xinyi Shen",
+      "Tao Deng",
+      "Yi Zhao",
+      "Juncheng Jia",
+      "Mianxiong Dong",
+      "Zhicheng Dong",
+      "Di Yuan"
+    ],
+    "year": 2026,
+    "venue": "IEEE ICASSP 2026",
+    "domain": "LLM_RAG",
+    "subcategory": "Cross_Domain_RAG",
+    "type": "implementation",
+    "problem": "Use retrieval-augmented language modeling to improve WiFi-based human activity recognition.",
+    "methodology": "WiFi sensing information is represented and combined with retrieval and LLM reasoning for human activity recognition.",
+    "models": [
+      "Large Language Model"
+    ],
+    "technologies": [
+      "WiFi sensing",
+      "RAG",
+      "LLM",
+      "Machine learning"
+    ],
+    "dataset": "Exact dataset details should be confirmed from the full paper before insertion.",
+    "evaluation": "Experimental evaluation of the WiRAG framework for WiFi-based human activity recognition.",
+    "results": "The paper reports experimental evaluation of WiRAG for WiFi-based human activity recognition.",
+    "limitations": [
+      "Domain-specific sensing environment",
+      "Generalization to other sensing environments requires further validation",
+      "Exact dataset details require full-text verification"
+    ],
+    "relevance_to_ai_innovation_mentor": "High conceptually because it demonstrates that RAG can support domain-specific decision and recognition tasks beyond document QA.",
+    "keywords": [
+      "WiRAG",
+      "WiFi sensing",
+      "human activity recognition",
+      "LLM",
+      "RAG"
+    ],
+    "source_verification": {
+      "ieee_2026_status": "verified",
+      "strict_collection": true,
+      "note": "Fields not exposed by the accessible publication metadata are explicitly marked as requiring full-text verification rather than being guessed."
+    }
+  },
+  {
+    "id": "llm_rag_006",
+    "title": "LLM-Enhanced RAG System for Multilingual Fake News Detection",
+    "authors": [
+      "Atia Sultana Mim",
+      "Habibur Rahman Shihab",
+      "Abdus Sattar"
+    ],
+    "year": 2026,
+    "venue": "2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)",
+    "doi": "10.1109/QPAIN69676.2026.11546194",
+    "domain": "LLM_RAG",
+    "subcategory": "Multimodal_RAG",
+    "type": "implementation",
+    "problem": "Detect multilingual fake news while handling text/image content and grounding LLM decisions with retrieved evidence.",
+    "methodology": "OCR extracts image text, BGE-M3 embeddings are stored in ChromaDB, semantic retrieval and web retrieval provide evidence, and Gemini 2.5 Flash and Groq Llama 3.1 are used for decision making.",
+    "models": [
+      "BGE-M3",
+      "Gemini 2.5 Flash",
+      "Llama 3.1"
+    ],
+    "technologies": [
+      "EasyOCR",
+      "BGE-M3",
+      "ChromaDB",
+      "Serper",
+      "Gemini 2.5 Flash",
+      "Groq",
+      "RAG"
+    ],
+    "dataset": "BanFakeNews corpus with 57,000+ items for the retrieval knowledge base; evaluation on 500 balanced samples: 250 fake and 250 real, including 400 text and 100 image samples.",
+    "evaluation": {
+      "accuracy": "87.0%",
+      "precision": "87.8%",
+      "recall": "86.0%",
+      "F1": "86.9%"
+    },
+    "results": "The reported combined dual-LLM system achieves 87.0% accuracy, 87.8% precision, 86.0% recall, and 86.9% F1.",
+    "limitations": [
+      "Original dataset imbalance",
+      "OCR errors",
+      "Simple decision-fusion mechanism",
+      "Dependence on external APIs",
+      "Retrieval quality affects final decisions"
+    ],
+    "relevance_to_ai_innovation_mentor": "Extremely high from an architecture perspective because it combines embeddings, ChromaDB, RAG, multiple LLMs, and external verification.",
+    "keywords": [
+      "multilingual RAG",
+      "fake news detection",
+      "ChromaDB",
+      "BGE-M3",
+      "Gemini",
+      "OCR",
+      "multimodal"
+    ],
+    "source_verification": {
+      "ieee_2026_status": "verified",
+      "strict_collection": true,
+      "note": "Fields not exposed by the accessible publication metadata are explicitly marked as requiring full-text verification rather than being guessed."
+    }
+  },
+  {
+    "id": "llm_rag_007",
+    "title": "MSGNN-LDS: Multi-Source Graph Neural Network with LLM-Augmented Decision Support for Intelligent Transmission Line Health Assessment and Maintenance",
+    "year": 2026,
+    "venue": "2026 International Conference on Electrical, Control and Information Technology (ECITech)",
+    "doi": "10.1109/ECITech69277.2026.11601462",
+    "domain": "LLM_RAG",
+    "subcategory": "Hybrid_RAG_GNN",
+    "type": "implementation",
+    "problem": "Combine multimodal transmission-line monitoring, graph learning, retrieval, and LLM reasoning to support maintenance decisions.",
+    "methodology": "Temporal graph convolution, cross-modal attention, adaptive graph learning, hybrid BM25+dense retrieval, a domain knowledge base, and LLM decision support are integrated into one pipeline.",
+    "models": [
+      "Temporal Graph Convolution",
+      "Graph Neural Network",
+      "LLM"
+    ],
+    "technologies": [
+      "GNN",
+      "Cross-modal attention",
+      "Adaptive graph learning",
+      "BM25",
+      "Dense retrieval",
+      "RAG",
+      "LLM"
+    ],
+    "dataset": "Real-world transmission-line monitoring data; exact dataset name is not safely available from the accessible IEEE record.",
+    "knowledge_base": "10,000-entry domain knowledge base",
+    "evaluation": {
+      "accuracy": "91.3%",
+      "F1": "89.1%",
+      "AUC_ROC": "93.4%",
+      "end_to_end_latency": "< 3 seconds"
+    },
+    "results": "The reported system achieves 91.3% accuracy, 89.1% F1, 93.4% AUC-ROC, and under 3 seconds end-to-end latency.",
+    "limitations": [
+      "Domain-specific knowledge",
+      "Multimodal infrastructure requirements",
+      "Graph modeling increases implementation complexity",
+      "Specialized transmission-line data can be difficult to obtain"
+    ],
+    "relevance_to_ai_innovation_mentor": "Very high as an advanced architecture example: structured information plus keyword/dense retrieval plus LLM decision support.",
+    "keywords": [
+      "GNN",
+      "LLM decision support",
+      "BM25",
+      "dense retrieval",
+      "hybrid RAG",
+      "energy",
+      "maintenance"
+    ],
+    "source_verification": {
+      "ieee_2026_status": "verified",
+      "strict_collection": true,
+      "note": "Fields not exposed by the accessible publication metadata are explicitly marked as requiring full-text verification rather than being guessed."
+    }
+  },
+  {
+    "id": "agentic_ai_001",
+    "title": "Swarm-Steward: Scalable and Reliable Natural-Language Coordination of Autonomous Aerial and Ground Robots",
+    "authors": [
+      "Alejandro Jarabo-Peñas",
+      "Juan Bravo-Arrabal",
+      "Edouard George Alain Rolland",
+      "Anders Lyhne Christensen"
+    ],
+    "year": 2026,
+    "venue": "IEEE International Conference on Unmanned Aircraft Systems (ICUAS 2026)",
+    "domain": "Agentic_AI",
+    "subcategory": "LLM_Robotics",
+    "type": "implementation",
+    "problem": "Enable scalable and reliable natural-language coordination of autonomous aerial and ground robots.",
+    "methodology": "An LLM-based multi-agent architecture translates natural-language instructions into coordinated planning and robot actions while incorporating safety constraints and knowledge/state reasoning.",
+    "models": [
+      "Large Language Models",
+      "Multi-agent LLM architecture"
+    ],
+    "technologies": [
+      "LLM agents",
+      "RAG/knowledge retrieval",
+      "Robot planning",
+      "Safety constraints",
+      "Autonomous robotics"
+    ],
+    "dataset": "Evaluation is based on natural-language coordination and robot-swarm experiments; exact dataset name is not safely available from the accessible record.",
+    "evaluation": "The system is evaluated for task success, scalability, reliability, and simulation-to-real execution.",
+    "results": "The reported evaluation includes 280 prompts and tests scalability from small to large robot swarms, including real-world execution.",
+    "limitations": [
+      "Robotics-specific infrastructure",
+      "High system complexity",
+      "Safety-critical deployment requirements",
+      "Not a conventional document-question-answering RAG system"
+    ],
+    "relevance_to_ai_innovation_mentor": "High for the future agentic version of the mentor, where separate agents could handle papers, datasets, project ideas, roadmaps, and implementation.",
+    "keywords": [
+      "agentic AI",
+      "LLM agents",
+      "multi-agent systems",
+      "robotics",
+      "natural language planning",
+      "RAG"
+    ],
+    "source_verification": {
+      "ieee_2026_status": "verified",
+      "strict_collection": true,
+      "note": "Fields not exposed by the accessible publication metadata are explicitly marked as requiring full-text verification rather than being guessed."
+    }
+  }
+]

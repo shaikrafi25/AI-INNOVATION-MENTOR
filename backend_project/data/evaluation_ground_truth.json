@@ -1,0 +1,147 @@
+{
+  "evaluation_type": "ground_truth",
+  "version": "1.0",
+  "description": "Manually defined relevance ground truth for evaluating AI Innovation Mentor retrieval performance across six representative project domains.",
+  "k_values": [1, 3, 5],
+  "projects": [
+    {
+      "domain": "Computer Vision",
+      "title": "AI-Based Traffic Sign Recognition",
+      "description": "A computer vision system that detects and classifies traffic signs from road images using deep learning.",
+      "relevant_algorithms": [
+        "Convolutional Neural Network (CNN)",
+        "Transfer Learning",
+        "ResNet"
+      ],
+      "relevant_datasets": [
+        "GTSRB",
+        "Sayali9141/traffic_signal_images",
+        "Q-b1t/puzzlebot_traffic_signals",
+        "keremberke/german-traffic-sign-detection",
+        "EvanDu/Traffic_Sign_Recogntion_Database"
+      ],
+      "relevant_papers": [
+        "Robust-LaneNet: A Lightweight CNN Model for Autonomous Vehicle System in Adverse Visual Conditions",
+        "AWM-Fuse: Multi-Modality Image Fusion for Adverse Weather via Global and Local Text Perception",
+        "VOCAL: Visual Odometry via ContrAstive Learning",
+        "DMFusion: Degradation-Customized Mixture-of-Experts With Adaptive Discrimination for Multi-Modal Image Fusion"
+      ],
+      "relevant_similar_projects": [
+        "AI Traffic Sign Recognition"
+      ]
+    },
+    {
+      "domain": "Agriculture",
+      "title": "AI-Based Crop Disease Detection",
+      "description": "A computer vision system that detects and classifies crop diseases from leaf images using deep learning.",
+      "relevant_algorithms": [
+        "Convolutional Neural Network (CNN)",
+        "Transfer Learning",
+        "ResNet"
+      ],
+      "relevant_datasets": [
+        "PlantVillage",
+        "Mobiusi/Crop-Pest-and-Disease-Classification-Dataset",
+        "DigiGreen/Crop_Disease_Images",
+        "Saon110/bd-crop-vegetable-plant-disease-dataset",
+        "electricsheepafrica/africa-synth-agriculture-crop-disease-pest-incidents-nigeria"
+      ],
+      "relevant_papers": [],
+      "relevant_similar_projects": [
+        "AI-Based Crop Disease Detection"
+      ]
+    },
+    {
+      "domain": "Healthcare AI",
+      "title": "AI-Based Heart Disease Prediction",
+      "description": "A machine learning system that predicts the risk of heart disease using patient clinical and medical data.",
+      "relevant_algorithms": [
+        "Random Forest",
+        "XGBoost",
+        "Logistic Regression"
+      ],
+      "relevant_datasets": [
+        "buio/heart-disease",
+        "sayanroy058/Heart_Disease_Dataset",
+        "nezahatkorkmaz/heart-disease-dataset",
+        "HHS-Official/heart-disease-mortality-data-among-us-adults-35-by"
+      ],
+      "relevant_papers": [
+        "Secure and Privacy-Preserving Healthcare Data Management Using AI-Based Intrusion Detection Models",
+        "An AI-Powered Adaptive Intrusion Detection System for Smart Healthcare Networks",
+        "Physio-Mamba: Physiologically-Guided Mamba Network for Continuous Calibration-Free ABP Reconstruction from PPG",
+        "Dual-Granularity Intracranial Hemorrhage Detection Based on Multiple Instance Learning",
+        "DiaShoe: A Smart Shoe for Diabetic Health - Monitoring with Gait and Nanoclimate Sensing"
+      ],
+      "relevant_similar_projects": [
+        "AI Medical Image Classification"
+      ]
+    },
+    {
+      "domain": "Cybersecurity",
+      "title": "AI-Based Network Intrusion Detection System",
+      "description": "A machine learning system that detects malicious network traffic and identifies different types of cyber attacks using network flow features.",
+      "relevant_algorithms": [
+        "Isolation Forest",
+        "Random Forest",
+        "XGBoost"
+      ],
+      "relevant_datasets": [
+        "CICIDS2017",
+        "Sanjana7787/Network-Intrusion-Detection-System",
+        "pyToshka/network-intrusion-detection",
+        "jcordon5/cybersecurity-rules",
+        "WhitzardAgent/CyberSecurity-1M"
+      ],
+      "relevant_papers": [],
+      "relevant_similar_projects": []
+    },
+    {
+      "domain": "Education",
+      "title": "AI-Based Student Performance Prediction",
+      "description": "A machine learning system that predicts student academic performance using attendance, study habits, previous grades, and other educational factors.",
+      "relevant_algorithms": [
+        "Random Forest",
+        "XGBoost",
+        "Logistic Regression",
+        "K-Means Clustering"
+      ],
+      "relevant_datasets": [
+        "UCI Student Performance Dataset",
+        "michaelozon/student-performance-factors-analysis-michael-ozon",
+        "Romina719/student-performance-edquad",
+        "mstz/student_performance",
+        "neuralsorcerer/student-performance"
+      ],
+      "relevant_papers": [],
+      "relevant_similar_projects": []
+    },
+    {
+      "domain": "Generative AI",
+      "title": "RAG-Based Research Paper Assistant",
+      "description": "A generative AI system that uses retrieval augmented generation to retrieve relevant research papers, understand their content, and provide grounded summaries and answers to student queries.",
+      "relevant_algorithms": [
+        "RAG",
+        "Embeddings",
+        "Semantic Search",
+        "Transformer",
+        "BERT"
+      ],
+      "relevant_datasets": [
+        "deep-learning-analytics/arxiv_small_nougat",
+        "AswiN037/tamil-question-answering-dataset",
+        "SQuAD"
+      ],
+      "relevant_papers": [
+        "Retrieval-Augmented Generation (RAG) for Document-Based Question Answering",
+        "Evaluation of Large Language Models Enhanced with Retrieval-Augmented Generation: A Literature Review",
+        "Evaluating Multi-Hop Question Answering Performance Across Vector-Based, Graph-Based, and Hybrid RAG Architectures",
+        "Privacy-Preserving RAG System for Personal Document Question Answering",
+        "WiRAG: Retrieval-Augmented Generation with Large Language Model for WiFi-Based Human Activity Recognition"
+      ],
+      "relevant_similar_projects": [
+        "RAG-Based Research Paper Assistant"
+      ]
+    }
+  ]
+}

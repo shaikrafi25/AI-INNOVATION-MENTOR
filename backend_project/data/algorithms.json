@@ -1,0 +1,467 @@
+[
+  {
+    "id": "algorithm_001",
+    "name": "Convolutional Neural Network (CNN)",
+    "category": "Deep Learning",
+    "problem_types": [
+      "Image Classification",
+      "Object Detection",
+      "Image Recognition"
+    ],
+    "description": "A deep learning architecture designed to learn spatial features from images and other grid-like data.",
+    "advantages": [
+      "Effective for image data",
+      "Automatically learns features",
+      "Widely supported by deep learning frameworks"
+    ],
+    "limitations": [
+      "Can require large datasets",
+      "Training can be computationally expensive",
+      "May overfit without proper regularization"
+    ],
+    "complexity": "High",
+    "recommended_applications": [
+      "Medical Image Classification",
+      "Plant Disease Detection",
+      "Traffic Sign Recognition"
+    ],
+    "technologies": [
+      "Python",
+      "TensorFlow",
+      "PyTorch"
+    ]
+  },
+  {
+    "id": "algorithm_002",
+    "name": "ResNet",
+    "category": "Deep Learning",
+    "problem_types": [
+      "Image Classification",
+      "Computer Vision"
+    ],
+    "description": "A deep convolutional neural network architecture that uses residual connections to improve training of very deep networks.",
+    "advantages": [
+      "Works well for deep networks",
+      "Reduces vanishing gradient problems",
+      "Strong image classification performance"
+    ],
+    "limitations": [
+      "Requires significant computational resources",
+      "Can be unnecessarily complex for small problems"
+    ],
+    "complexity": "High",
+    "recommended_applications": [
+      "Medical Image Classification",
+      "Plant Disease Detection",
+      "Object Recognition"
+    ],
+    "technologies": [
+      "Python",
+      "TensorFlow",
+      "PyTorch"
+    ]
+  },
+  {
+    "id": "algorithm_003",
+    "name": "Transfer Learning",
+    "category": "Deep Learning",
+    "problem_types": [
+      "Image Classification",
+      "Computer Vision",
+      "Small Dataset Problems"
+    ],
+    "description": "A technique that adapts a model trained on a large dataset to a related target problem.",
+    "advantages": [
+      "Works well with smaller datasets",
+      "Reduces training time",
+      "Can improve model performance"
+    ],
+    "limitations": [
+      "Source and target domains should be reasonably related",
+      "Pretrained models may contain biases"
+    ],
+    "complexity": "Medium",
+    "recommended_applications": [
+      "Medical Image Classification",
+      "Traffic Sign Recognition",
+      "Plant Disease Detection"
+    ],
+    "technologies": [
+      "Python",
+      "TensorFlow",
+      "PyTorch"
+    ]
+  },
+  {
+    "id": "algorithm_004",
+    "name": "Random Forest",
+    "category": "Machine Learning",
+    "problem_types": [
+      "Classification",
+      "Regression"
+    ],
+    "description": "An ensemble learning algorithm that combines multiple decision trees to make predictions.",
+    "advantages": [
+      "Good general-purpose performance",
+      "Handles nonlinear relationships",
+      "Less prone to overfitting than a single decision tree"
+    ],
+    "limitations": [
+      "Can require more memory",
+      "Less interpretable than a single decision tree",
+      "Can be slower with very large forests"
+    ],
+    "complexity": "Medium",
+    "recommended_applications": [
+      "Student Performance Prediction",
+      "Network Intrusion Detection",
+      "Tabular Data Classification"
+    ],
+    "technologies": [
+      "Python",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": "algorithm_005",
+    "name": "XGBoost",
+    "category": "Machine Learning",
+    "problem_types": [
+      "Classification",
+      "Regression",
+      "Ranking"
+    ],
+    "description": "A gradient boosting algorithm that builds an ensemble of decision trees sequentially to improve predictive performance.",
+    "advantages": [
+      "Strong performance on tabular data",
+      "Handles nonlinear relationships",
+      "Supports regularization"
+    ],
+    "limitations": [
+      "Requires parameter tuning",
+      "Can overfit if poorly configured",
+      "Less suitable for raw image data"
+    ],
+    "complexity": "Medium to High",
+    "recommended_applications": [
+      "Student Performance Prediction",
+      "Network Intrusion Detection",
+      "Risk Prediction"
+    ],
+    "technologies": [
+      "Python",
+      "XGBoost",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": "algorithm_006",
+    "name": "Logistic Regression",
+    "category": "Machine Learning",
+    "problem_types": [
+      "Binary Classification",
+      "Multiclass Classification"
+    ],
+    "description": "A statistical machine learning algorithm commonly used for classification problems.",
+    "advantages": [
+      "Simple and fast",
+      "Easy to interpret",
+      "Good baseline model"
+    ],
+    "limitations": [
+      "Assumes a relatively simple decision boundary",
+      "May perform poorly on highly nonlinear problems"
+    ],
+    "complexity": "Low",
+    "recommended_applications": [
+      "Spam Detection",
+      "Fake News Detection",
+      "Binary Classification"
+    ],
+    "technologies": [
+      "Python",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": "algorithm_007",
+    "name": "Support Vector Machine (SVM)",
+    "category": "Machine Learning",
+    "problem_types": [
+      "Classification",
+      "Regression",
+      "Text Classification"
+    ],
+    "description": "A supervised learning algorithm that finds a decision boundary maximizing the separation between classes.",
+    "advantages": [
+      "Effective in high-dimensional spaces",
+      "Works well with smaller datasets",
+      "Useful for text classification"
+    ],
+    "limitations": [
+      "Can be computationally expensive for very large datasets",
+      "Parameter selection can be important"
+    ],
+    "complexity": "Medium",
+    "recommended_applications": [
+      "Text Classification",
+      "Spam Detection",
+      "Document Classification"
+    ],
+    "technologies": [
+      "Python",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": "algorithm_008",
+    "name": "Naive Bayes",
+    "category": "Machine Learning",
+    "problem_types": [
+      "Text Classification",
+      "Spam Detection",
+      "Sentiment Classification"
+    ],
+    "description": "A probabilistic classifier based on Bayes' theorem with a simplifying independence assumption between features.",
+    "advantages": [
+      "Fast training",
+      "Works well for many text classification tasks",
+      "Requires relatively little training data"
+    ],
+    "limitations": [
+      "Independence assumption may not hold",
+      "Can perform poorly when feature relationships are important"
+    ],
+    "complexity": "Low",
+    "recommended_applications": [
+      "SMS Spam Detection",
+      "Text Classification",
+      "Sentiment Analysis"
+    ],
+    "technologies": [
+      "Python",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": "algorithm_009",
+    "name": "BERT",
+    "category": "Natural Language Processing",
+    "problem_types": [
+      "Text Classification",
+      "Question Answering",
+      "Named Entity Recognition"
+    ],
+    "description": "A transformer-based language model designed to learn contextual representations of text.",
+    "advantages": [
+      "Strong contextual language understanding",
+      "Effective for many NLP tasks",
+      "Can be fine-tuned for specific applications"
+    ],
+    "limitations": [
+      "Computationally expensive",
+      "Requires significant memory",
+      "Fine-tuning can require careful configuration"
+    ],
+    "complexity": "High",
+    "recommended_applications": [
+      "Fake News Detection",
+      "Question Answering",
+      "Text Classification"
+    ],
+    "technologies": [
+      "Python",
+      "Transformers",
+      "PyTorch"
+    ]
+  },
+  {
+    "id": "algorithm_010",
+    "name": "Transformer",
+    "category": "Deep Learning / NLP",
+    "problem_types": [
+      "Natural Language Processing",
+      "Text Generation",
+      "Machine Translation",
+      "Question Answering"
+    ],
+    "description": "A neural network architecture based primarily on attention mechanisms for processing sequential or structured information.",
+    "advantages": [
+      "Captures long-range relationships",
+      "Highly effective for NLP",
+      "Forms the basis of many modern language models"
+    ],
+    "limitations": [
+      "Can require substantial computational resources",
+      "Training large transformer models can be expensive"
+    ],
+    "complexity": "High",
+    "recommended_applications": [
+      "Question Answering",
+      "Text Generation",
+      "Research Paper Analysis"
+    ],
+    "technologies": [
+      "Python",
+      "PyTorch",
+      "Transformers"
+    ]
+  },
+  {
+    "id": "algorithm_011",
+    "name": "K-Means Clustering",
+    "category": "Unsupervised Learning",
+    "problem_types": [
+      "Clustering",
+      "Customer Segmentation",
+      "Pattern Discovery"
+    ],
+    "description": "An unsupervised learning algorithm that groups data points into a predefined number of clusters.",
+    "advantages": [
+      "Simple to implement",
+      "Fast for many datasets",
+      "Useful for exploratory analysis"
+    ],
+    "limitations": [
+      "Requires selecting the number of clusters",
+      "Sensitive to initialization",
+      "Works best with relatively well-separated clusters"
+    ],
+    "complexity": "Low to Medium",
+    "recommended_applications": [
+      "Student Segmentation",
+      "Customer Segmentation",
+      "Data Exploration"
+    ],
+    "technologies": [
+      "Python",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": "algorithm_012",
+    "name": "Isolation Forest",
+    "category": "Anomaly Detection",
+    "problem_types": [
+      "Anomaly Detection",
+      "Intrusion Detection",
+      "Fraud Detection"
+    ],
+    "description": "An ensemble-based anomaly detection algorithm that isolates unusual observations using randomly selected features and split values.",
+    "advantages": [
+      "Effective for anomaly detection",
+      "Does not require labeled anomalies",
+      "Works well with high-dimensional data"
+    ],
+    "limitations": [
+      "Results depend on configuration",
+      "May struggle when anomalies are not clearly separable"
+    ],
+    "complexity": "Medium",
+    "recommended_applications": [
+      "Network Intrusion Detection",
+      "Fraud Detection",
+      "System Monitoring"
+    ],
+    "technologies": [
+      "Python",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": "algorithm_013",
+    "name": "RAG",
+    "category": "Generative AI",
+    "problem_types": [
+      "Knowledge Retrieval",
+      "Question Answering",
+      "Document Analysis"
+    ],
+    "description": "A generative AI architecture that retrieves relevant external information and provides it to a language model as context for generating responses.",
+    "advantages": [
+      "Can ground responses in external knowledge",
+      "Useful for domain-specific assistants",
+      "Knowledge can be updated without retraining the language model"
+    ],
+    "limitations": [
+      "Quality depends on retrieval accuracy",
+      "Poor retrieval can lead to poor answers",
+      "Requires additional retrieval infrastructure"
+    ],
+    "complexity": "High",
+    "recommended_applications": [
+      "AI Innovation Mentor",
+      "Research Paper Assistant",
+      "Educational AI Assistant"
+    ],
+    "technologies": [
+      "Python",
+      "Gemini",
+      "ChromaDB",
+      "FastAPI"
+    ]
+  },
+  {
+    "id": "algorithm_014",
+    "name": "Semantic Search",
+    "category": "Information Retrieval",
+    "problem_types": [
+      "Document Search",
+      "Recommendation",
+      "Knowledge Retrieval"
+    ],
+    "description": "A search technique that uses embeddings to retrieve information based on semantic meaning rather than exact keyword matching.",
+    "advantages": [
+      "Understands meaning",
+      "Works with natural language queries",
+      "Useful for recommendation systems"
+    ],
+    "limitations": [
+      "Requires an embedding model",
+      "Retrieval quality depends on embedding quality",
+      "Can return semantically related but incorrect results"
+    ],
+    "complexity": "Medium",
+    "recommended_applications": [
+      "Project Recommendation",
+      "Dataset Recommendation",
+      "Research Paper Search"
+    ],
+    "technologies": [
+      "Python",
+      "Gemini Embeddings",
+      "ChromaDB"
+    ]
+  },
+  {
+    "id": "algorithm_015",
+    "name": "Embeddings",
+    "category": "Generative AI / Information Retrieval",
+    "problem_types": [
+      "Semantic Search",
+      "Recommendation",
+      "Similarity Matching"
+    ],
+    "description": "A representation technique that converts text or other information into numerical vectors so that semantic similarity can be measured.",
+    "advantages": [
+      "Enables semantic similarity",
+      "Useful for search and recommendation",
+      "Works well with vector databases"
+    ],
+    "limitations": [
+      "Embedding quality depends on the model",
+      "High-dimensional vectors can require storage and computation"
+    ],
+    "complexity": "Medium",
+    "recommended_applications": [
+      "Project Recommendation",
+      "Dataset Recommendation",
+      "Research Paper Retrieval"
+    ],
+    "technologies": [
+      "Python",
+      "Gemini Embeddings",
+      "ChromaDB"
+    ]
+  }
+]

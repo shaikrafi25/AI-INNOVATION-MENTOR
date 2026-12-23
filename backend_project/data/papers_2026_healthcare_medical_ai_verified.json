@@ -1,0 +1,358 @@
+[
+  {
+    "id": "health_2026_001",
+    "title": "Task-Oriented Uncertainty Collaborative Learning for Label-Efficient Brain Tumor Segmentation",
+    "year": 2026,
+    "venue": "2026 IEEE 23rd International Symposium on Biomedical Imaging (ISBI)",
+    "conference_dates": "2026-04-08 to 2026-04-11",
+    "doi": "10.1109/ISBI61048.2026.11515770",
+    "domain": "Healthcare_Medical_AI",
+    "subcategory": "Medical_Image_Segmentation",
+    "type": "implementation",
+    "problem": "Brain-tumor segmentation from multi-contrast MRI is difficult when only limited annotated data are available.",
+    "methodology": "TUCL combines task-oriented prompt attention (TPA) for inter-contrast dependencies with dual-path uncertainty refinement (DUR) for iterative prediction refinement.",
+    "models_or_methods": [
+      "TUCL",
+      "Task-oriented Prompt Attention",
+      "Dual-path Uncertainty Refinement"
+    ],
+    "dataset": "Limited-label multi-contrast MRI brain-tumor data; exact dataset name should be confirmed from the full paper before insertion.",
+    "evaluation": {
+      "Dice": "88.2%",
+      "HD95": "10.853 mm"
+    },
+    "results": "TUCL achieves a reported Dice score of 88.2% and HD95 of 10.853 mm under limited-label MRI conditions.",
+    "limitations": [
+      "Focused on brain-tumor segmentation",
+      "Clinical generalization requires additional validation",
+      "Exact dataset identity is not exposed in the accessible IEEE metadata"
+    ],
+    "relevance_to_ai_innovation_mentor": "Medium. Useful as a strong example of label-efficient medical AI and multimodal learning.",
+    "keywords": [
+      "brain tumor",
+      "MRI",
+      "medical imaging",
+      "segmentation",
+      "uncertainty learning",
+      "ISBI"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true,
+      "note": "Fields not exposed by accessible IEEE metadata are explicitly marked for full-text verification."
+    }
+  },
+  {
+    "id": "health_2026_002",
+    "title": "Dual-Granularity Intracranial Hemorrhage Detection Based on Multiple Instance Learning",
+    "year": 2026,
+    "venue": "ICASSP 2026 - 2026 IEEE International Conference on Acoustics, Speech and Signal Processing",
+    "conference_dates": "2026-05-03 to 2026-05-08",
+    "doi": "10.1109/ICASSP55912.2026.11462565",
+    "domain": "Healthcare_Medical_AI",
+    "subcategory": "Medical_Image_Detection",
+    "type": "implementation",
+    "problem": "Intracranial hemorrhage detection from 3D CT requires both patient-level detection and slice-level localization, while obtaining slice-level labels is expensive.",
+    "methodology": "DG-MIL extends attention-based multiple-instance learning with Confident Set Selection (CSS) for slice-level supervision and Salient Slices Masking (SSM) to reduce attention over-concentration.",
+    "models_or_methods": [
+      "DG-MIL",
+      "Multiple Instance Learning",
+      "Confident Set Selection",
+      "Salient Slices Masking"
+    ],
+    "dataset": "3D CT intracranial hemorrhage data with patient-level labels; exact dataset name should be confirmed from the full paper.",
+    "evaluation": {
+      "patient_level_AUC": "0.969",
+      "slice_level_AUC": "0.887",
+      "patient_level_improvement_over_ABMIL": "0.5%",
+      "slice_level_improvement_over_ABMIL": "4.9%"
+    },
+    "results": "DG-MIL reports patient-level AUC of 0.969 and slice-level AUC of 0.887, outperforming the cited ABMIL baseline at both granularities.",
+    "limitations": [
+      "Medical CT-specific task",
+      "Weak supervision still depends on patient-level labels",
+      "Clinical deployment requires external validation"
+    ],
+    "relevance_to_ai_innovation_mentor": "Medium. Demonstrates weakly supervised learning and multi-level medical decision support.",
+    "keywords": [
+      "intracranial hemorrhage",
+      "CT",
+      "multiple instance learning",
+      "medical imaging",
+      "weak supervision"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true,
+      "note": "Fields not exposed by accessible IEEE metadata are explicitly marked for full-text verification."
+    }
+  },
+  {
+    "id": "health_2026_003",
+    "title": "Physio-Mamba: Physiologically-Guided Mamba Network for Continuous Calibration-Free ABP Reconstruction from PPG",
+    "year": 2026,
+    "venue": "ICASSP 2026 - 2026 IEEE International Conference on Acoustics, Speech and Signal Processing",
+    "conference_dates": "2026-05-03 to 2026-05-08",
+    "doi": "10.1109/ICASSP55912.2026.11463566",
+    "domain": "Healthcare_Medical_AI",
+    "subcategory": "Wearable_Health_Monitoring",
+    "type": "implementation",
+    "problem": "Continuous blood-pressure monitoring is clinically useful, but conventional cuff-based measurement is inconvenient and intermittent.",
+    "methodology": "Physio-Mamba jointly processes PPG and acceleration photoplethysmogram (APG), uses a physiology-guided loss, and applies a Mamba-based MaskNet for bidirectional long-context temporal modeling.",
+    "models_or_methods": [
+      "Physio-Mamba",
+      "Mamba",
+      "Physiological-Dynamic Loss",
+      "PPG/APG processing"
+    ],
+    "dataset": [
+      "Sensors dataset",
+      "BCG cross-dataset evaluation"
+    ],
+    "evaluation": "Subject-independent evaluation on Sensors and cross-dataset testing on BCG.",
+    "results": "The model achieves competitive accuracy, preserves clinically relevant blood-pressure morphology, and demonstrates cross-dataset generalization.",
+    "limitations": [
+      "Requires PPG/APG sensing",
+      "Further clinical validation is needed",
+      "The paper motivates future causal real-time and uncertainty-aware variants"
+    ],
+    "relevance_to_ai_innovation_mentor": "Medium. Useful as an example of modern AI for wearable health monitoring and time-series reasoning.",
+    "keywords": [
+      "blood pressure",
+      "PPG",
+      "APG",
+      "Mamba",
+      "wearable health",
+      "time series"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true,
+      "note": "Fields not exposed by accessible IEEE metadata are explicitly marked for full-text verification."
+    }
+  },
+  {
+    "id": "health_2026_004",
+    "title": "DiaShoe: A Smart Shoe for Diabetic Health - Monitoring with Gait and Nanoclimate Sensing",
+    "year": 2026,
+    "venue": "2026 IEEE International Conference on Consumer Electronics (ICCE)",
+    "conference_dates": "2026-02-03 to 2026-02-05",
+    "doi": "10.1109/ICCE67443.2026.11449711",
+    "domain": "Healthcare_Medical_AI",
+    "subcategory": "Wearable_AI",
+    "type": "implementation",
+    "problem": "Continuous diabetic-foot monitoring is difficult because plantar pressure, temperature, humidity, gait, and environmental information must be collected in a wearable system with constrained compute.",
+    "methodology": "Develops a low-cost multimodal smart shoe using force-sensing resistors, an IMU, temperature/humidity sensors, and an ultrasonic sensor. Soft probability outputs from TabPFN are distilled into a sub-kilobyte MLP for edge deployment.",
+    "models_or_methods": [
+      "TabPFN",
+      "Knowledge distillation",
+      "MLP",
+      "Multimodal sensing"
+    ],
+    "dataset": "Data collected using the developed wearable system and controlled environmental test chamber; exact dataset size should be confirmed from the full paper.",
+    "evaluation": "Wearable multimodal data collection and gait/health monitoring evaluation.",
+    "results": "Demonstrates a complete low-cost pipeline designed for continuous diabetic-foot monitoring on resource-constrained hardware.",
+    "limitations": [
+      "Wearable-specific deployment",
+      "Hardware calibration and sensor reliability are important",
+      "Clinical validation at larger scale is required"
+    ],
+    "relevance_to_ai_innovation_mentor": "Medium. Useful for understanding edge AI, multimodal sensing, and real-world AI system development.",
+    "keywords": [
+      "diabetes",
+      "wearable AI",
+      "smart shoe",
+      "gait",
+      "IMU",
+      "edge AI"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true,
+      "note": "Fields not exposed by accessible IEEE metadata are explicitly marked for full-text verification."
+    }
+  },
+  {
+    "id": "health_2026_005",
+    "title": "SFMamba3D: A Spatial-Frequency Dual-Branch Mamba Network for 3D Medical Image Segmentation",
+    "year": 2026,
+    "venue": "2026 Asia Conference on Computer Vision, Image Processing and Pattern Recognition (CVIPPR)",
+    "conference_dates": "2026-05-22 to 2026-05-24",
+    "doi": "10.1109/CVIPPR69607.2026.11604503",
+    "domain": "Healthcare_Medical_AI",
+    "subcategory": "3D_Medical_Image_Segmentation",
+    "type": "implementation",
+    "problem": "3D brain-tumor segmentation requires long-range context, detailed boundaries, and robust handling of severe class imbalance.",
+    "methodology": "Uses a spatial-frequency dual-branch Mamba architecture, Frequency-Aware Gating, and Hybrid Segmentation Loss to jointly model local texture, structural context, small targets, and boundaries.",
+    "models_or_methods": [
+      "SFMamba3D",
+      "Mamba",
+      "Frequency-Aware Gating",
+      "Hybrid Segmentation Loss"
+    ],
+    "dataset": "BraTS 2021",
+    "evaluation": {
+      "WT_Dice": "92.9%",
+      "TC_Dice": "90.2%",
+      "ET_Dice": "88.4%",
+      "WT_HD95": "3.16 mm",
+      "TC_HD95": "10.05 mm",
+      "ET_HD95": "13.17 mm"
+    },
+    "results": "Achieves the reported state-of-the-art Dice and HD95 results across the BraTS 2021 whole-tumor, tumor-core, and enhancing-tumor regions.",
+    "limitations": [
+      "Focused on 3D brain-tumor segmentation",
+      "High-dimensional volumetric processing can be computationally expensive"
+    ],
+    "relevance_to_ai_innovation_mentor": "Medium. Strong example of a modern medical-AI architecture and benchmark-driven research.",
+    "keywords": [
+      "SFMamba3D",
+      "BraTS 2021",
+      "Mamba",
+      "3D segmentation",
+      "brain tumor"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true,
+      "note": "Fields not exposed by accessible IEEE metadata are explicitly marked for full-text verification."
+    }
+  },
+  {
+    "id": "health_2026_006",
+    "title": "T-Mamba: A Unified Framework With Long-Range Dependency in Dual-Domain for 2D & 3D Tooth Segmentation",
+    "year": 2026,
+    "venue": "IEEE Transactions on Multimedia",
+    "volume": "28",
+    "pages": "5344-5356",
+    "publication_date": "2026-02-27",
+    "doi": "10.1109/TMM.2026.3668475",
+    "domain": "Healthcare_Medical_AI",
+    "subcategory": "Dental_Image_Segmentation",
+    "type": "implementation",
+    "problem": "Automated tooth segmentation must handle both 3D CBCT and 2D panoramic radiography while preserving long-range and fine-grained information.",
+    "methodology": "T-Mamba combines frequency-domain features, shared bi-positional encoding, Vision Mamba, and a gate-selection unit for adaptive fusion of spatial and frequency information.",
+    "models_or_methods": [
+      "T-Mamba",
+      "Vision Mamba",
+      "Frequency-domain features",
+      "Gate-selection unit"
+    ],
+    "dataset": [
+      "3D dental CBCT dataset",
+      "TED 2D dental X-ray dataset"
+    ],
+    "evaluation": "Experiments on 3D dental CBCT data and the proposed TED 2D dental dataset.",
+    "results": "Reports state-of-the-art performance on the evaluated 3D dental CBCT and 2D TED datasets.",
+    "limitations": [
+      "Dental-imaging-specific",
+      "Broader clinical generalization requires additional institutions and imaging conditions"
+    ],
+    "relevance_to_ai_innovation_mentor": "Medium. Useful as a modern medical-vision research example and dataset-development example.",
+    "keywords": [
+      "T-Mamba",
+      "dental imaging",
+      "CBCT",
+      "tooth segmentation",
+      "Vision Mamba"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true,
+      "note": "Fields not exposed by accessible IEEE metadata are explicitly marked for full-text verification."
+    }
+  },
+  {
+    "id": "health_2026_007",
+    "title": "Secure and Privacy-Preserving Healthcare Data Management Using AI-Based Intrusion Detection Models",
+    "year": 2026,
+    "venue": "2026 International Conference on Multidisciplinary Innovations For Smart & Sustainable Future (MISSF)",
+    "conference_dates": "2026-04-17 to 2026-04-18",
+    "doi": "10.1109/MISSF68264.2026.11521982",
+    "domain": "Healthcare_Medical_AI",
+    "subcategory": "Healthcare_Cybersecurity",
+    "type": "implementation",
+    "problem": "Protect sensitive healthcare data and connected healthcare infrastructure from cyberattacks while maintaining usable AI-based security monitoring.",
+    "methodology": "Develops an AI-based intrusion-detection approach for healthcare environments, addressing threats to EHR and IoMT infrastructure.",
+    "models_or_methods": [
+      "AI-based intrusion detection"
+    ],
+    "dataset": "Healthcare network/security traffic; exact dataset name and size require full-text verification.",
+    "evaluation": "Security detection and healthcare-data protection evaluation; exact metrics require full-text verification.",
+    "results": "The proposed approach targets improved detection and privacy protection for healthcare data and IoMT environments.",
+    "limitations": [
+      "Healthcare-security specific",
+      "Exact dataset and metric details are not safely exposed in the accessible IEEE metadata",
+      "Real hospital deployment requires additional validation"
+    ],
+    "relevance_to_ai_innovation_mentor": "Medium-high for the project's future security/privacy layer, especially if student and research data become sensitive.",
+    "keywords": [
+      "healthcare cybersecurity",
+      "privacy",
+      "EHR",
+      "IoMT",
+      "intrusion detection",
+      "AI security"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true,
+      "note": "Fields not exposed by accessible IEEE metadata are explicitly marked for full-text verification."
+    }
+  },
+  {
+    "id": "health_2026_008",
+    "title": "An AI-Powered Adaptive Intrusion Detection System for Smart Healthcare Networks",
+    "year": 2026,
+    "venue": "2026 International Conference on Multidisciplinary Innovations For Smart & Sustainable Future (MISSF)",
+    "conference_dates": "2026-04-17 to 2026-04-18",
+    "doi": "10.1109/MISSF68264.2026.11522162",
+    "domain": "Healthcare_Medical_AI",
+    "subcategory": "Smart_Healthcare_Security",
+    "type": "implementation",
+    "problem": "Smart healthcare networks based on IoMT, cloud, and edge infrastructure face evolving cyberattacks and require privacy-aware adaptive intrusion detection.",
+    "methodology": "Uses Federated Continual Learning for distributed model regeneration without sharing sensitive medical information and introduces a Lightweight Quantum-Resistant Feature Encoder for resource-constrained IoMT nodes.",
+    "models_or_methods": [
+      "Federated Continual Learning",
+      "Lightweight Quantum-Resistant Feature Encoder"
+    ],
+    "dataset": "Multimodal healthcare network traffic; exact dataset details require full-text verification.",
+    "evaluation": "Evaluates adaptive intrusion detection, zero-day attack recognition, and overhead in smart healthcare environments.",
+    "results": "The proposed architecture is reported to improve scalability, privacy awareness, and adaptive detection for smart healthcare networks.",
+    "limitations": [
+      "Specialized healthcare-network environment",
+      "Exact dataset and numerical metrics require full-text verification",
+      "Federated deployment introduces communication and coordination overhead"
+    ],
+    "relevance_to_ai_innovation_mentor": "Medium-high. Useful for designing privacy-preserving and secure AI knowledge infrastructure.",
+    "keywords": [
+      "smart healthcare",
+      "federated learning",
+      "continual learning",
+      "IoMT",
+      "intrusion detection",
+      "privacy"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true,
+      "note": "Fields not exposed by accessible IEEE metadata are explicitly marked for full-text verification."
+    }
+  }
+]

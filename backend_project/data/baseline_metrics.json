@@ -1,0 +1,661 @@
+{
+  "evaluation_type": "baseline_retrieval_metrics",
+  "source_results": "data/evaluation_results.json",
+  "source_ground_truth": "data/evaluation_ground_truth.json",
+  "domains_evaluated": [
+    "Computer Vision",
+    "Agriculture",
+    "Healthcare AI",
+    "Cybersecurity",
+    "Education",
+    "Generative AI"
+  ],
+  "total_domains": 6,
+  "paper_evaluation_domains": 3,
+  "paper_coverage_note": "Domains with empty ground-truth paper lists are treated as N/A rather than zero accuracy.",
+  "overall_metrics": {
+    "algorithms": {
+      "hit_at_1": 0.8333,
+      "hit_at_3": 1,
+      "hit_at_5": 1,
+      "precision_at_5": 0.6667,
+      "recall_at_5": 0.9444,
+      "f1_at_5": 0.7731,
+      "mrr": 0.8889
+    },
+    "datasets": {
+      "hit_at_1": 0.8333,
+      "hit_at_3": 1,
+      "hit_at_5": 1,
+      "precision_at_5": 0.8667,
+      "recall_at_5": 0.9444,
+      "f1_at_5": 0.8981,
+      "mrr": 0.9167
+    },
+    "papers": {
+      "hit_at_1": 1,
+      "hit_at_3": 1,
+      "hit_at_5": 1,
+      "precision_at_5": 0.9333,
+      "recall_at_5": 1.0,
+      "f1_at_5": 0.963,
+      "mrr": 1.0
+    },
+    "similar_projects": {
+      "hit_at_1": 0.75,
+      "hit_at_3": 0.75,
+      "hit_at_5": 0.75,
+      "precision_at_5": 0.5,
+      "recall_at_5": 0.75,
+      "f1_at_5": 0.5833,
+      "mrr": 0.75
+    }
+  },
+  "per_domain": [
+    {
+      "domain": "Computer Vision",
+      "title": "AI-Based Traffic Sign Recognition",
+      "categories": {
+        "algorithms": {
+          "retrieved": [
+            "Convolutional Neural Network (CNN)",
+            "Transfer Learning",
+            "ResNet",
+            "BERT",
+            "Embeddings"
+          ],
+          "ground_truth": [
+            "Convolutional Neural Network (CNN)",
+            "Transfer Learning",
+            "ResNet"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 3,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 0.6,
+            "recall_at_5": 1.0,
+            "f1_at_5": 0.7499999999999999,
+            "mrr": 1.0
+          }
+        },
+        "datasets": {
+          "retrieved": [
+            "Sayali9141/traffic_signal_images",
+            "Q-b1t/puzzlebot_traffic_signals",
+            "keremberke/german-traffic-sign-detection",
+            "GTSRB",
+            "EvanDu/Traffic_Sign_Recogntion_Database"
+          ],
+          "ground_truth": [
+            "GTSRB",
+            "Sayali9141/traffic_signal_images",
+            "Q-b1t/puzzlebot_traffic_signals",
+            "keremberke/german-traffic-sign-detection",
+            "EvanDu/Traffic_Sign_Recogntion_Database"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 5,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "f1_at_5": 1.0,
+            "mrr": 1.0
+          }
+        },
+        "papers": {
+          "retrieved": [
+            "Robust-LaneNet: A Lightweight CNN Model for Autonomous Vehicle System in Adverse Visual Conditions",
+            "AWM-Fuse: Multi-Modality Image Fusion for Adverse Weather via Global and Local Text Perception",
+            "VOCAL: Visual Odometry via ContrAstive Learning",
+            "Computer Vision-Powered Smart Attendance and Behavior Monitoring System for Early Detection of Student Disengagement",
+            "DMFusion: Degradation-Customized Mixture-of-Experts With Adaptive Discrimination for Multi-Modal Image Fusion"
+          ],
+          "ground_truth": [
+            "Robust-LaneNet: A Lightweight CNN Model for Autonomous Vehicle System in Adverse Visual Conditions",
+            "AWM-Fuse: Multi-Modality Image Fusion for Adverse Weather via Global and Local Text Perception",
+            "VOCAL: Visual Odometry via ContrAstive Learning",
+            "DMFusion: Degradation-Customized Mixture-of-Experts With Adaptive Discrimination for Multi-Modal Image Fusion"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 4,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 0.8,
+            "recall_at_5": 1.0,
+            "f1_at_5": 0.888888888888889,
+            "mrr": 1.0
+          }
+        },
+        "similar_projects": {
+          "retrieved": [
+            "AI Traffic Sign Recognition",
+            "AI-Based Crop Disease Detection"
+          ],
+          "ground_truth": [
+            "AI Traffic Sign Recognition"
+          ],
+          "metrics": {
+            "retrieved_count": 2,
+            "ground_truth_count": 1,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 0.5,
+            "recall_at_5": 1.0,
+            "f1_at_5": 0.6666666666666666,
+            "mrr": 1.0
+          }
+        }
+      }
+    },
+    {
+      "domain": "Agriculture",
+      "title": "AI-Based Crop Disease Detection",
+      "categories": {
+        "algorithms": {
+          "retrieved": [
+            "Convolutional Neural Network (CNN)",
+            "Transfer Learning",
+            "ResNet",
+            "Semantic Search",
+            "Random Forest"
+          ],
+          "ground_truth": [
+            "Convolutional Neural Network (CNN)",
+            "Transfer Learning",
+            "ResNet"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 3,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 0.6,
+            "recall_at_5": 1.0,
+            "f1_at_5": 0.7499999999999999,
+            "mrr": 1.0
+          }
+        },
+        "datasets": {
+          "retrieved": [
+            "PlantVillage",
+            "Mobiusi/Crop-Pest-and-Disease-Classification-Dataset",
+            "DigiGreen/Crop_Disease_Images",
+            "Saon110/bd-crop-vegetable-plant-disease-dataset",
+            "electricsheepafrica/africa-synth-agriculture-crop-disease-pest-incidents-nigeria"
+          ],
+          "ground_truth": [
+            "PlantVillage",
+            "Mobiusi/Crop-Pest-and-Disease-Classification-Dataset",
+            "DigiGreen/Crop_Disease_Images",
+            "Saon110/bd-crop-vegetable-plant-disease-dataset",
+            "electricsheepafrica/africa-synth-agriculture-crop-disease-pest-incidents-nigeria"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 5,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "f1_at_5": 1.0,
+            "mrr": 1.0
+          }
+        },
+        "papers": {
+          "retrieved": [],
+          "ground_truth": [],
+          "metrics": {
+            "retrieved_count": 0,
+            "ground_truth_count": 0,
+            "hit_at_1": null,
+            "hit_at_3": null,
+            "hit_at_5": null,
+            "precision_at_5": null,
+            "recall_at_5": null,
+            "f1_at_5": null,
+            "mrr": null
+          }
+        },
+        "similar_projects": {
+          "retrieved": [],
+          "ground_truth": [
+            "AI-Based Crop Disease Detection"
+          ],
+          "metrics": {
+            "retrieved_count": 0,
+            "ground_truth_count": 1,
+            "hit_at_1": 0,
+            "hit_at_3": 0,
+            "hit_at_5": 0,
+            "precision_at_5": 0.0,
+            "recall_at_5": 0.0,
+            "f1_at_5": 0.0,
+            "mrr": 0.0
+          }
+        }
+      }
+    },
+    {
+      "domain": "Healthcare AI",
+      "title": "AI-Based Heart Disease Prediction",
+      "categories": {
+        "algorithms": {
+          "retrieved": [
+            "Transfer Learning",
+            "Convolutional Neural Network (CNN)",
+            "Random Forest",
+            "XGBoost",
+            "Embeddings"
+          ],
+          "ground_truth": [
+            "Random Forest",
+            "XGBoost",
+            "Logistic Regression"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 3,
+            "hit_at_1": 0,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 0.4,
+            "recall_at_5": 0.6666666666666666,
+            "f1_at_5": 0.5,
+            "mrr": 0.3333333333333333
+          }
+        },
+        "datasets": {
+          "retrieved": [
+            "buio/heart-disease",
+            "sayanroy058/Heart_Disease_Dataset",
+            "nezahatkorkmaz/heart-disease-dataset",
+            "HHS-Official/heart-disease-mortality-data-among-us-adults-35-by",
+            "HumynLabs/medical-imaging"
+          ],
+          "ground_truth": [
+            "buio/heart-disease",
+            "sayanroy058/Heart_Disease_Dataset",
+            "nezahatkorkmaz/heart-disease-dataset",
+            "HHS-Official/heart-disease-mortality-data-among-us-adults-35-by"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 4,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 0.8,
+            "recall_at_5": 1.0,
+            "f1_at_5": 0.888888888888889,
+            "mrr": 1.0
+          }
+        },
+        "papers": {
+          "retrieved": [
+            "Secure and Privacy-Preserving Healthcare Data Management Using AI-Based Intrusion Detection Models",
+            "An AI-Powered Adaptive Intrusion Detection System for Smart Healthcare Networks",
+            "Physio-Mamba: Physiologically-Guided Mamba Network for Continuous Calibration-Free ABP Reconstruction from PPG",
+            "Dual-Granularity Intracranial Hemorrhage Detection Based on Multiple Instance Learning",
+            "DiaShoe: A Smart Shoe for Diabetic Health - Monitoring with Gait and Nanoclimate Sensing"
+          ],
+          "ground_truth": [
+            "Secure and Privacy-Preserving Healthcare Data Management Using AI-Based Intrusion Detection Models",
+            "An AI-Powered Adaptive Intrusion Detection System for Smart Healthcare Networks",
+            "Physio-Mamba: Physiologically-Guided Mamba Network for Continuous Calibration-Free ABP Reconstruction from PPG",
+            "Dual-Granularity Intracranial Hemorrhage Detection Based on Multiple Instance Learning",
+            "DiaShoe: A Smart Shoe for Diabetic Health - Monitoring with Gait and Nanoclimate Sensing"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 5,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "f1_at_5": 1.0,
+            "mrr": 1.0
+          }
+        },
+        "similar_projects": {
+          "retrieved": [
+            "AI Medical Image Classification"
+          ],
+          "ground_truth": [
+            "AI Medical Image Classification"
+          ],
+          "metrics": {
+            "retrieved_count": 1,
+            "ground_truth_count": 1,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "f1_at_5": 1.0,
+            "mrr": 1.0
+          }
+        }
+      }
+    },
+    {
+      "domain": "Cybersecurity",
+      "title": "AI-Based Network Intrusion Detection System",
+      "categories": {
+        "algorithms": {
+          "retrieved": [
+            "Isolation Forest",
+            "Random Forest",
+            "XGBoost",
+            "Convolutional Neural Network (CNN)",
+            "Transformer"
+          ],
+          "ground_truth": [
+            "Isolation Forest",
+            "Random Forest",
+            "XGBoost"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 3,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 0.6,
+            "recall_at_5": 1.0,
+            "f1_at_5": 0.7499999999999999,
+            "mrr": 1.0
+          }
+        },
+        "datasets": {
+          "retrieved": [
+            "Sanjana7787/Network-Intrusion-Detection-System",
+            "pyToshka/network-intrusion-detection",
+            "CICIDS2017",
+            "jcordon5/cybersecurity-rules",
+            "WhitzardAgent/CyberSecurity-1M"
+          ],
+          "ground_truth": [
+            "CICIDS2017",
+            "Sanjana7787/Network-Intrusion-Detection-System",
+            "pyToshka/network-intrusion-detection",
+            "jcordon5/cybersecurity-rules",
+            "WhitzardAgent/CyberSecurity-1M"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 5,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "f1_at_5": 1.0,
+            "mrr": 1.0
+          }
+        },
+        "papers": {
+          "retrieved": [],
+          "ground_truth": [],
+          "metrics": {
+            "retrieved_count": 0,
+            "ground_truth_count": 0,
+            "hit_at_1": null,
+            "hit_at_3": null,
+            "hit_at_5": null,
+            "precision_at_5": null,
+            "recall_at_5": null,
+            "f1_at_5": null,
+            "mrr": null
+          }
+        },
+        "similar_projects": {
+          "retrieved": [],
+          "ground_truth": [],
+          "metrics": {
+            "retrieved_count": 0,
+            "ground_truth_count": 0,
+            "hit_at_1": null,
+            "hit_at_3": null,
+            "hit_at_5": null,
+            "precision_at_5": null,
+            "recall_at_5": null,
+            "f1_at_5": null,
+            "mrr": null
+          }
+        }
+      }
+    },
+    {
+      "domain": "Education",
+      "title": "AI-Based Student Performance Prediction",
+      "categories": {
+        "algorithms": {
+          "retrieved": [
+            "Random Forest",
+            "XGBoost",
+            "K-Means Clustering",
+            "Logistic Regression",
+            "Transfer Learning"
+          ],
+          "ground_truth": [
+            "Random Forest",
+            "XGBoost",
+            "Logistic Regression",
+            "K-Means Clustering"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 4,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 0.8,
+            "recall_at_5": 1.0,
+            "f1_at_5": 0.888888888888889,
+            "mrr": 1.0
+          }
+        },
+        "datasets": {
+          "retrieved": [
+            "michaelozon/student-performance-factors-analysis-michael-ozon",
+            "UCI Student Performance Dataset",
+            "Romina719/student-performance-edquad",
+            "mstz/student_performance",
+            "neuralsorcerer/student-performance"
+          ],
+          "ground_truth": [
+            "UCI Student Performance Dataset",
+            "michaelozon/student-performance-factors-analysis-michael-ozon",
+            "Romina719/student-performance-edquad",
+            "mstz/student_performance",
+            "neuralsorcerer/student-performance"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 5,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "f1_at_5": 1.0,
+            "mrr": 1.0
+          }
+        },
+        "papers": {
+          "retrieved": [],
+          "ground_truth": [],
+          "metrics": {
+            "retrieved_count": 0,
+            "ground_truth_count": 0,
+            "hit_at_1": null,
+            "hit_at_3": null,
+            "hit_at_5": null,
+            "precision_at_5": null,
+            "recall_at_5": null,
+            "f1_at_5": null,
+            "mrr": null
+          }
+        },
+        "similar_projects": {
+          "retrieved": [],
+          "ground_truth": [],
+          "metrics": {
+            "retrieved_count": 0,
+            "ground_truth_count": 0,
+            "hit_at_1": null,
+            "hit_at_3": null,
+            "hit_at_5": null,
+            "precision_at_5": null,
+            "recall_at_5": null,
+            "f1_at_5": null,
+            "mrr": null
+          }
+        }
+      }
+    },
+    {
+      "domain": "Generative AI",
+      "title": "RAG-Based Research Paper Assistant",
+      "categories": {
+        "algorithms": {
+          "retrieved": [
+            "RAG",
+            "Embeddings",
+            "Transformer",
+            "BERT",
+            "Semantic Search"
+          ],
+          "ground_truth": [
+            "RAG",
+            "Embeddings",
+            "Semantic Search",
+            "Transformer",
+            "BERT"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 5,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "f1_at_5": 1.0,
+            "mrr": 1.0
+          }
+        },
+        "datasets": {
+          "retrieved": [
+            "CopyleftCultivars/SemiSynthetic_Composting_Knowledge_For_Agriculture",
+            "AswiN037/tamil-question-answering-dataset",
+            "deep-learning-analytics/arxiv_small_nougat",
+            "expertailab/fine-grained-medical-reasoning",
+            "CopyleftCultivars/SemiSynthetic_Data_For_Regenerative_Farming_Agriculture"
+          ],
+          "ground_truth": [
+            "deep-learning-analytics/arxiv_small_nougat",
+            "AswiN037/tamil-question-answering-dataset",
+            "SQuAD"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 3,
+            "hit_at_1": 0,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 0.4,
+            "recall_at_5": 0.6666666666666666,
+            "f1_at_5": 0.5,
+            "mrr": 0.5
+          }
+        },
+        "papers": {
+          "retrieved": [
+            "Retrieval-Augmented Generation (RAG) for Document-Based Question Answering",
+            "Evaluation of Large Language Models Enhanced with Retrieval-Augmented Generation: A Literature Review",
+            "WiRAG: Retrieval-Augmented Generation with Large Language Model for WiFi-Based Human Activity Recognition",
+            "Evaluating Multi-Hop Question Answering Performance Across Vector-Based, Graph-Based, and Hybrid RAG Architectures",
+            "Privacy-Preserving RAG System for Personal Document Question Answering"
+          ],
+          "ground_truth": [
+            "Retrieval-Augmented Generation (RAG) for Document-Based Question Answering",
+            "Evaluation of Large Language Models Enhanced with Retrieval-Augmented Generation: A Literature Review",
+            "Evaluating Multi-Hop Question Answering Performance Across Vector-Based, Graph-Based, and Hybrid RAG Architectures",
+            "Privacy-Preserving RAG System for Personal Document Question Answering",
+            "WiRAG: Retrieval-Augmented Generation with Large Language Model for WiFi-Based Human Activity Recognition"
+          ],
+          "metrics": {
+            "retrieved_count": 5,
+            "ground_truth_count": 5,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 1.0,
+            "recall_at_5": 1.0,
+            "f1_at_5": 1.0,
+            "mrr": 1.0
+          }
+        },
+        "similar_projects": {
+          "retrieved": [
+            "RAG-Based Research Paper Assistant",
+            "AI Customer Support Chatbot"
+          ],
+          "ground_truth": [
+            "RAG-Based Research Paper Assistant"
+          ],
+          "metrics": {
+            "retrieved_count": 2,
+            "ground_truth_count": 1,
+            "hit_at_1": 1,
+            "hit_at_3": 1,
+            "hit_at_5": 1,
+            "precision_at_5": 0.5,
+            "recall_at_5": 1.0,
+            "f1_at_5": 0.6666666666666666,
+            "mrr": 1.0
+          }
+        }
+      }
+    }
+  ],
+  "paper_coverage": {
+    "Computer Vision": {
+      "ground_truth_paper_count": 4,
+      "paper_evaluation_available": true
+    },
+    "Agriculture": {
+      "ground_truth_paper_count": 0,
+      "paper_evaluation_available": false
+    },
+    "Healthcare AI": {
+      "ground_truth_paper_count": 5,
+      "paper_evaluation_available": true
+    },
+    "Cybersecurity": {
+      "ground_truth_paper_count": 0,
+      "paper_evaluation_available": false
+    },
+    "Education": {
+      "ground_truth_paper_count": 0,
+      "paper_evaluation_available": false
+    },
+    "Generative AI": {
+      "ground_truth_paper_count": 5,
+      "paper_evaluation_available": true
+    }
+  }
+}

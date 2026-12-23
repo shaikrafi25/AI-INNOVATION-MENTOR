@@ -1,0 +1,353 @@
+[
+  {
+    "id": "cv_2026_001",
+    "title": "VOCAL: Visual Odometry via ContrAstive Learning",
+    "year": 2026,
+    "venue": "2026 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+    "conference_dates": "2026-03-06 to 2026-03-10",
+    "doi": "10.1109/WACV61042.2026.00322",
+    "domain": "Computer_Vision",
+    "subcategory": "Visual_Odometry",
+    "type": "implementation",
+    "problem": "Improve visual odometry by learning visual representations that correspond to camera states while improving interpretability and multimodal compatibility.",
+    "methodology": "Reframes visual odometry as a label-ranking problem and combines Bayesian inference with representation learning so that similar camera states form consistent and spatially coherent latent representations.",
+    "models_or_methods": [
+      "VOCAL",
+      "Bayesian inference",
+      "Contrastive/representation learning"
+    ],
+    "dataset": "KITTI",
+    "evaluation": "Extensive evaluation on KITTI for visual odometry.",
+    "results": "Reports improved interpretability and flexibility for visual odometry compared with conventional approaches.",
+    "limitations": [
+      "Primarily evaluated in visual-odometry settings",
+      "Generalization to substantially different environments requires further validation"
+    ],
+    "relevance_to_ai_innovation_mentor": "Medium. Useful as a current computer-vision research example and for future multimodal extensions.",
+    "keywords": [
+      "visual odometry",
+      "contrastive learning",
+      "Bayesian inference",
+      "KITTI",
+      "representation learning"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true
+    }
+  },
+  {
+    "id": "cv_2026_002",
+    "title": "SFMamba3D: A Spatial-Frequency Dual-Branch Mamba Network for 3D Medical Image Segmentation",
+    "year": 2026,
+    "venue": "2026 Asia Conference on Computer Vision, Image Processing and Pattern Recognition (CVIPPR)",
+    "conference_dates": "2026-05-22 to 2026-05-24",
+    "doi": "10.1109/CVIPPR69607.2026.11604503",
+    "domain": "Computer_Vision",
+    "subcategory": "Medical_Image_Segmentation",
+    "type": "implementation",
+    "problem": "Accurately segment heterogeneous 3D brain-tumor regions while handling large volumetric context, class imbalance, and boundary accuracy.",
+    "methodology": "Uses a spatial-frequency dual-branch Mamba architecture, frequency-aware gating, and a hybrid segmentation loss to combine local texture, structural context, small-target recall, and boundary supervision.",
+    "models_or_methods": [
+      "SFMamba3D",
+      "Mamba",
+      "Frequency-Aware Gating",
+      "Hybrid Segmentation Loss"
+    ],
+    "dataset": "BraTS 2021",
+    "evaluation": {
+      "WT_Dice": "92.9%",
+      "TC_Dice": "90.2%",
+      "ET_Dice": "88.4%",
+      "WT_HD95": "3.16 mm",
+      "TC_HD95": "10.05 mm",
+      "ET_HD95": "13.17 mm"
+    },
+    "results": "Achieves state-of-the-art performance across the reported Dice and HD95 metrics on BraTS 2021.",
+    "limitations": [
+      "Focused on 3D medical segmentation",
+      "Requires volumetric medical imaging data and substantial computation"
+    ],
+    "relevance_to_ai_innovation_mentor": "Medium. Important for understanding modern vision architectures and medical-AI research, but not directly part of the mentor's core RAG pipeline.",
+    "keywords": [
+      "3D segmentation",
+      "Mamba",
+      "medical imaging",
+      "BraTS 2021",
+      "brain tumor",
+      "frequency-aware learning"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true
+    }
+  },
+  {
+    "id": "cv_2026_003",
+    "title": "Computer Vision-Powered Smart Attendance and Behavior Monitoring System for Early Detection of Student Disengagement",
+    "year": 2026,
+    "venue": "2026 1st International Conference on Emerging Trends in Advancements and Applications of Computational Intelligence Techniques (ETAACT)",
+    "conference_dates": "2026-04-10 to 2026-04-11",
+    "doi": "10.1109/ETAACT69135.2026.11542033",
+    "domain": "Computer_Vision",
+    "subcategory": "Education_Computer_Vision",
+    "type": "implementation",
+    "problem": "Detect student attendance, behavior, temporal disengagement patterns, and classroom interaction more effectively than single-frame monitoring.",
+    "methodology": "Introduces STAG-Net, a Spatio-Temporal Attention Graph Network that represents students as graph nodes and uses dynamic attention to detect early disengagement.",
+    "models_or_methods": [
+      "STAG-Net",
+      "Spatio-temporal graph attention",
+      "CNN",
+      "ResNet50",
+      "CNN-LSTM"
+    ],
+    "dataset": "Classroom/student behavior data; exact public dataset name is not safely exposed in the IEEE record.",
+    "evaluation": {
+      "accuracy": "96.8%",
+      "precision": "95.4%",
+      "recall": "94.9%",
+      "F1": "95.1%"
+    },
+    "results": "STAG-Net reports 96.8% accuracy and outperforms the cited CNN, ResNet50, and CNN-LSTM comparison methods.",
+    "limitations": [
+      "Education/classroom-specific setting",
+      "Exact dataset details require full-text verification",
+      "Behavior monitoring raises privacy and deployment considerations"
+    ],
+    "relevance_to_ai_innovation_mentor": "High as an education-domain computer-vision example. It shows how AI can monitor learning behavior and support personalized educational interventions.",
+    "keywords": [
+      "computer vision",
+      "student engagement",
+      "STAG-Net",
+      "education",
+      "behavior monitoring",
+      "graph attention"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true
+    }
+  },
+  {
+    "id": "cv_2026_004",
+    "title": "T-Mamba: A Unified Framework With Long-Range Dependency in Dual-Domain for 2D & 3D Tooth Segmentation",
+    "year": 2026,
+    "venue": "IEEE Transactions on Multimedia",
+    "volume": "28",
+    "pages": "5344-5356",
+    "publication_date": "2026-02-27",
+    "doi": "10.1109/TMM.2026.3668475",
+    "domain": "Computer_Vision",
+    "subcategory": "Medical_Image_Segmentation",
+    "type": "implementation",
+    "problem": "Segment teeth in noisy, low-contrast 2D and 3D dental images while efficiently modeling long-range dependencies.",
+    "methodology": "Introduces T-Mamba, integrating frequency-based features, shared bi-positional encoding, Vision Mamba, and a gate-selection unit for adaptive fusion of spatial and frequency features.",
+    "models_or_methods": [
+      "T-Mamba",
+      "Vision Mamba",
+      "Frequency features",
+      "Bi-positional encoding"
+    ],
+    "dataset": [
+      "3D dental CBCT dataset",
+      "TED 2D dental X-ray dataset introduced by the paper"
+    ],
+    "evaluation": "Extensive experiments on 3D dental CBCT data and the proposed TED dataset.",
+    "results": "Reports new state-of-the-art performance on both the 3D dental CBCT dataset and the proposed 2D TED dataset.",
+    "limitations": [
+      "Focused on dental image segmentation",
+      "Clinical generalization requires validation across additional institutions and imaging conditions"
+    ],
+    "relevance_to_ai_innovation_mentor": "Medium. Useful as a strong 2026 example of modern Mamba-based computer vision and dataset creation.",
+    "keywords": [
+      "T-Mamba",
+      "Vision Mamba",
+      "tooth segmentation",
+      "dental imaging",
+      "CBCT",
+      "TED"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true
+    }
+  },
+  {
+    "id": "cv_2026_005",
+    "title": "H3Former: Hypergraph-Based Semantic-Aware Aggregation via Hyperbolic Hierarchical Contrastive Loss for Fine-Grained Visual Classification",
+    "year": 2026,
+    "venue": "IEEE Transactions on Image Processing",
+    "volume": "35",
+    "pages": "7728-7741",
+    "publication_date": "2026-07-17",
+    "doi": "10.1109/TIP.2026.3712338",
+    "domain": "Computer_Vision",
+    "subcategory": "Fine_Grained_Visual_Classification",
+    "type": "implementation",
+    "problem": "Improve fine-grained visual classification by modeling high-order semantic relationships and hierarchical category structure.",
+    "methodology": "Introduces a Semantic-Aware Aggregation Module that dynamically constructs weighted hypergraphs among tokens and a Hyperbolic Hierarchical Contrastive Loss to preserve hierarchical semantic relationships.",
+    "models_or_methods": [
+      "H3Former",
+      "Hypergraph convolution",
+      "Hyperbolic representation",
+      "Hierarchical contrastive learning"
+    ],
+    "dataset": "Four standard fine-grained visual classification benchmarks; exact benchmark names should be confirmed from the full paper before insertion.",
+    "evaluation": "Comprehensive experiments across four fine-grained visual classification benchmarks.",
+    "results": "The proposed framework demonstrates superior performance across the reported benchmarks.",
+    "limitations": [
+      "Fine-grained classification focus",
+      "Hypergraph and hyperbolic components increase model complexity"
+    ],
+    "relevance_to_ai_innovation_mentor": "Medium. Useful for the computer-vision knowledge base and for understanding advanced representation-learning techniques.",
+    "keywords": [
+      "H3Former",
+      "fine-grained classification",
+      "hypergraph",
+      "hyperbolic learning",
+      "contrastive learning"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true
+    }
+  },
+  {
+    "id": "cv_2026_006",
+    "title": "DMFusion: Degradation-Customized Mixture-of-Experts With Adaptive Discrimination for Multi-Modal Image Fusion",
+    "year": 2026,
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "volume": "36",
+    "issue": "6",
+    "pages": "8506-8521",
+    "publication_date": "2026-02-06",
+    "doi": "10.1109/TCSVT.2026.3661209",
+    "domain": "Computer_Vision",
+    "subcategory": "Multimodal_Image_Fusion",
+    "type": "implementation",
+    "problem": "Fuse images from different modalities while adapting to modality-specific degradation.",
+    "methodology": "Uses a degradation-customized mixture-of-experts design with adaptive discrimination to learn complementary information across multiple imaging modalities.",
+    "models_or_methods": [
+      "DMFusion",
+      "Mixture-of-Experts",
+      "Adaptive discrimination"
+    ],
+    "dataset": "Multiple multimodal image-fusion benchmarks; exact dataset names should be confirmed from the full paper before insertion.",
+    "evaluation": "Extensive comparison with state-of-the-art image-fusion methods and downstream tasks.",
+    "results": "The proposed method demonstrates competitive or superior fusion quality and downstream utility across the reported experiments.",
+    "limitations": [
+      "Multi-expert architecture adds complexity",
+      "Performance depends on modality and degradation characteristics"
+    ],
+    "relevance_to_ai_innovation_mentor": "Medium. Relevant to future multimodal extensions where text, images, and other project evidence may need to be combined.",
+    "keywords": [
+      "image fusion",
+      "multimodal",
+      "mixture of experts",
+      "adaptive discrimination",
+      "computer vision"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true
+    }
+  },
+  {
+    "id": "cv_2026_007",
+    "title": "AWM-Fuse: Multi-Modality Image Fusion for Adverse Weather via Global and Local Text Perception",
+    "year": 2026,
+    "venue": "IEEE Transactions on Image Processing",
+    "volume": "35",
+    "pages": "5151-5164",
+    "publication_date": "2026-05-12",
+    "doi": "10.1109/TIP.2026.3690324",
+    "domain": "Computer_Vision",
+    "subcategory": "Adverse_Weather_Image_Fusion",
+    "type": "implementation",
+    "problem": "Recover useful visual information when visible images are degraded by rain, haze, snow, and other adverse weather conditions.",
+    "methodology": "Uses global and local text perception to improve infrared-visible image fusion and cross-modal interaction under adverse weather.",
+    "models_or_methods": [
+      "AWM-Fuse",
+      "Infrared-visible image fusion",
+      "Global text perception",
+      "Local text perception"
+    ],
+    "dataset": "Multiple adverse-weather image-fusion benchmarks; exact dataset names should be confirmed from the full paper before insertion.",
+    "evaluation": "Experiments under complex weather conditions and on multiple downstream tasks.",
+    "results": "Reports consistent improvements over state-of-the-art methods under complex weather conditions and across downstream tasks.",
+    "limitations": [
+      "Focused on adverse-weather multimodal fusion",
+      "Requires paired/multimodal imaging information"
+    ],
+    "relevance_to_ai_innovation_mentor": "Medium. Useful for future multimodal evidence processing and robust vision modules.",
+    "keywords": [
+      "AWM-Fuse",
+      "image fusion",
+      "adverse weather",
+      "infrared",
+      "visible image",
+      "multimodal vision"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true
+    }
+  },
+  {
+    "id": "cv_2026_008",
+    "title": "Robust-LaneNet: A Lightweight CNN Model for Autonomous Vehicle System in Adverse Visual Conditions",
+    "year": 2026,
+    "venue": "2026 IEEE International Conference on Interdisciplinary Approaches in Technology and Management for Social Innovation (IATMSI)",
+    "conference_dates": "2026-03-12 to 2026-03-14",
+    "doi": "10.1109/IATMSI68868.2026.11466263",
+    "domain": "Computer_Vision",
+    "subcategory": "Autonomous_Driving",
+    "type": "implementation",
+    "problem": "Perform reliable lane detection in rain, fog, glare, and other adverse visual conditions while maintaining real-time performance on embedded automotive systems.",
+    "methodology": "Introduces an end-to-end lightweight CNN with weather-aware data augmentation for robust lane detection without additional multi-stage or sensor-fusion processing.",
+    "models_or_methods": [
+      "Robust-LaneNet",
+      "Lightweight CNN",
+      "Weather-aware augmentation"
+    ],
+    "dataset": "CULane",
+    "evaluation": {
+      "mAP@0.5": "95.10%",
+      "FPS": "325"
+    },
+    "results": "Reports 95.10% mAP@0.5 and 325 FPS on CULane, demonstrating real-time performance under difficult visual conditions.",
+    "limitations": [
+      "Lane-detection-specific",
+      "Performance may vary across road and camera configurations"
+    ],
+    "relevance_to_ai_innovation_mentor": "Low-to-medium. Useful as a practical example of efficient computer vision and real-time deployment.",
+    "keywords": [
+      "lane detection",
+      "autonomous driving",
+      "CNN",
+      "CULane",
+      "adverse weather",
+      "real-time vision"
+    ],
+    "source_verification": {
+      "ieee_xplore": true,
+      "actual_2026_publication_or_conference": true,
+      "developed_or_implemented_method": true,
+      "strict_2026_collection": true
+    }
+  }
+]

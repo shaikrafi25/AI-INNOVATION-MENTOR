@@ -1,0 +1,579 @@
+{
+  "evaluation_type": "baseline",
+  "evaluation_date": "2026-09-08T23:05:25.142889",
+  "api_url": "http://127.0.0.1:8000/api/v1/project/analyze",
+  "total_projects": 6,
+  "successful_projects": 6,
+  "failed_projects": 0,
+  "success_rate": 100.0,
+  "average_response_time_seconds": 3.725,
+  "total_execution_time_seconds": 22.38,
+  "average_feasibility_score": 70.0,
+  "results": [
+    {
+      "domain": "Computer Vision",
+      "title": "AI-Based Traffic Sign Recognition",
+      "success": true,
+      "status_code": 200,
+      "response_time_seconds": 3.756,
+      "feasibility_score": 70,
+      "recommended_models": [],
+      "recommended_datasets": [],
+      "research_guidance_count": 0,
+      "risk_count": 2,
+      "improvement_count": 3,
+      "retrieval_metrics": {
+        "algorithm_count": 5,
+        "dataset_count": 5,
+        "paper_count": 5,
+        "similar_project_count": 2,
+        "average_algorithm_relevance": 0.622,
+        "top_algorithm_relevance": 0.9214,
+        "algorithm_relevance_above_0_5": 3,
+        "algorithm_relevance_above_0_7": 3
+      },
+      "retrieved_algorithms": [
+        {
+          "name": "Convolutional Neural Network (CNN)",
+          "relevance_score": 0.9214,
+          "distance": 0.5274776220321655
+        },
+        {
+          "name": "Transfer Learning",
+          "relevance_score": 0.9009,
+          "distance": 0.5317587852478027
+        },
+        {
+          "name": "ResNet",
+          "relevance_score": 0.861,
+          "distance": 0.6125386357307434
+        },
+        {
+          "name": "BERT",
+          "relevance_score": 0.2165,
+          "distance": 0.6998152136802673
+        },
+        {
+          "name": "Embeddings",
+          "relevance_score": 0.2102,
+          "distance": 0.6647542715072632
+        }
+      ],
+      "retrieved_datasets": [
+        {
+          "name": "Hibou-Foundation/computer-vision",
+          "distance": 0.6510438323020935
+        },
+        {
+          "name": "Sayali9141/traffic_signal_images",
+          "distance": 0.4765971899032593
+        },
+        {
+          "name": "Q-b1t/puzzlebot_traffic_signals",
+          "distance": 0.48290887475013733
+        },
+        {
+          "name": "GTSRB",
+          "distance": 0.48686110973358154
+        },
+        {
+          "name": "CIFAR-10",
+          "distance": 0.6656638383865356
+        }
+      ],
+      "retrieved_papers": [
+        {
+          "title": "Robust-LaneNet: A Lightweight CNN Model for Autonomous Vehicle System in Adverse Visual Conditions",
+          "year": "2026",
+          "domain": "Computer_Vision",
+          "distance": 0.6076380610466003
+        },
+        {
+          "title": "AWM-Fuse: Multi-Modality Image Fusion for Adverse Weather via Global and Local Text Perception",
+          "year": "2026",
+          "domain": "Computer_Vision",
+          "distance": 0.6693358421325684
+        },
+        {
+          "title": "VOCAL: Visual Odometry via ContrAstive Learning",
+          "year": "2026",
+          "domain": "Computer_Vision",
+          "distance": 0.6772097945213318
+        },
+        {
+          "title": "Computer Vision-Powered Smart Attendance and Behavior Monitoring System for Early Detection of Student Disengagement",
+          "year": "2026",
+          "domain": "Computer_Vision",
+          "distance": 0.6799324750900269
+        },
+        {
+          "title": "DMFusion: Degradation-Customized Mixture-of-Experts With Adaptive Discrimination for Multi-Modal Image Fusion",
+          "year": "2026",
+          "domain": "Computer_Vision",
+          "distance": 0.7038015723228455
+        }
+      ],
+      "similar_projects": [
+        {
+          "title": "AI Traffic Sign Recognition",
+          "domain": "Computer Vision",
+          "distance": 0.32649579644203186
+        },
+        {
+          "title": "AI-Based Crop Disease Detection",
+          "domain": "Computer Vision",
+          "distance": 0.5345564484596252
+        }
+      ]
+    },
+    {
+      "domain": "Agriculture",
+      "title": "AI-Based Crop Disease Detection",
+      "success": true,
+      "status_code": 200,
+      "response_time_seconds": 3.81,
+      "feasibility_score": 70,
+      "recommended_models": [],
+      "recommended_datasets": [],
+      "research_guidance_count": 0,
+      "risk_count": 2,
+      "improvement_count": 3,
+      "retrieval_metrics": {
+        "algorithm_count": 5,
+        "dataset_count": 5,
+        "paper_count": 0,
+        "similar_project_count": 0,
+        "average_algorithm_relevance": 0.5898,
+        "top_algorithm_relevance": 0.8566,
+        "algorithm_relevance_above_0_5": 3,
+        "algorithm_relevance_above_0_7": 3
+      },
+      "retrieved_algorithms": [
+        {
+          "name": "Convolutional Neural Network (CNN)",
+          "relevance_score": 0.8566,
+          "distance": 0.5260204076766968
+        },
+        {
+          "name": "Transfer Learning",
+          "relevance_score": 0.8373,
+          "distance": 0.5208803415298462
+        },
+        {
+          "name": "ResNet",
+          "relevance_score": 0.8311,
+          "distance": 0.5702236890792847
+        },
+        {
+          "name": "Semantic Search",
+          "relevance_score": 0.2121,
+          "distance": 0.6470731496810913
+        },
+        {
+          "name": "Random Forest",
+          "relevance_score": 0.2118,
+          "distance": 0.6970362067222595
+        }
+      ],
+      "retrieved_datasets": [
+        {
+          "name": "Saon110/bd-crop-vegetable-plant-disease-dataset",
+          "distance": 0.4803895354270935
+        },
+        {
+          "name": "DigiGreen/Crop_Disease_Images",
+          "distance": 0.4657103717327118
+        },
+        {
+          "name": "Mobiusi/Crop-Pest-and-Disease-Classification-Dataset",
+          "distance": 0.4452827572822571
+        },
+        {
+          "name": "electricsheepafrica/africa-synth-agriculture-crop-disease-pest-incidents-nigeria",
+          "distance": 0.5633354187011719
+        },
+        {
+          "name": "PlantVillage",
+          "distance": 0.43837597966194153
+        }
+      ],
+      "retrieved_papers": [],
+      "similar_projects": []
+    },
+    {
+      "domain": "Healthcare AI",
+      "title": "AI-Based Heart Disease Prediction",
+      "success": true,
+      "status_code": 200,
+      "response_time_seconds": 3.61,
+      "feasibility_score": 70,
+      "recommended_models": [],
+      "recommended_datasets": [],
+      "research_guidance_count": 0,
+      "risk_count": 2,
+      "improvement_count": 3,
+      "retrieval_metrics": {
+        "algorithm_count": 5,
+        "dataset_count": 5,
+        "paper_count": 5,
+        "similar_project_count": 1,
+        "average_algorithm_relevance": 0.5926,
+        "top_algorithm_relevance": 0.8779,
+        "algorithm_relevance_above_0_5": 3,
+        "algorithm_relevance_above_0_7": 1
+      },
+      "retrieved_algorithms": [
+        {
+          "name": "XGBoost",
+          "relevance_score": 0.8779,
+          "distance": 0.6865242719650269
+        },
+        {
+          "name": "Random Forest",
+          "relevance_score": 0.6302,
+          "distance": 0.6646314859390259
+        },
+        {
+          "name": "Logistic Regression",
+          "relevance_score": 0.5284,
+          "distance": 0.6818195581436157
+        },
+        {
+          "name": "Transfer Learning",
+          "relevance_score": 0.4648,
+          "distance": 0.6232342720031738
+        },
+        {
+          "name": "Convolutional Neural Network (CNN)",
+          "relevance_score": 0.4617,
+          "distance": 0.6508034467697144
+        }
+      ],
+      "retrieved_datasets": [
+        {
+          "name": "nezahatkorkmaz/heart-disease-dataset",
+          "distance": 0.48266762495040894
+        },
+        {
+          "name": "buio/heart-disease",
+          "distance": 0.45360901951789856
+        },
+        {
+          "name": "sayanroy058/Heart_Disease_Dataset",
+          "distance": 0.45969364047050476
+        },
+        {
+          "name": "HHS-Official/heart-disease-mortality-data-among-us-adults-35-by",
+          "distance": 0.5196555256843567
+        },
+        {
+          "name": "niclasclassen/robustness-of-transferability-estimation-metrics-for-medical-imaging",
+          "distance": 0.6693406105041504
+        }
+      ],
+      "retrieved_papers": [
+        {
+          "title": "Secure and Privacy-Preserving Healthcare Data Management Using AI-Based Intrusion Detection Models",
+          "year": "2026",
+          "domain": "Healthcare_Medical_AI",
+          "distance": 0.6181904077529907
+        },
+        {
+          "title": "An AI-Powered Adaptive Intrusion Detection System for Smart Healthcare Networks",
+          "year": "2026",
+          "domain": "Healthcare_Medical_AI",
+          "distance": 0.6410422325134277
+        },
+        {
+          "title": "Physio-Mamba: Physiologically-Guided Mamba Network for Continuous Calibration-Free ABP Reconstruction from PPG",
+          "year": "2026",
+          "domain": "Healthcare_Medical_AI",
+          "distance": 0.6769110560417175
+        },
+        {
+          "title": "Dual-Granularity Intracranial Hemorrhage Detection Based on Multiple Instance Learning",
+          "year": "2026",
+          "domain": "Healthcare_Medical_AI",
+          "distance": 0.6774231195449829
+        },
+        {
+          "title": "DiaShoe: A Smart Shoe for Diabetic Health - Monitoring with Gait and Nanoclimate Sensing",
+          "year": "2026",
+          "domain": "Healthcare_Medical_AI",
+          "distance": 0.7067083716392517
+        }
+      ],
+      "similar_projects": [
+        {
+          "title": "AI Medical Image Classification",
+          "domain": "Healthcare AI",
+          "distance": 0.5419377088546753
+        }
+      ]
+    },
+    {
+      "domain": "Cybersecurity",
+      "title": "AI-Based Network Intrusion Detection System",
+      "success": true,
+      "status_code": 200,
+      "response_time_seconds": 3.783,
+      "feasibility_score": 70,
+      "recommended_models": [],
+      "recommended_datasets": [],
+      "research_guidance_count": 0,
+      "risk_count": 2,
+      "improvement_count": 3,
+      "retrieval_metrics": {
+        "algorithm_count": 5,
+        "dataset_count": 5,
+        "paper_count": 0,
+        "similar_project_count": 0,
+        "average_algorithm_relevance": 0.6722,
+        "top_algorithm_relevance": 0.9283,
+        "algorithm_relevance_above_0_5": 3,
+        "algorithm_relevance_above_0_7": 3
+      },
+      "retrieved_algorithms": [
+        {
+          "name": "Isolation Forest",
+          "relevance_score": 0.9283,
+          "distance": 0.5930079817771912
+        },
+        {
+          "name": "Random Forest",
+          "relevance_score": 0.8671,
+          "distance": 0.6472078561782837
+        },
+        {
+          "name": "XGBoost",
+          "relevance_score": 0.8662,
+          "distance": 0.655177116394043
+        },
+        {
+          "name": "Convolutional Neural Network (CNN)",
+          "relevance_score": 0.3766,
+          "distance": 0.6523188352584839
+        },
+        {
+          "name": "Transformer",
+          "relevance_score": 0.3228,
+          "distance": 0.6410916447639465
+        }
+      ],
+      "retrieved_datasets": [
+        {
+          "name": "pyToshka/network-intrusion-detection",
+          "distance": 0.4922906160354614
+        },
+        {
+          "name": "CICIDS2017",
+          "distance": 0.5103664398193359
+        },
+        {
+          "name": "Sanjana7787/Network-Intrusion-Detection-System",
+          "distance": 0.4889015555381775
+        },
+        {
+          "name": "jcordon5/cybersecurity-rules",
+          "distance": 0.5345551371574402
+        },
+        {
+          "name": "WhitzardAgent/CyberSecurity-1M",
+          "distance": 0.5373326539993286
+        }
+      ],
+      "retrieved_papers": [],
+      "similar_projects": []
+    },
+    {
+      "domain": "Education",
+      "title": "AI-Based Student Performance Prediction",
+      "success": true,
+      "status_code": 200,
+      "response_time_seconds": 3.811,
+      "feasibility_score": 70,
+      "recommended_models": [],
+      "recommended_datasets": [],
+      "research_guidance_count": 0,
+      "risk_count": 2,
+      "improvement_count": 3,
+      "retrieval_metrics": {
+        "algorithm_count": 5,
+        "dataset_count": 5,
+        "paper_count": 0,
+        "similar_project_count": 0,
+        "average_algorithm_relevance": 0.7182,
+        "top_algorithm_relevance": 0.8527,
+        "algorithm_relevance_above_0_5": 4,
+        "algorithm_relevance_above_0_7": 3
+      },
+      "retrieved_algorithms": [
+        {
+          "name": "Random Forest",
+          "relevance_score": 0.8527,
+          "distance": 0.5981606245040894
+        },
+        {
+          "name": "XGBoost",
+          "relevance_score": 0.8511,
+          "distance": 0.6116525530815125
+        },
+        {
+          "name": "K-Means Clustering",
+          "relevance_score": 0.7967,
+          "distance": 0.6511768698692322
+        },
+        {
+          "name": "Logistic Regression",
+          "relevance_score": 0.6536,
+          "distance": 0.6797173023223877
+        },
+        {
+          "name": "Transfer Learning",
+          "relevance_score": 0.4367,
+          "distance": 0.6064413189888
+        }
+      ],
+      "retrieved_datasets": [
+        {
+          "name": "neuralsorcerer/student-performance",
+          "distance": 0.5233272314071655
+        },
+        {
+          "name": "ErrorER123/student-performance",
+          "distance": 0.5440493822097778
+        },
+        {
+          "name": "Romina719/student-performance-edquad",
+          "distance": 0.49082958698272705
+        },
+        {
+          "name": "michaelozon/student-performance-factors-analysis-michael-ozon",
+          "distance": 0.45766526460647583
+        },
+        {
+          "name": "mstz/student_performance",
+          "distance": 0.5122760534286499
+        }
+      ],
+      "retrieved_papers": [],
+      "similar_projects": []
+    },
+    {
+      "domain": "Generative AI",
+      "title": "RAG-Based Research Paper Assistant",
+      "success": true,
+      "status_code": 200,
+      "response_time_seconds": 3.582,
+      "feasibility_score": 70,
+      "recommended_models": [],
+      "recommended_datasets": [],
+      "research_guidance_count": 0,
+      "risk_count": 2,
+      "improvement_count": 3,
+      "retrieval_metrics": {
+        "algorithm_count": 5,
+        "dataset_count": 5,
+        "paper_count": 5,
+        "similar_project_count": 2,
+        "average_algorithm_relevance": 0.8108,
+        "top_algorithm_relevance": 0.8603,
+        "algorithm_relevance_above_0_5": 5,
+        "algorithm_relevance_above_0_7": 5
+      },
+      "retrieved_algorithms": [
+        {
+          "name": "RAG",
+          "relevance_score": 0.8603,
+          "distance": 0.3936588764190674
+        },
+        {
+          "name": "Embeddings",
+          "relevance_score": 0.8573,
+          "distance": 0.5206297039985657
+        },
+        {
+          "name": "Transformer",
+          "relevance_score": 0.8353,
+          "distance": 0.5764045715332031
+        },
+        {
+          "name": "BERT",
+          "relevance_score": 0.7852,
+          "distance": 0.6201624274253845
+        },
+        {
+          "name": "Semantic Search",
+          "relevance_score": 0.7157,
+          "distance": 0.5326688289642334
+        }
+      ],
+      "retrieved_datasets": [
+        {
+          "name": "AswiN037/tamil-question-answering-dataset",
+          "distance": 0.53019118309021
+        },
+        {
+          "name": "expertailab/fine-grained-medical-reasoning",
+          "distance": 0.6177899837493896
+        },
+        {
+          "name": "CopyleftCultivars/SemiSynthetic_Composting_Knowledge_For_Agriculture",
+          "distance": 0.49756336212158203
+        },
+        {
+          "name": "deep-learning-analytics/arxiv_small_nougat",
+          "distance": 0.537804365158081
+        },
+        {
+          "name": "ClimatePolicyRadar/global-stocktake-documents",
+          "distance": 0.647097110748291
+        }
+      ],
+      "retrieved_papers": [
+        {
+          "title": "Retrieval-Augmented Generation (RAG) for Document-Based Question Answering",
+          "year": "2026",
+          "domain": "LLM_RAG",
+          "distance": 0.4816560745239258
+        },
+        {
+          "title": "Evaluation of Large Language Models Enhanced with Retrieval-Augmented Generation: A Literature Review",
+          "year": "2026",
+          "domain": "LLM_RAG",
+          "distance": 0.48248401284217834
+        },
+        {
+          "title": "WiRAG: Retrieval-Augmented Generation with Large Language Model for WiFi-Based Human Activity Recognition",
+          "year": "2026",
+          "domain": "LLM_RAG",
+          "distance": 0.5331762433052063
+        },
+        {
+          "title": "Evaluating Multi-Hop Question Answering Performance Across Vector-Based, Graph-Based, and Hybrid RAG Architectures",
+          "year": "2026",
+          "domain": "LLM_RAG",
+          "distance": 0.5626795887947083
+        },
+        {
+          "title": "LLM-Enhanced RAG System for Multilingual Fake News Detection",
+          "year": "2026",
+          "domain": "LLM_RAG",
+          "distance": 0.573080837726593
+        }
+      ],
+      "similar_projects": [
+        {
+          "title": "RAG-Based Research Paper Assistant",
+          "domain": "Generative AI",
+          "distance": 0.3194194436073303
+        },
+        {
+          "title": "AI Customer Support Chatbot",
+          "domain": "Generative AI",
+          "distance": 0.5201728343963623
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+[
+  {
+    "id": "project_001",
+    "type": "project",
+    "title": "AI-Based Crop Disease Detection",
+    "year": "",
+    "domain": "Computer Vision",
+    "url": "",
+    "authors": "",
+    "abstract": "",
+    "original_metadata": {
+      "difficulty": "Intermediate",
+      "project_id": "project_001",
+      "domain": "Computer Vision",
+      "title": "AI-Based Crop Disease Detection",
+      "type": "project"
+    },
+    "original_document": "Title: AI-Based Crop Disease Detection\nDomain: Computer Vision\nProblem Statement: Detect crop diseases from leaf images using deep learning.\nDescription: A system that analyzes crop leaf images and classifies possible diseases.\nTechnologies: Python, TensorFlow, FastAPI, React\nAlgorithms: CNN, ResNet\nDifficulty: Intermediate\nDataset: PlantVillage\nRequirements: Python, Machine Learning, Deep Learning\nExpected Output: Disease classification with confidence score"
+  },
+  {
+    "id": "project_002",
+    "type": "project",
+    "title": "Student Performance Prediction",
+    "year": "",
+    "domain": "Machine Learning",
+    "url": "",
+    "authors": "",
+    "abstract": "",
+    "original_metadata": {
+      "domain": "Machine Learning",
+      "type": "project",
+      "project_id": "project_002",
+      "title": "Student Performance Prediction",
+      "difficulty": "Beginner"
+    },
+    "original_document": "Title: Student Performance Prediction\nDomain: Machine Learning\nProblem Statement: Predict student academic performance using historical student data.\nDescription: A machine learning system that predicts student performance based on academic and behavioral features.\nTechnologies: Python, Pandas, Scikit-learn, FastAPI\nAlgorithms: Random Forest, XGBoost, Linear Regression\nDifficulty: Beginner\nDataset: Student Performance Dataset\nRequirements: Python, Statistics, Machine Learning\nExpected Output: Predicted student performance score or category"
+  },
+  {
+    "id": "project_003",
+    "type": "project",
+    "title": "AI-Based Fake News Detection",
+    "year": "",
+    "domain": "Natural Language Processing",
+    "url": "",
+    "authors": "",
+    "abstract": "",
+    "original_metadata": {
+      "type": "project",
+      "domain": "Natural Language Processing",
+      "title": "AI-Based Fake News Detection",
+      "project_id": "project_003",
+      "difficulty": "Intermediate"
+    },
+    "original_document": "Title: AI-Based Fake News Detection\nDomain: Natural Language Processing\nProblem Statement: Identify whether a news article is likely to be fake or genuine.\nDescription: An NLP system that analyzes news text and classifies it as fake or real.\nTechnologies: Python, NLP, Scikit-learn, FastAPI\nAlgorithms: TF-IDF, Logistic Regression, BERT\nDifficulty: Intermediate\nDataset: Fake News Dataset\nRequirements: Python, NLP, Machine Learning\nExpected Output: Fake or genuine news classification"
+  },
+  {
+    "id": "project_004",
+    "type": "project",
+    "title": "AI Medical Image Classification",
+    "year": "",
+    "domain": "Healthcare AI",
+    "url": "",
+    "authors": "",
+    "abstract": "",
+    "original_metadata": {
+      "project_id": "project_004",
+      "title": "AI Medical Image Classification",
+      "domain": "Healthcare AI",
+      "type": "project",
+      "difficulty": "Advanced"
+    },
+    "original_document": "Title: AI Medical Image Classification\nDomain: Healthcare AI\nProblem Statement: Classify medical images into predefined diagnostic categories.\nDescription: A deep learning system for classifying medical images and assisting preliminary analysis.\nTechnologies: Python, TensorFlow, OpenCV, FastAPI\nAlgorithms: CNN, ResNet, Transfer Learning\nDifficulty: Advanced\nDataset: Medical Image Dataset\nRequirements: Python, Deep Learning, Computer Vision\nExpected Output: Medical image classification with confidence score"
+  },
+  {
+    "id": "project_005",
+    "type": "project",
+    "title": "RAG-Based Research Paper Assistant",
+    "year": "",
+    "domain": "Generative AI",
+    "url": "",
+    "authors": "",
+    "abstract": "",
+    "original_metadata": {
+      "title": "RAG-Based Research Paper Assistant",
+      "difficulty": "Advanced",
+      "domain": "Generative AI",
+      "type": "project",
+      "project_id": "project_005"
+    },
+    "original_document": "Title: RAG-Based Research Paper Assistant\nDomain: Generative AI\nProblem Statement: Help students understand and search large collections of research papers.\nDescription: A RAG-based assistant that retrieves relevant research papers and generates grounded answers.\nTechnologies: Python, FastAPI, Gemini, ChromaDB, MongoDB\nAlgorithms: RAG, Semantic Search, Embeddings\nDifficulty: Advanced\nDataset: Research Paper Collection\nRequirements: Python, LLM, Vector Database, RAG\nExpected Output: Grounded answers with relevant research papers"
+  },
+  {
+    "id": "project_006",
+    "type": "project",
+    "title": "AI Resume Screening System",
+    "year": "",
+    "domain": "Natural Language Processing",
+    "url": "",
+    "authors": "",
+    "abstract": "",
+    "original_metadata": {
+      "domain": "Natural Language Processing",
+      "title": "AI Resume Screening System",
+      "type": "project",
+      "project_id": "project_006",
+      "difficulty": "Intermediate"
+    },
+    "original_document": "Title: AI Resume Screening System\nDomain: Natural Language Processing\nProblem Statement: Automatically analyze resumes and match candidates with job requirements.\nDescription: An NLP-based system that extracts skills from resumes and calculates job compatibility.\nTechnologies: Python, NLP, FastAPI, MongoDB\nAlgorithms: Named Entity Recognition, Embeddings, Semantic Similarity\nDifficulty: Intermediate\nDataset: Resume Dataset\nRequirements: Python, NLP, Machine Learning\nExpected Output: Candidate-job matching score and extracted skills"
+  },
+  {
+    "id": "project_007",
+    "type": "project",
+    "title": "AI Traffic Sign Recognition",
+    "year": "",
+    "domain": "Computer Vision",
+    "url": "",
+    "authors": "",
+    "abstract": "",
+    "original_metadata": {
+      "difficulty": "Intermediate",
+      "title": "AI Traffic Sign Recognition",
+      "type": "project",
+      "domain": "Computer Vision",
+      "project_id": "project_007"
+    },
+    "original_document": "Title: AI Traffic Sign Recognition\nDomain: Computer Vision\nProblem Statement: Recognize traffic signs from road images.\nDescription: A computer vision system that identifies different types of traffic signs.\nTechnologies: Python, TensorFlow, OpenCV, FastAPI\nAlgorithms: CNN, Transfer Learning\nDifficulty: Intermediate\nDataset: GTSRB\nRequirements: Python, Computer Vision, Deep Learning\nExpected Output: Traffic sign classification"
+  },
+  {
+    "id": "project_008",
+    "type": "project",
+    "title": "AI Customer Support Chatbot",
+    "year": "",
+    "domain": "Generative AI",
+    "url": "",
+    "authors": "",
+    "abstract": "",
+    "original_metadata": {
+      "type": "project",
+      "domain": "Generative AI",
+      "project_id": "project_008",
+      "difficulty": "Intermediate",
+      "title": "AI Customer Support Chatbot"
+    },
+    "original_document": "Title: AI Customer Support Chatbot\nDomain: Generative AI\nProblem Statement: Provide automated responses to customer questions using an AI assistant.\nDescription: A conversational AI system that answers customer questions using a knowledge base.\nTechnologies: Python, Gemini, FastAPI, ChromaDB\nAlgorithms: LLM, RAG, Embeddings\nDifficulty: Intermediate\nDataset: Customer Support Knowledge Base\nRequirements: Python, LLM, RAG\nExpected Output: Context-aware customer support responses"
+  },
+  {
+    "id": "project_009",
+    "type": "project",
+    "title": "AI Network Intrusion Detection",
+    "year": "",
+    "domain": "Cybersecurity AI",
+    "url": "",
+    "authors": "",
+    "abstract": "",
+    "original_metadata": {
+      "difficulty": "Advanced",
+      "project_id": "project_009",
+      "domain": "Cybersecurity AI",
+      "title": "AI Network Intrusion Detection",
+      "type": "project"
+    },
+    "original_document": "Title: AI Network Intrusion Detection\nDomain: Cybersecurity AI\nProblem Statement: Detect suspicious network traffic and potential cyber attacks.\nDescription: A machine learning system that analyzes network traffic and identifies malicious activity.\nTechnologies: Python, Pandas, Scikit-learn, FastAPI\nAlgorithms: Random Forest, XGBoost, Isolation Forest\nDifficulty: Advanced\nDataset: CICIDS2017\nRequirements: Python, Machine Learning, Networking\nExpected Output: Normal or malicious traffic classification"
+  },
+  {
+    "id": "project_010",
+    "type": "project",
+    "title": "AI-Based Personalized Learning Recommendation",
+    "year": "",
+    "domain": "Education AI",
+    "url": "",
+    "authors": "",
+    "abstract": "",
+    "original_metadata": {
+      "domain": "Education AI",
+      "title": "AI-Based Personalized Learning Recommendation",
+      "project_id": "project_010",
+      "difficulty": "Advanced",
+      "type": "project"
+    },
+    "original_document": "Title: AI-Based Personalized Learning Recommendation\nDomain: Education AI\nProblem Statement: Recommend learning resources based on student skills and interests.\nDescription: An AI recommendation system that suggests courses, projects, datasets, and learning resources.\nTechnologies: Python, FastAPI, Gemini, MongoDB, ChromaDB\nAlgorithms: Recommendation System, Embeddings, RAG\nDifficulty: Advanced\nDataset: Educational Resource Dataset\nRequirements: Python, Machine Learning, RAG\nExpected Output: Personalized learning and project recommendations"
+  },
+  {
+    "id": "https:__openalex.org_W2970971581",
+    "type": "project",
+    "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+    "year": "2019",
+    "domain": "deep learning",
+    "url": "http://arxiv.org/abs/1912.01703",
+    "authors": "",
+    "abstract": "Deep learning frameworks have often focused on either usability or speed, but not both. PyTorch is a machine learning library that shows that these two goals are in fact compatible: it provides an imperative and Pythonic programming style that supports code as a model, makes debugging easy and is consistent with other popular scientific computing libraries, while remaining efficient and supporting hardware accelerators such as GPUs. In this paper, we detail the principles that drove the implementation of PyTorch and how they are reflected in its architecture. We emphasize that every aspect of PyTorch is a regular Python program under the full control of its user. We also explain how the careful and pragmatic implementation of the key components of its runtime enables them to work together to achieve compelling performance. We demonstrate the efficiency of individual subsystems, as well as the overall speed of PyTorch on several common benchmarks.",
+    "original_metadata": {
+      "domain": "deep learning",
+      "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+      "url": "http://arxiv.org/abs/1912.01703",
+      "year": "2019"
+    },
+    "original_document": "\nTitle:\nPyTorch: An Imperative Style, High-Performance Deep Learning Library\n\nAuthors:\nAdam Paszke, Sam Gross, Francisco Massa, Adam Lerer, James Bradbury, Gregory Chanan, Trevor Killeen, Zeming Lin, Natalia Gimelshein, Luca Antiga, Alban Desmaison, Andreas Köpf, Edward Z. Yang, Zachary DeVito, Martin Raison, Alykhan Tejani, Sasank Chilamkurthy, Benoit Steiner, Lu Fang, Junjie Bai, Soumith Chintala\n\nDomain:\ndeep learning\n\nYear:\n2019\n\nAbstract:\nDeep learning frameworks have often focused on either usability or speed, but not both. PyTorch is a machine learning library that shows that these two goals are in fact compatible: it provides an imperative and Pythonic programming style that supports code as a model, makes debugging easy and is consistent with other popular scientific computing libraries, while remaining efficient and supporting hardware accelerators such as GPUs. In this paper, we detail the principles that drove the implementation of PyTorch and how they are reflected in its architecture. We emphasize that every aspect of PyTorch is a regular Python program under the full control of its user. We also explain how the careful and pragmatic implementation of the key components of its runtime enables them to work together to achieve compelling performance. We demonstrate the efficiency of individual subsystems, as well as the overall speed of PyTorch on several common benchmarks.\n"
+  },
+  {
+    "id": "https:__openalex.org_W2033819227",
+    "type": "project",
+    "title": "Multiple View Geometry in Computer Vision",
+    "year": "2004",
+    "domain": "computer vision",
+    "url": "https://doi.org/10.1017/cbo9780511811685",
+    "authors": "",
+    "abstract": "A basic problem in computer vision is to understand the structure of a real world scene given several images of it. Techniques for solving this problem are taken from projective geometry and photogrammetry. Here, the authors cover the geometric principles and their algebraic representation in terms of camera projection matrices, the fundamental matrix and the trifocal tensor. The theory and methods of computation of these entities are discussed with real examples, as is their use in the reconstruction of scenes from multiple images. The new edition features an extended introduction covering the key ideas in the book (which itself has been updated with additional examples and appendices) and significant new results which have appeared since the first edition. Comprehensive background material is provided, so readers familiar with linear algebra and basic numerical methods can understand the projective geometry and estimation algorithms presented, and implement the algorithms directly from the book.",
+    "original_metadata": {
+      "domain": "computer vision",
+      "year": "2004",
+      "title": "Multiple View Geometry in Computer Vision",
+      "url": "https://doi.org/10.1017/cbo9780511811685"
+    },
+    "original_document": "\nTitle:\nMultiple View Geometry in Computer Vision\n\nAuthors:\nRichard Hartley, Andrew Zisserman\n\nDomain:\ncomputer vision\n\nYear:\n2004\n\nAbstract:\nA basic problem in computer vision is to understand the structure of a real world scene given several images of it. Techniques for solving this problem are taken from projective geometry and photogrammetry. Here, the authors cover the geometric principles and their algebraic representation in terms of camera projection matrices, the fundamental matrix and the trifocal tensor. The theory and methods of computation of these entities are discussed with real examples, as is their use in the reconstruction of scenes from multiple images. The new edition features an extended introduction covering the key ideas in the book (which itself has been updated with additional examples and appendices) and significant new results which have appeared since the first edition. Comprehensive background material is provided, so readers familiar with linear algebra and basic numerical methods can understand the projective geometry and estimation algorithms presented, and implement the algorithms directly from the book.\n"
+  },
+  {
+    "id": "https:__openalex.org_W2125186487",
+    "type": "project",
+    "title": "Computer vision: algorithms and applications",
+    "year": "2011",
+    "domain": "computer vision",
+    "url": "https://doi.org/10.5860/choice.48-5140",
+    "authors": "",
+    "abstract": "Humans perceive the three-dimensional structure of the world with apparent ease. However, despite all of the recent advances in computer vision research, the dream of having a computer interpret an image at the same level as a two-year old remains elusive. Why is computer vision such a challenging problem and what is the current state of the art? Computer Vision: Algorithms and Applications explores the variety of techniques commonly used to analyze and interpret images. It also describes challenging real-world applications where vision is being successfully used, both for specialized applications such as medical imaging, and for fun, consumer-level tasks such as image editing and stitching, which students can apply to their own personal photos and videos. More than just a source of recipes, this exceptionally authoritative and comprehensive textbook/reference also takes a scientific approach to basic vision problems, formulating physical models of the imaging process before inverting them to produce descriptions of a scene. These problems are also analyzed using statistical models and solved using rigorous engineering techniques Topics and features: structured to support active curricula and project-oriented courses, with tips in the Introduction for using the book in a variety of customized courses; presents exercises at the end of each chapter with a heavy emphasis on testing algorithms and containing numerous suggestions for small mid-term projects; provides additional material and more detailed mathematical topics in the Appendices, which cover linear algebra, numerical techniques, and Bayesian estimation theory; suggests additional reading at the end of each chapter, including the latest research in each sub-field, in addition to a full Bibliography at the end of the book; supplies supplementary course material for students at the associated website, http://szeliski.org/Book/. Suitable for an upper-level undergraduate or graduate-level course in computer science or engineering, this textbook focuses on basic techniques that work under real-world conditions and encourages students to push their creative boundaries. Its design and exposition also make it eminently suitable as a unique reference to the fundamental techniques and current research literature in computer vision.",
+    "original_metadata": {
+      "url": "https://doi.org/10.5860/choice.48-5140",
+      "title": "Computer vision: algorithms and applications",
+      "year": "2011",
+      "domain": "computer vision"
+    },
+    "original_document": "\nTitle:\nComputer vision: algorithms and applications\n\nAuthors:\nRichard Szeliski\n\nDomain:\ncomputer vision\n\nYear:\n2011\n\nAbstract:\nHumans perceive the three-dimensional structure of the world with apparent ease. However, despite all of the recent advances in computer vision research, the dream of having a computer interpret an image at the same level as a two-year old remains elusive. Why is computer vision such a challenging problem and what is the current state of the art? Computer Vision: Algorithms and Applications explores the variety of techniques commonly used to analyze and interpret images. It also describes challenging real-world applications where vision is being successfully used, both for specialized applications such as medical imaging, and for fun, consumer-level tasks such as image editing and stitching, which students can apply to their own personal photos and videos. More than just a source of recipes, this exceptionally authoritative and comprehensive textbook/reference also takes a scientific approach to basic vision problems, formulating physical models of the imaging process before inverting them to produce descriptions of a scene. These problems are also analyzed using statistical models and solved using rigorous engineering techniques Topics and features: structured to support active curricula and project-oriented courses, with tips in the Introduction for using the book in a variety of customized courses; presents exercises at the end of each chapter with a heavy emphasis on testing algorithms and containing numerous suggestions for small mid-term projects; provides additional material and more detailed mathematical topics in the Appendices, which cover linear algebra, numerical techniques, and Bayesian estimation theory; suggests additional reading at the end of each chapter, including the latest research in each sub-field, in addition to a full Bibliography at the end of the book; supplies supplementary course material for students at the associated website, http://szeliski.org/Book/. Suitable for an upper-level undergraduate or graduate-level course in computer science or engineering, this textbook focuses on basic techniques that work under real-world conditions and encourages students to push their creative boundaries. Its design and exposition also make it eminently suitable as a unique reference to the fundamental techniques and current research literature in computer vision.\n"
+  },
+  {
+    "id": "https:__openalex.org_W4391361874",
+    "type": "project",
+    "title": "Enhancing Work Productivity through Generative Artificial Intelligence: A Comprehensive Literature Review",
+    "year": "2024",
+    "domain": "generative artificial intelligence",
+    "url": "https://doi.org/10.3390/su16031166",
+    "authors": "",
+    "abstract": "In this review, utilizing the PRISMA methodology, a comprehensive analysis of the use of Generative Artificial Intelligence (GAI) across diverse professional sectors is presented, drawing from 159 selected research publications. This study provides an insightful overview of the impact of GAI on enhancing institutional performance and work productivity, with a specific focus on sectors including academia, research, technology, communications, agriculture, government, and business. It highlights the critical role of GAI in navigating AI challenges, ethical considerations, and the importance of analytical thinking in these domains. The research conducts a detailed content analysis, uncovering significant trends and gaps in current GAI applications and projecting future prospects. A key aspect of this study is the bibliometric analysis, which identifies dominant tools like Chatbots and Conversational Agents, notably ChatGPT, as central to GAI’s evolution. The findings indicate a robust and accelerating trend in GAI research, expected to continue through 2024 and beyond. Additionally, this study points to potential future research directions, emphasizing the need for improved GAI design and strategic long-term planning, particularly in assessing its impact on user experience across various professional fields.",
+    "original_metadata": {
+      "url": "https://doi.org/10.3390/su16031166",
+      "year": "2024",
+      "title": "Enhancing Work Productivity through Generative Artificial Intelligence: A Comprehensive Literature Review",
+      "domain": "generative artificial intelligence"
+    },
+    "original_document": "\nTitle:\nEnhancing Work Productivity through Generative Artificial Intelligence: A Comprehensive Literature Review\n\nAuthors:\nHumaid Al Naqbi, Zied Bahroun, Vian Ahmed\n\nDomain:\ngenerative artificial intelligence\n\nYear:\n2024\n\nAbstract:\nIn this review, utilizing the PRISMA methodology, a comprehensive analysis of the use of Generative Artificial Intelligence (GAI) across diverse professional sectors is presented, drawing from 159 selected research publications. This study provides an insightful overview of the impact of GAI on enhancing institutional performance and work productivity, with a specific focus on sectors including academia, research, technology, communications, agriculture, government, and business. It highlights the critical role of GAI in navigating AI challenges, ethical considerations, and the importance of analytical thinking in these domains. The research conducts a detailed content analysis, uncovering significant trends and gaps in current GAI applications and projecting future prospects. A key aspect of this study is the bibliometric analysis, which identifies dominant tools like Chatbots and Conversational Agents, notably ChatGPT, as central to GAI’s evolution. The findings indicate a robust and accelerating trend in GAI research, expected to continue through 2024 and beyond. Additionally, this study points to potential future research directions, emphasizing the need for improved GAI design and strategic long-term planning, particularly in assessing its impact on user experience across various professional fields.\n"
+  },
+  {
+    "id": "https:__openalex.org_W4391403992",
+    "type": "project",
+    "title": "Generative artificial intelligence in supply chain and operations management: a capability-based framework for analysis and implementation",
+    "year": "2024",
+    "domain": "generative artificial intelligence",
+    "url": "https://doi.org/10.1080/00207543.2024.2309309",
+    "authors": "",
+    "abstract": "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research.",
+    "original_metadata": {
+      "title": "Generative artificial intelligence in supply chain and operations management: a capability-based framework for analysis and implementation",
+      "url": "https://doi.org/10.1080/00207543.2024.2309309",
+      "domain": "generative artificial intelligence",
+      "year": "2024"
+    },
+    "original_document": "\nTitle:\nGenerative artificial intelligence in supply chain and operations management: a capability-based framework for analysis and implementation\n\nAuthors:\nIlya Jackson, Dmitry Ivanov, Alexandre Dolgui, Jafar Namdar\n\nDomain:\ngenerative artificial intelligence\n\nYear:\n2024\n\nAbstract:\nThis research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research.\n"
+  },
+  {
+    "id": "https:__openalex.org_W4395050972",
+    "type": "project",
+    "title": "Optimization of hepatological clinical guidelines interpretation by large language models: a retrieval augmented generation-based framework",
+    "year": "2024",
+    "domain": "retrieval augmented generation",
+    "url": "https://doi.org/10.1038/s41746-024-01091-y",
+    "authors": "",
+    "abstract": "Large language models (LLMs) can potentially transform healthcare, particularly in providing the right information to the right provider at the right time in the hospital workflow. This study investigates the integration of LLMs into healthcare, specifically focusing on improving clinical decision support systems (CDSSs) through accurate interpretation of medical guidelines for chronic Hepatitis C Virus infection management. Utilizing OpenAI's GPT-4 Turbo model, we developed a customized LLM framework that incorporates retrieval augmented generation (RAG) and prompt engineering. Our framework involved guideline conversion into the best-structured format that can be efficiently processed by LLMs to provide the most accurate output. An ablation study was conducted to evaluate the impact of different formatting and learning strategies on the LLM's answer generation accuracy. The baseline GPT-4 Turbo model's performance was compared against five experimental setups with increasing levels of complexity: inclusion of in-context guidelines, guideline reformatting, and implementation of few-shot learning. Our primary outcome was the qualitative assessment of accuracy based on expert review, while secondary outcomes included the quantitative measurement of similarity of LLM-generated responses to expert-provided answers using text-similarity scores. The results showed a significant improvement in accuracy from 43 to 99% (p < 0.001), when guidelines were provided as context in a coherent corpus of text and non-text sources were converted into text. In addition, few-shot learning did not seem to improve overall accuracy. The study highlights that structured guideline reformatting and advanced prompt engineering (data quality vs. data quantity) can enhance the efficacy of LLM integrations to CDSSs for guideline delivery.",
+    "original_metadata": {
+      "year": "2024",
+      "title": "Optimization of hepatological clinical guidelines interpretation by large language models: a retrieval augmented generation-based framework",
+      "domain": "retrieval augmented generation",
+      "url": "https://doi.org/10.1038/s41746-024-01091-y"
+    },
+    "original_document": "\nTitle:\nOptimization of hepatological clinical guidelines interpretation by large language models: a retrieval augmented generation-based framework\n\nAuthors:\nSimone Kresevic, Mauro Giuffrè, Miloš Ajčević, Agostino Accardo, Lory Saveria Crocè, Dennis Shung\n\nDomain:\nretrieval augmented generation\n\nYear:\n2024\n\nAbstract:\nLarge language models (LLMs) can potentially transform healthcare, particularly in providing the right information to the right provider at the right time in the hospital workflow. This study investigates the integration of LLMs into healthcare, specifically focusing on improving clinical decision support systems (CDSSs) through accurate interpretation of medical guidelines for chronic Hepatitis C Virus infection management. Utilizing OpenAI's GPT-4 Turbo model, we developed a customized LLM framework that incorporates retrieval augmented generation (RAG) and prompt engineering. Our framework involved guideline conversion into the best-structured format that can be efficiently processed by LLMs to provide the most accurate output. An ablation study was conducted to evaluate the impact of different formatting and learning strategies on the LLM's answer generation accuracy. The baseline GPT-4 Turbo model's performance was compared against five experimental setups with increasing levels of complexity: inclusion of in-context guidelines, guideline reformatting, and implementation of few-shot learning. Our primary outcome was the qualitative assessment of accuracy based on expert review, while secondary outcomes included the quantitative measurement of similarity of LLM-generated responses to expert-provided answers using text-similarity scores. The results showed a significant improvement in accuracy from 43 to 99% (p < 0.001), when guidelines were provided as context in a coherent corpus of text and non-text sources were converted into text. In addition, few-shot learning did not seem to improve overall accuracy. The study highlights that structured guideline reformatting and advanced prompt engineering (data quality vs. data quantity) can enhance the efficacy of LLM integrations to CDSSs for guideline delivery.\n"
+  },
+  {
+    "id": "https:__openalex.org_W4392732989",
+    "type": "project",
+    "title": "Student perspectives on the use of generative artificial intelligence technologies in higher education",
+    "year": "2024",
+    "domain": "generative artificial intelligence",
+    "url": "https://doi.org/10.1007/s40979-024-00149-4",
+    "authors": "",
+    "abstract": "Abstract The aim of this project was to understand student perspectives on generative artificial intelligence (GAI) technologies such as Chat generative Pre-Trained Transformer (ChatGPT), in order to inform changes to the University of Liverpool Academic Integrity code of practice. The survey for this study was created by a library student team and vetted through focus groups. A total of 2555 students participated in the survey. Results showed that only 7% of students who responded had not heard of any GAI technologies, whilst over half had used or considered using these for academic purposes. The majority of students (54.1%) were supportive or somewhat supportive of using tools such as Grammarly, but 70.4% were unsupportive or somewhat unsupportive towards students using tools such as ChatGPT to write their whole essay. Students who had higher levels of confidence in their academic writing were less likely to use or consider using them for academic purposes, and were also less likely to be supportive of other students using them. Most students (41.1%) also thought there should be a university wide policy on when these technologies are or are not appropriate to use. The results of this research suggest that students require clear policies on the use of GAI and that these technologies should not be banned from university, but consideration must be made to ensure different groups of students have equal access to the technologies.",
+    "original_metadata": {
+      "title": "Student perspectives on the use of generative artificial intelligence technologies in higher education",
+      "year": "2024",
+      "url": "https://doi.org/10.1007/s40979-024-00149-4",
+      "domain": "generative artificial intelligence"
+    },
+    "original_document": "\nTitle:\nStudent perspectives on the use of generative artificial intelligence technologies in higher education\n\nAuthors:\nHeather Johnston, Rebecca Wells, Elizabeth M. Shanks, Timothy Boey, Bryony N. Parsons\n\nDomain:\ngenerative artificial intelligence\n\nYear:\n2024\n\nAbstract:\nAbstract The aim of this project was to understand student perspectives on generative artificial intelligence (GAI) technologies such as Chat generative Pre-Trained Transformer (ChatGPT), in order to inform changes to the University of Liverpool Academic Integrity code of practice. The survey for this study was created by a library student team and vetted through focus groups. A total of 2555 students participated in the survey. Results showed that only 7% of students who responded had not heard of any GAI technologies, whilst over half had used or considered using these for academic purposes. The majority of students (54.1%) were supportive or somewhat supportive of using tools such as Grammarly, but 70.4% were unsupportive or somewhat unsupportive towards students using tools such as ChatGPT to write their whole essay. Students who had higher levels of confidence in their academic writing were less likely to use or consider using them for academic purposes, and were also less likely to be supportive of other students using them. Most students (41.1%) also thought there should be a university wide policy on when these technologies are or are not appropriate to use. The results of this research suggest that students require clear policies on the use of GAI and that these technologies should not be banned from university, but consideration must be made to ensure different groups of students have equal access to the technologies.\n"
+  },
+  {
+    "id": "https:__openalex.org_W4379470483",
+    "type": "project",
+    "title": "A Review of the Role of Artificial Intelligence in Healthcare",
+    "year": "2023",
+    "domain": "artificial intelligence healthcare",
+    "url": "https://doi.org/10.3390/jpm13060951",
+    "authors": "",
+    "abstract": "Artificial intelligence (AI) applications have transformed healthcare. This study is based on a general literature review uncovering the role of AI in healthcare and focuses on the following key aspects: (i) medical imaging and diagnostics, (ii) virtual patient care, (iii) medical research and drug discovery, (iv) patient engagement and compliance, (v) rehabilitation, and (vi) other administrative applications. The impact of AI is observed in detecting clinical conditions in medical imaging and diagnostic services, controlling the outbreak of coronavirus disease 2019 (COVID-19) with early diagnosis, providing virtual patient care using AI-powered tools, managing electronic health records, augmenting patient engagement and compliance with the treatment plan, reducing the administrative workload of healthcare professionals (HCPs), discovering new drugs and vaccines, spotting medical prescription errors, extensive data storage and analysis, and technology-assisted rehabilitation. Nevertheless, this science pitch meets several technical, ethical, and social challenges, including privacy, safety, the right to decide and try, costs, information and consent, access, and efficacy, while integrating AI into healthcare. The governance of AI applications is crucial for patient safety and accountability and for raising HCPs' belief in enhancing acceptance and boosting significant health consequences. Effective governance is a prerequisite to precisely address regulatory, ethical, and trust issues while advancing the acceptance and implementation of AI. Since COVID-19 hit the global health system, the concept of AI has created a revolution in healthcare, and such an uprising could be another step forward to meet future healthcare needs.",
+    "original_metadata": {
+      "title": "A Review of the Role of Artificial Intelligence in Healthcare",
+      "url": "https://doi.org/10.3390/jpm13060951",
+      "year": "2023",
+      "domain": "artificial intelligence healthcare"
+    },
+    "original_document": "\nTitle:\nA Review of the Role of Artificial Intelligence in Healthcare\n\nAuthors:\nAhmed Al Kuwaiti, Khalid Nazer, Abdullah H. Alreedy, Shaher D AlShehri, Afnan Almuhanna, Arun Vijay Subbarayalu, Dhoha Al Muhanna, Fahad Al‐Muhanna\n\nDomain:\nartificial intelligence healthcare\n\nYear:\n2023\n\nAbstract:\nArtificial intelligence (AI) applications have transformed healthcare. This study is based on a general literature review uncovering the role of AI in healthcare and focuses on the following key aspects: (i) medical imaging and diagnostics, (ii) virtual patient care, (iii) medical research and drug discovery, (iv) patient engagement and compliance, (v) rehabilitation, and (vi) other administrative applications. The impact of AI is observed in detecting clinical conditions in medical imaging and diagnostic services, controlling the outbreak of coronavirus disease 2019 (COVID-19) with early diagnosis, providing virtual patient care using AI-powered tools, managing electronic health records, augmenting patient engagement and compliance with the treatment plan, reducing the administrative workload of healthcare professionals (HCPs), discovering new drugs and vaccines, spotting medical prescription errors, extensive data storage and analysis, and technology-assisted rehabilitation. Nevertheless, this science pitch meets several technical, ethical, and social challenges, including privacy, safety, the right to decide and try, costs, information and consent, access, and efficacy, while integrating AI into healthcare. The governance of AI applications is crucial for patient safety and accountability and for raising HCPs' belief in enhancing acceptance and boosting significant health consequences. Effective governance is a prerequisite to precisely address regulatory, ethical, and trust issues while advancing the acceptance and implementation of AI. Since COVID-19 hit the global health system, the concept of AI has created a revolution in healthcare, and such an uprising could be another step forward to meet future healthcare needs.\n"
+  },
+  {
+    "id": "https:__openalex.org_W4387340031",
+    "type": "project",
+    "title": "A Systematic Review of the Barriers to the Implementation of Artificial Intelligence in Healthcare",
+    "year": "2023",
+    "domain": "artificial intelligence healthcare",
+    "url": "https://doi.org/10.7759/cureus.46454",
+    "authors": "",
+    "abstract": "Artificial intelligence (AI) is expected to improve healthcare outcomes by facilitating early diagnosis, reducing the medical administrative burden, aiding drug development, personalising medical and oncological management, monitoring healthcare parameters on an individual basis, and allowing clinicians to spend more time with their patients. In the post-pandemic world where there is a drive for efficient delivery of healthcare and manage long waiting times for patients to access care, AI has an important role in supporting clinicians and healthcare systems to streamline the care pathways and provide timely and high-quality care for the patients. Despite AI technologies being used in healthcare for some decades, and all the theoretical potential of AI, the uptake in healthcare has been uneven and slower than anticipated and there remain a number of barriers, both overt and covert, which have limited its incorporation. This literature review highlighted barriers in six key areas: ethical, technological, liability and regulatory, workforce, social, and patient safety barriers. Defining and understanding the barriers preventing the acceptance and implementation of AI in the setting of healthcare will enable clinical staff and healthcare leaders to overcome the identified hurdles and incorporate AI technologies for the benefit of patients and clinical staff.",
+    "original_metadata": {
+      "title": "A Systematic Review of the Barriers to the Implementation of Artificial Intelligence in Healthcare",
+      "year": "2023",
+      "domain": "artificial intelligence healthcare",
+      "url": "https://doi.org/10.7759/cureus.46454"
+    },
+    "original_document": "\nTitle:\nA Systematic Review of the Barriers to the Implementation of Artificial Intelligence in Healthcare\n\nAuthors:\nMolla Imaduddin Ahmed, Brendan Spooner, John Isherwood, Mark A. Lane, Emma Orrock, Ashley R. Dennison\n\nDomain:\nartificial intelligence healthcare\n\nYear:\n2023\n\nAbstract:\nArtificial intelligence (AI) is expected to improve healthcare outcomes by facilitating early diagnosis, reducing the medical administrative burden, aiding drug development, personalising medical and oncological management, monitoring healthcare parameters on an individual basis, and allowing clinicians to spend more time with their patients. In the post-pandemic world where there is a drive for efficient delivery of healthcare and manage long waiting times for patients to access care, AI has an important role in supporting clinicians and healthcare systems to streamline the care pathways and provide timely and high-quality care for the patients. Despite AI technologies being used in healthcare for some decades, and all the theoretical potential of AI, the uptake in healthcare has been uneven and slower than anticipated and there remain a number of barriers, both overt and covert, which have limited its incorporation. This literature review highlighted barriers in six key areas: ethical, technological, liability and regulatory, workforce, social, and patient safety barriers. Defining and understanding the barriers preventing the acceptance and implementation of AI in the setting of healthcare will enable clinical staff and healthcare leaders to overcome the identified hurdles and incorporate AI technologies for the benefit of patients and clinical staff.\n"
+  },
+  {
+    "id": "https:__openalex.org_W4380201210",
+    "type": "project",
+    "title": "An integrative review on the acceptance of artificial intelligence among healthcare professionals in hospitals",
+    "year": "2023",
+    "domain": "artificial intelligence healthcare",
+    "url": "https://doi.org/10.1038/s41746-023-00852-5",
+    "authors": "",
+    "abstract": "Artificial intelligence (AI) in the domain of healthcare is increasing in prominence. Acceptance is an indispensable prerequisite for the widespread implementation of AI. The aim of this integrative review is to explore barriers and facilitators influencing healthcare professionals' acceptance of AI in the hospital setting. Forty-two articles met the inclusion criteria for this review. Pertinent elements to the study such as the type of AI, factors influencing acceptance, and the participants' profession were extracted from the included studies, and the studies were appraised for their quality. The data extraction and results were presented according to the Unified Theory of Acceptance and Use of Technology (UTAUT) model. The included studies revealed a variety of facilitating and hindering factors for AI acceptance in the hospital setting. Clinical decision support systems (CDSS) were the AI form included in most studies (n = 21). Heterogeneous results with regard to the perceptions of the effects of AI on error occurrence, alert sensitivity and timely resources were reported. In contrast, fear of a loss of (professional) autonomy and difficulties in integrating AI into clinical workflows were unanimously reported to be hindering factors. On the other hand, training for the use of AI facilitated acceptance. Heterogeneous results may be explained by differences in the application and functioning of the different AI systems as well as inter-professional and interdisciplinary disparities. To conclude, in order to facilitate acceptance of AI among healthcare professionals it is advisable to integrate end-users in the early stages of AI development as well as to offer needs-adjusted training for the use of AI in healthcare and providing adequate infrastructure.",
+    "original_metadata": {
+      "title": "An integrative review on the acceptance of artificial intelligence among healthcare professionals in hospitals",
+      "domain": "artificial intelligence healthcare",
+      "year": "2023",
+      "url": "https://doi.org/10.1038/s41746-023-00852-5"
+    },
+    "original_document": "\nTitle:\nAn integrative review on the acceptance of artificial intelligence among healthcare professionals in hospitals\n\nAuthors:\nSophie Isabelle Lambert, Murielle Madi, Saša Sopka, Andrea Lenes, Hendrik Stange, C. P. Buszello, Astrid Stephan\n\nDomain:\nartificial intelligence healthcare\n\nYear:\n2023\n\nAbstract:\nArtificial intelligence (AI) in the domain of healthcare is increasing in prominence. Acceptance is an indispensable prerequisite for the widespread implementation of AI. The aim of this integrative review is to explore barriers and facilitators influencing healthcare professionals' acceptance of AI in the hospital setting. Forty-two articles met the inclusion criteria for this review. Pertinent elements to the study such as the type of AI, factors influencing acceptance, and the participants' profession were extracted from the included studies, and the studies were appraised for their quality. The data extraction and results were presented according to the Unified Theory of Acceptance and Use of Technology (UTAUT) model. The included studies revealed a variety of facilitating and hindering factors for AI acceptance in the hospital setting. Clinical decision support systems (CDSS) were the AI form included in most studies (n = 21). Heterogeneous results with regard to the perceptions of the effects of AI on error occurrence, alert sensitivity and timely resources were reported. In contrast, fear of a loss of (professional) autonomy and difficulties in integrating AI into clinical workflows were unanimously reported to be hindering factors. On the other hand, training for the use of AI facilitated acceptance. Heterogeneous results may be explained by differences in the application and functioning of the different AI systems as well as inter-professional and interdisciplinary disparities. To conclude, in order to facilitate acceptance of AI among healthcare professionals it is advisable to integrate end-users in the early stages of AI development as well as to offer needs-adjusted training for the use of AI in healthcare and providing adequate infrastructure.\n"
+  },
+  {
+    "id": "https:__openalex.org_W4387321091",
+    "type": "project",
+    "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+    "year": "2023",
+    "domain": "large language models",
+    "url": "https://doi.org/10.1145/3600006.3613165",
+    "authors": "",
+    "abstract": "High throughput serving of large language models (LLMs) requires batching sufficiently many requests at a time. However, existing systems struggle because the key-value cache (KV cache) memory for each request is huge and grows and shrinks dynamically. When managed inefficiently, this memory can be significantly wasted by fragmentation and redundant duplication, limiting the batch size. To address this problem, we propose PagedAttention, an attention algorithm inspired by the classical virtual memory and paging techniques in operating systems. On top of it, we build vLLM, an LLM serving system that achieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV cache within and across requests to further reduce memory usage. Our evaluations show that vLLM improves the throughput of popular LLMs by 2--4× with the same level of latency compared to the state-of-the-art systems, such as FasterTransformer and Orca. The improvement is more pronounced with longer sequences, larger models, and more complex decoding algorithms. vLLM's source code is publicly available at https://github.com/vllm-project/vllm.",
+    "original_metadata": {
+      "year": "2023",
+      "domain": "large language models",
+      "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+      "url": "https://doi.org/10.1145/3600006.3613165"
+    },
+    "original_document": "\nTitle:\nEfficient Memory Management for Large Language Model Serving with PagedAttention\n\nAuthors:\nWoosuk Kwon, Z. Li, Siyuan Zhuang, Ying Sheng, L Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica\n\nDomain:\nlarge language models\n\nYear:\n2023\n\nAbstract:\nHigh throughput serving of large language models (LLMs) requires batching sufficiently many requests at a time. However, existing systems struggle because the key-value cache (KV cache) memory for each request is huge and grows and shrinks dynamically. When managed inefficiently, this memory can be significantly wasted by fragmentation and redundant duplication, limiting the batch size. To address this problem, we propose PagedAttention, an attention algorithm inspired by the classical virtual memory and paging techniques in operating systems. On top of it, we build vLLM, an LLM serving system that achieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV cache within and across requests to further reduce memory usage. Our evaluations show that vLLM improves the throughput of popular LLMs by 2--4× with the same level of latency compared to the state-of-the-art systems, such as FasterTransformer and Orca. The improvement is more pronounced with longer sequences, larger models, and more complex decoding algorithms. vLLM's source code is publicly available at https://github.com/vllm-project/vllm.\n"
+  },
+  {
+    "id": "https:__openalex.org_W4383876504",
+    "type": "project",
+    "title": "Generative Artificial Intelligence in the Hospitality and Tourism Industry: Developing a Framework for Future Research",
+    "year": "2023",
+    "domain": "generative artificial intelligence",
+    "url": "https://doi.org/10.1177/10963480231188663",
+    "authors": "",
+    "abstract": "Generative artificial intelligence (GAI) offers important opportunities for the hospitality and tourism (HT) industry in the context of operations, design, marketing, destination management, human resources, revenue management, accounting and finance, strategic management, and beyond. However, the implementation of GAI in HT contexts comes with ethical, legal, social, and economic considerations that require careful reflection by HT firms. The purpose of this study is to offer a critical examination of the effects of GAI applications across a broad spectrum of stakeholders in the HT industry, in an effort to integrate practical and academic insights and foresights and drive academic research forward. Through the contributions of a purposeful selection of scholars, educators, and industry-practitioners, along the tenets of the stakeholder theory of the firm, this study highlights the potential challenges and opportunities of GAI and considers how academics can navigate the (research) complexities of this rapidly evolving technological phenomenon.",
+    "original_metadata": {
+      "year": "2023",
+      "title": "Generative Artificial Intelligence in the Hospitality and Tourism Industry: Developing a Framework for Future Research",
+      "url": "https://doi.org/10.1177/10963480231188663",
+      "domain": "generative artificial intelligence"
+    },
+    "original_document": "\nTitle:\nGenerative Artificial Intelligence in the Hospitality and Tourism Industry: Developing a Framework for Future Research\n\nAuthors:\nTarik Doğru, Nathan Line, Makarand Mody, Lydia Hanks, JéAnna Abbott, Fulya Açikgöz, A. George Assaf, Selim Bakir, Adiyukh Berbekova, Anil Bilgihan, A M Dalton, Ezgi Erkmen, Mahala Geronasso, Dale Gomez, Sue Graves, Ali İskender, Stanislav Ivanov, Murat Kizildag, Minwoo Lee, Woojin Lee, John Luckett, Sean McGinley, Fevzi Okumuş, İrem Önder, Özgür Özdemir, Hyekyung Park, Abhinav Sharma, Courtney Suess, Muzaffer Uysal, Tingting Zhang\n\nDomain:\ngenerative artificial intelligence\n\nYear:\n2023\n\nAbstract:\nGenerative artificial intelligence (GAI) offers important opportunities for the hospitality and tourism (HT) industry in the context of operations, design, marketing, destination management, human resources, revenue management, accounting and finance, strategic management, and beyond. However, the implementation of GAI in HT contexts comes with ethical, legal, social, and economic considerations that require careful reflection by HT firms. The purpose of this study is to offer a critical examination of the effects of GAI applications across a broad spectrum of stakeholders in the HT industry, in an effort to integrate practical and academic insights and foresights and drive academic research forward. Through the contributions of a purposeful selection of scholars, educators, and industry-practitioners, along the tenets of the stakeholder theory of the firm, this study highlights the potential challenges and opportunities of GAI and considers how academics can navigate the (research) complexities of this rapidly evolving technological phenomenon.\n"
+  },
+  {
+    "id": "https:__openalex.org_W4379416244",
+    "type": "project",
+    "title": "Leveraging ChatGPT and other generative artificial intelligence (AI)-based applications in the hospitality and tourism industry: practices, challenges and research agenda",
+    "year": "2023",
+    "domain": "generative artificial intelligence",
+    "url": "https://doi.org/10.1108/ijchm-05-2023-0686",
+    "authors": "",
+    "abstract": "Purpose The hospitality and tourism sector has witnessed phenomenal growth in customer numbers during the postpandemic times. This growth has been accompanied by the use of technologies in customer interface and backend activities, including the adoption of self-serving technologies. This study aims to analyze the existing practices and challenges and establish a research agenda for the implementation of generative artificial intelligence (AI) (such as ChatGPT) and similar tools in the hospitality and tourism industry. Design/methodology/approach This study analyzes the existing literature and practices. This study draws upon these practices to outline a novel research agenda for scholars and practitioners working in this domain. Findings The integration of generative AI technologies, such as ChatGPT, will have a transformational impact on the hospitality and tourism industry. This study highlights the potential challenges of implementing such technologies from the perspectives of companies, customers and regulators. Research limitations/implications This study serves as a reference material for those who are planning to use generative AI tools like ChatGPT in their hospitality and tourism businesses. This study also highlights potential pitfalls that ChatGPT-enabled systems may encounter during service delivery processes. Originality/value This study is a pioneering work that assesses the applications of ChatGPT in the hospitality and tourism industry. This study highlights the potential and challenges in implementing ChatGPT within the hospitality and tourism industry.",
+    "original_metadata": {
+      "url": "https://doi.org/10.1108/ijchm-05-2023-0686",
+      "domain": "generative artificial intelligence",
+      "title": "Leveraging ChatGPT and other generative artificial intelligence (AI)-based applications in the hospitality and tourism industry: practices, challenges and research agenda",
+      "year": "2023"
+    },
+    "original_document": "\nTitle:\nLeveraging ChatGPT and other generative artificial intelligence (AI)-based applications in the hospitality and tourism industry: practices, challenges and research agenda\n\nAuthors:\nYogesh K. Dwivedi, Neeraj Pandey, Wendy L. Currie, Adrian Micu\n\nDomain:\ngenerative artificial intelligence\n\nYear:\n2023\n\nAbstract:\nPurpose The hospitality and tourism sector has witnessed phenomenal growth in customer numbers during the postpandemic times. This growth has been accompanied by the use of technologies in customer interface and backend activities, including the adoption of self-serving technologies. This study aims to analyze the existing practices and challenges and establish a research agenda for the implementation of generative artificial intelligence (AI) (such as ChatGPT) and similar tools in the hospitality and tourism industry. Design/methodology/approach This study analyzes the existing literature and practices. This study draws upon these practices to outline a novel research agenda for scholars and practitioners working in this domain. Findings The integration of generative AI technologies, such as ChatGPT, will have a transformational impact on the hospitality and tourism industry. This study highlights the potential challenges of implementing such technologies from the perspectives of companies, customers and regulators. Research limitations/implications This study serves as a reference material for those who are planning to use generative AI tools like ChatGPT in their hospitality and tourism businesses. This study also highlights potential pitfalls that ChatGPT-enabled systems may encounter during service delivery processes. Originality/value This study is a pioneering work that assesses the applications of ChatGPT in the hospitality and tourism industry. This study highlights the potential and challenges in implementing ChatGPT within the hospitality and tourism industry.\n"
+  },
+  {
+    "id": "https:__openalex.org_W4386711999",
+    "type": "project",
+    "title": "The GenAI is out of the bottle: generative artificial intelligence from a business model innovation perspective",
+    "year": "2023",
+    "domain": "generative artificial intelligence",
+    "url": "https://doi.org/10.1007/s11846-023-00696-z",
+    "authors": "",
+    "abstract": "Abstract The introduction of ChatGPT in November 2022 by OpenAI has stimulated substantial discourse on the implementation of artificial intelligence (AI) in various domains such as academia, business, and society at large. Although AI has been utilized in numerous areas for several years, the emergence of generative AI (GAI) applications such as ChatGPT, Jasper, or DALL-E are considered a breakthrough for the acceleration of AI technology due to their ease of use, intuitive interface, and performance. With GAI, it is possible to create a variety of content such as texts, images, audio, code, and even videos. This creates a variety of implications for businesses requiring a deeper examination, including an influence on business model innovation (BMI). Therefore, this study provides a BMI perspective on GAI with two primary contributions: (1) The development of six comprehensive propositions outlining the impact of GAI on businesses, and (2) the discussion of three industry examples, specifically software engineering, healthcare, and financial services. This study employs a qualitative content analysis using a scoping review methodology, drawing from a wide-ranging sample of 513 data points. These include academic publications, company reports, and public information such as press releases, news articles, interviews, and podcasts. The study thus contributes to the growing academic discourse in management research concerning AI's potential impact and offers practical insights into how to utilize this technology to develop new or improve existing business models.",
+    "original_metadata": {
+      "year": "2023",
+      "title": "The GenAI is out of the bottle: generative artificial intelligence from a business model innovation perspective",
+      "url": "https://doi.org/10.1007/s11846-023-00696-z",
+      "domain": "generative artificial intelligence"
+    },
+    "original_document": "\nTitle:\nThe GenAI is out of the bottle: generative artificial intelligence from a business model innovation perspective\n\nAuthors:\nDominik K. Kanbach, Louisa Heiduk, Georg Blueher, Maximilian Schreiter, Alexander Lahmann\n\nDomain:\ngenerative artificial intelligence\n\nYear:\n2023\n\nAbstract:\nAbstract The introduction of ChatGPT in November 2022 by OpenAI has stimulated substantial discourse on the implementation of artificial intelligence (AI) in various domains such as academia, business, and society at large. Although AI has been utilized in numerous areas for several years, the emergence of generative AI (GAI) applications such as ChatGPT, Jasper, or DALL-E are considered a breakthrough for the acceleration of AI technology due to their ease of use, intuitive interface, and performance. With GAI, it is possible to create a variety of content such as texts, images, audio, code, and even videos. This creates a variety of implications for businesses requiring a deeper examination, including an influence on business model innovation (BMI). Therefore, this study provides a BMI perspective on GAI with two primary contributions: (1) The development of six comprehensive propositions outlining the impact of GAI on businesses, and (2) the discussion of three industry examples, specifically software engineering, healthcare, and financial services. This study employs a qualitative content analysis using a scoping review methodology, drawing from a wide-ranging sample of 513 data points. These include academic publications, company reports, and public information such as press releases, news articles, interviews, and podcasts. The study thus contributes to the growing academic discourse in management research concerning AI's potential impact and offers practical insights into how to utilize this technology to develop new or improve existing business models.\n"
+  },
+  {
+    "id": "https:__openalex.org_W4383346782",
+    "type": "project",
+    "title": "The imperative for regulatory oversight of large language models (or generative AI) in healthcare",
+    "year": "2023",
+    "domain": "large language models",
+    "url": "https://doi.org/10.1038/s41746-023-00873-0",
+    "authors": "",
+    "abstract": "The rapid advancements in artificial intelligence (AI) have led to the development of sophisticated large language models (LLMs) such as GPT-4 and Bard. The potential implementation of LLMs in healthcare settings has already garnered considerable attention because of their diverse applications that include facilitating clinical documentation, obtaining insurance pre-authorization, summarizing research papers, or working as a chatbot to answer questions for patients about their specific data and concerns. While offering transformative potential, LLMs warrant a very cautious approach since these models are trained differently from AI-based medical technologies that are regulated already, especially within the critical context of caring for patients. The newest version, GPT-4, that was released in March, 2023, brings the potentials of this technology to support multiple medical tasks; and risks from mishandling results it provides to varying reliability to a new level. Besides being an advanced LLM, it will be able to read texts on images and analyze the context of those images. The regulation of GPT-4 and generative AI in medicine and healthcare without damaging their exciting and transformative potential is a timely and critical challenge to ensure safety, maintain ethical standards, and protect patient privacy. We argue that regulatory oversight should assure medical professionals and patients can use LLMs without causing harm or compromising their data or privacy. This paper summarizes our practical recommendations for what we can expect from regulators to bring this vision to reality.",
+    "original_metadata": {
+      "domain": "large language models",
+      "title": "The imperative for regulatory oversight of large language models (or generative AI) in healthcare",
+      "url": "https://doi.org/10.1038/s41746-023-00873-0",
+      "year": "2023"
+    },
+    "original_document": "\nTitle:\nThe imperative for regulatory oversight of large language models (or generative AI) in healthcare\n\nAuthors:\nBertalan Meskó, Eric J. Topol\n\nDomain:\nlarge language models\n\nYear:\n2023\n\nAbstract:\nThe rapid advancements in artificial intelligence (AI) have led to the development of sophisticated large language models (LLMs) such as GPT-4 and Bard. The potential implementation of LLMs in healthcare settings has already garnered considerable attention because of their diverse applications that include facilitating clinical documentation, obtaining insurance pre-authorization, summarizing research papers, or working as a chatbot to answer questions for patients about their specific data and concerns. While offering transformative potential, LLMs warrant a very cautious approach since these models are trained differently from AI-based medical technologies that are regulated already, especially within the critical context of caring for patients. The newest version, GPT-4, that was released in March, 2023, brings the potentials of this technology to support multiple medical tasks; and risks from mishandling results it provides to varying reliability to a new level. Besides being an advanced LLM, it will be able to read texts on images and analyze the context of those images. The regulation of GPT-4 and generative AI in medicine and healthcare without damaging their exciting and transformative potential is a timely and critical challenge to ensure safety, maintain ethical standards, and protect patient privacy. We argue that regulatory oversight should assure medical professionals and patients can use LLMs without causing harm or compromising their data or privacy. This paper summarizes our practical recommendations for what we can expect from regulators to bring this vision to reality.\n"
+  },
+  {
+    "id": "https:__openalex.org_W4283749268",
+    "type": "project",
+    "title": "Challenges to implementing artificial intelligence in healthcare: a qualitative interview study with healthcare leaders in Sweden",
+    "year": "2022",
+    "domain": "artificial intelligence healthcare",
+    "url": "https://doi.org/10.1186/s12913-022-08215-8",
+    "authors": "",
+    "abstract": "BACKGROUND: Artificial intelligence (AI) for healthcare presents potential solutions to some of the challenges faced by health systems around the world. However, it is well established in implementation and innovation research that novel technologies are often resisted by healthcare leaders, which contributes to their slow and variable uptake. Although research on various stakeholders' perspectives on AI implementation has been undertaken, very few studies have investigated leaders' perspectives on the issue of AI implementation in healthcare. It is essential to understand the perspectives of healthcare leaders, because they have a key role in the implementation process of new technologies in healthcare. The aim of this study was to explore challenges perceived by leaders in a regional Swedish healthcare setting concerning the implementation of AI in healthcare. METHODS: The study takes an explorative qualitative approach. Individual, semi-structured interviews were conducted from October 2020 to May 2021 with 26 healthcare leaders. The analysis was performed using qualitative content analysis, with an inductive approach. RESULTS: The analysis yielded three categories, representing three types of challenge perceived to be linked with the implementation of AI in healthcare: 1) Conditions external to the healthcare system; 2) Capacity for strategic change management; 3) Transformation of healthcare professions and healthcare practice. CONCLUSIONS: In conclusion, healthcare leaders highlighted several implementation challenges in relation to AI within and beyond the healthcare system in general and their organisations in particular. The challenges comprised conditions external to the healthcare system, internal capacity for strategic change management, along with transformation of healthcare professions and healthcare practice. The results point to the need to develop implementation strategies across healthcare organisations to address challenges to AI-specific capacity building. Laws and policies are needed to regulate the design and execution of effective AI implementation strategies. There is a need to invest time and resources in implementation processes, with collaboration across healthcare, county councils, and industry partnerships.",
+    "original_metadata": {
+      "domain": "artificial intelligence healthcare",
+      "year": "2022",
+      "url": "https://doi.org/10.1186/s12913-022-08215-8",
+      "title": "Challenges to implementing artificial intelligence in healthcare: a qualitative interview study with healthcare leaders in Sweden"
+    },
+    "original_document": "\nTitle:\nChallenges to implementing artificial intelligence in healthcare: a qualitative interview study with healthcare leaders in Sweden\n\nAuthors:\nLena Petersson, Ingrid Larsson, Jens Nygren, Per Nilsén, Margit Neher, Julie Reed, Daniel Tyskbo, Petra Svedberg\n\nDomain:\nartificial intelligence healthcare\n\nYear:\n2022\n\nAbstract:\nBACKGROUND: Artificial intelligence (AI) for healthcare presents potential solutions to some of the challenges faced by health systems around the world. However, it is well established in implementation and innovation research that novel technologies are often resisted by healthcare leaders, which contributes to their slow and variable uptake. Although research on various stakeholders' perspectives on AI implementation has been undertaken, very few studies have investigated leaders' perspectives on the issue of AI implementation in healthcare. It is essential to understand the perspectives of healthcare leaders, because they have a key role in the implementation process of new technologies in healthcare. The aim of this study was to explore challenges perceived by leaders in a regional Swedish healthcare setting concerning the implementation of AI in healthcare. METHODS: The study takes an explorative qualitative approach. Individual, semi-structured interviews were conducted from October 2020 to May 2021 with 26 healthcare leaders. The analysis was performed using qualitative content analysis, with an inductive approach. RESULTS: The analysis yielded three categories, representing three types of challenge perceived to be linked with the implementation of AI in healthcare: 1) Conditions external to the healthcare system; 2) Capacity for strategic change management; 3) Transformation of healthcare professions and healthcare practice. CONCLUSIONS: In conclusion, healthcare leaders highlighted several implementation challenges in relation to AI within and beyond the healthcare system in general and their organisations in particular. The challenges comprised conditions external to the healthcare system, internal capacity for strategic change management, along with transformation of healthcare professions and healthcare practice. The results point to the need to develop implementation strategies across healthcare organisations to address challenges to AI-specific capacity building. Laws and policies are needed to regulate the design and execution of effective AI implementation strategies. There is a need to invest time and resources in implementation processes, with collaboration across healthcare, county councils, and industry partnerships.\n"
+  },
+  {
+    "id": "https:__openalex.org_W3148271110",
+    "type": "project",
+    "title": "The role of artificial intelligence in healthcare: a structured literature review",
+    "year": "2021",
+    "domain": "artificial intelligence healthcare",
+    "url": "https://doi.org/10.1186/s12911-021-01488-9",
+    "authors": "",
+    "abstract": "BACKGROUND/INTRODUCTION: Artificial intelligence (AI) in the healthcare sector is receiving attention from researchers and health professionals. Few previous studies have investigated this topic from a multi-disciplinary perspective, including accounting, business and management, decision sciences and health professions. METHODS: The structured literature review with its reliable and replicable research protocol allowed the researchers to extract 288 peer-reviewed papers from Scopus. The authors used qualitative and quantitative variables to analyse authors, journals, keywords, and collaboration networks among researchers. Additionally, the paper benefited from the Bibliometrix R software package. RESULTS: The investigation showed that the literature in this field is emerging. It focuses on health services management, predictive medicine, patient data and diagnostics, and clinical decision-making. The United States, China, and the United Kingdom contributed the highest number of studies. Keyword analysis revealed that AI can support physicians in making a diagnosis, predicting the spread of diseases and customising treatment paths. CONCLUSIONS: The literature reveals several AI applications for health services and a stream of research that has not fully been covered. For instance, AI projects require skills and data quality awareness for data-intensive analysis and knowledge-based management. Insights can help researchers and health professionals understand and address future research on AI in the healthcare field.",
+    "original_metadata": {
+      "title": "The role of artificial intelligence in healthcare: a structured literature review",
+      "url": "https://doi.org/10.1186/s12911-021-01488-9",
+      "domain": "artificial intelligence healthcare",
+      "year": "2021"
+    },
+    "original_document": "\nTitle:\nThe role of artificial intelligence in healthcare: a structured literature review\n\nAuthors:\nSilvana Secinaro, Davide Calandra, Aurelio Secinaro, Vivek Muthurangu, Paolo Biancone\n\nDomain:\nartificial intelligence healthcare\n\nYear:\n2021\n\nAbstract:\nBACKGROUND/INTRODUCTION: Artificial intelligence (AI) in the healthcare sector is receiving attention from researchers and health professionals. Few previous studies have investigated this topic from a multi-disciplinary perspective, including accounting, business and management, decision sciences and health professions. METHODS: The structured literature review with its reliable and replicable research protocol allowed the researchers to extract 288 peer-reviewed papers from Scopus. The authors used qualitative and quantitative variables to analyse authors, journals, keywords, and collaboration networks among researchers. Additionally, the paper benefited from the Bibliometrix R software package. RESULTS: The investigation showed that the literature in this field is emerging. It focuses on health services management, predictive medicine, patient data and diagnostics, and clinical decision-making. The United States, China, and the United Kingdom contributed the highest number of studies. Keyword analysis revealed that AI can support physicians in making a diagnosis, predicting the spread of diseases and customising treatment paths. CONCLUSIONS: The literature reveals several AI applications for health services and a stream of research that has not fully been covered. For instance, AI projects require skills and data quality awareness for data-intensive analysis and knowledge-based management. Insights can help researchers and health professionals understand and address future research on AI in the healthcare field.\n"
+  },
+  {
+    "id": "https:__openalex.org_W3093718041",
+    "type": "project",
+    "title": "A historical perspective of explainable Artificial Intelligence",
+    "year": "2020",
+    "domain": "explainable artificial intelligence",
+    "url": "https://doi.org/10.1002/widm.1391",
+    "authors": "",
+    "abstract": "Abstract Explainability in Artificial Intelligence (AI) has been revived as a topic of active research by the need of conveying safety and trust to users in the “how” and “why” of automated decision‐making in different applications such as autonomous driving, medical diagnosis, or banking and finance. While explainability in AI has recently received significant attention, the origins of this line of work go back several decades to when AI systems were mainly developed as (knowledge‐based) expert systems. Since then, the definition, understanding, and implementation of explainability have been picked up in several lines of research work, namely, expert systems, machine learning, recommender systems, and in approaches to neural‐symbolic learning and reasoning, mostly happening during different periods of AI history. In this article, we present a historical perspective of Explainable Artificial Intelligence. We discuss how explainability was mainly conceived in the past, how it is understood in the present and, how it might be understood in the future. We conclude the article by proposing criteria for explanations that we believe will play a crucial role in the development of human‐understandable explainable systems. This article is categorized under: Fundamental Concepts of Data and Knowledge > Explainable AI Technologies > Artificial Intelligence",
+    "original_metadata": {
+      "url": "https://doi.org/10.1002/widm.1391",
+      "title": "A historical perspective of explainable Artificial Intelligence",
+      "domain": "explainable artificial intelligence",
+      "year": "2020"
+    },
+    "original_document": "\nTitle:\nA historical perspective of explainable Artificial Intelligence\n\nAuthors:\nRoberto Confalonieri, Ludovik Çoba, B.J. Wagner, Tarek R. Besold\n\nDomain:\nexplainable artificial intelligence\n\nYear:\n2020\n\nAbstract:\nAbstract Explainability in Artificial Intelligence (AI) has been revived as a topic of active research by the need of conveying safety and trust to users in the “how” and “why” of automated decision‐making in different applications such as autonomous driving, medical diagnosis, or banking and finance. While explainability in AI has recently received significant attention, the origins of this line of work go back several decades to when AI systems were mainly developed as (knowledge‐based) expert systems. Since then, the definition, understanding, and implementation of explainability have been picked up in several lines of research work, namely, expert systems, machine learning, recommender systems, and in approaches to neural‐symbolic learning and reasoning, mostly happening during different periods of AI history. In this article, we present a historical perspective of Explainable Artificial Intelligence. We discuss how explainability was mainly conceived in the past, how it is understood in the present and, how it might be understood in the future. We conclude the article by proposing criteria for explanations that we believe will play a crucial role in the development of human‐understandable explainable systems. This article is categorized under: Fundamental Concepts of Data and Knowledge > Explainable AI Technologies > Artificial Intelligence\n"
+  },
+  {
+    "id": "https:__openalex.org_W3011742849",
+    "type": "project",
+    "title": "Artificial intelligence with multi-functional machine learning platform development for better healthcare and precision medicine",
+    "year": "2020",
+    "domain": "artificial intelligence healthcare",
+    "url": "https://doi.org/10.1093/database/baaa010",
+    "authors": "",
+    "abstract": "Precision medicine is one of the recent and powerful developments in medical care, which has the potential to improve the traditional symptom-driven practice of medicine, allowing earlier interventions using advanced diagnostics and tailoring better and economically personalized treatments. Identifying the best pathway to personalized and population medicine involves the ability to analyze comprehensive patient information together with broader aspects to monitor and distinguish between sick and relatively healthy people, which will lead to a better understanding of biological indicators that can signal shifts in health. While the complexities of disease at the individual level have made it difficult to utilize healthcare information in clinical decision-making, some of the existing constraints have been greatly minimized by technological advancements. To implement effective precision medicine with enhanced ability to positively impact patient outcomes and provide real-time decision support, it is important to harness the power of electronic health records by integrating disparate data sources and discovering patient-specific patterns of disease progression. Useful analytic tools, technologies, databases, and approaches are required to augment networking and interoperability of clinical, laboratory and public health systems, as well as addressing ethical and social issues related to the privacy and protection of healthcare data with effective balance. Developing multifunctional machine learning platforms for clinical data extraction, aggregation, management and analysis can support clinicians by efficiently stratifying subjects to understand specific scenarios and optimize decision-making. Implementation of artificial intelligence in healthcare is a compelling vision that has the potential in leading to the significant improvements for achieving the goals of providing real-time, better personalized and population medicine at lower costs. In this study, we focused on analyzing and discussing various published artificial intelligence and machine learning solutions, approaches and perspectives, aiming to advance academic solutions in paving the way for a new data-centric era of discovery in healthcare.",
+    "original_metadata": {
+      "title": "Artificial intelligence with multi-functional machine learning platform development for better healthcare and precision medicine",
+      "domain": "artificial intelligence healthcare",
+      "year": "2020",
+      "url": "https://doi.org/10.1093/database/baaa010"
+    },
+    "original_document": "\nTitle:\nArtificial intelligence with multi-functional machine learning platform development for better healthcare and precision medicine\n\nAuthors:\nZeeshan Ahmed, Khalid Gaffer Mohamed, Saman Zeeshan, XinQi Dong\n\nDomain:\nartificial intelligence healthcare\n\nYear:\n2020\n\nAbstract:\nPrecision medicine is one of the recent and powerful developments in medical care, which has the potential to improve the traditional symptom-driven practice of medicine, allowing earlier interventions using advanced diagnostics and tailoring better and economically personalized treatments. Identifying the best pathway to personalized and population medicine involves the ability to analyze comprehensive patient information together with broader aspects to monitor and distinguish between sick and relatively healthy people, which will lead to a better understanding of biological indicators that can signal shifts in health. While the complexities of disease at the individual level have made it difficult to utilize healthcare information in clinical decision-making, some of the existing constraints have been greatly minimized by technological advancements. To implement effective precision medicine with enhanced ability to positively impact patient outcomes and provide real-time decision support, it is important to harness the power of electronic health records by integrating disparate data sources and discovering patient-specific patterns of disease progression. Useful analytic tools, technologies, databases, and approaches are required to augment networking and interoperability of clinical, laboratory and public health systems, as well as addressing ethical and social issues related to the privacy and protection of healthcare data with effective balance. Developing multifunctional machine learning platforms for clinical data extraction, aggregation, management and analysis can support clinicians by efficiently stratifying subjects to understand specific scenarios and optimize decision-making. Implementation of artificial intelligence in healthcare is a compelling vision that has the potential in leading to the significant improvements for achieving the goals of providing real-time, better personalized and population medicine at lower costs. In this study, we focused on analyzing and discussing various published artificial intelligence and machine learning solutions, approaches and perspectives, aiming to advance academic solutions in paving the way for a new data-centric era of discovery in healthcare.\n"
+  },
+  {
+    "id": "https:__openalex.org_W3029881688",
+    "type": "project",
+    "title": "Sex and gender differences and biases in artificial intelligence for biomedicine and healthcare",
+    "year": "2020",
+    "domain": "artificial intelligence healthcare",
+    "url": "https://doi.org/10.1038/s41746-020-0288-5",
+    "authors": "",
+    "abstract": "Precision Medicine implies a deep understanding of inter-individual differences in health and disease that are due to genetic and environmental factors. To acquire such understanding there is a need for the implementation of different types of technologies based on artificial intelligence (AI) that enable the identification of biomedically relevant patterns, facilitating progress towards individually tailored preventative and therapeutic interventions. Despite the significant scientific advances achieved so far, most of the currently used biomedical AI technologies do not account for bias detection. Furthermore, the design of the majority of algorithms ignore the sex and gender dimension and its contribution to health and disease differences among individuals. Failure in accounting for these differences will generate sub-optimal results and produce mistakes as well as discriminatory outcomes. In this review we examine the current sex and gender gaps in a subset of biomedical technologies used in relation to Precision Medicine. In addition, we provide recommendations to optimize their utilization to improve the global health and disease landscape and decrease inequalities.",
+    "original_metadata": {
+      "year": "2020",
+      "domain": "artificial intelligence healthcare",
+      "title": "Sex and gender differences and biases in artificial intelligence for biomedicine and healthcare",
+      "url": "https://doi.org/10.1038/s41746-020-0288-5"
+    },
+    "original_document": "\nTitle:\nSex and gender differences and biases in artificial intelligence for biomedicine and healthcare\n\nAuthors:\nDavide Cirillo, Silvina Catuara‐Solarz, Czuee Morey, Emre Güney, Laia Subirats, Simona Mellino, Annalisa Gigante, Alfonso Valencia, María José Rementeria, Antonella Santuccione Chadha, Nikolaos Mavridis\n\nDomain:\nartificial intelligence healthcare\n\nYear:\n2020\n\nAbstract:\nPrecision Medicine implies a deep understanding of inter-individual differences in health and disease that are due to genetic and environmental factors. To acquire such understanding there is a need for the implementation of different types of technologies based on artificial intelligence (AI) that enable the identification of biomedically relevant patterns, facilitating progress towards individually tailored preventative and therapeutic interventions. Despite the significant scientific advances achieved so far, most of the currently used biomedical AI technologies do not account for bias detection. Furthermore, the design of the majority of algorithms ignore the sex and gender dimension and its contribution to health and disease differences among individuals. Failure in accounting for these differences will generate sub-optimal results and produce mistakes as well as discriminatory outcomes. In this review we examine the current sex and gender gaps in a subset of biomedical technologies used in relation to Precision Medicine. In addition, we provide recommendations to optimize their utilization to improve the global health and disease landscape and decrease inequalities.\n"
+  },
+  {
+    "id": "https:__openalex.org_W2927351257",
+    "type": "project",
+    "title": "Causability and explainability of artificial intelligence in medicine",
+    "year": "2019",
+    "domain": "artificial intelligence",
+    "url": "https://doi.org/10.1002/widm.1312",
+    "authors": "",
+    "abstract": "Explainable artificial intelligence (AI) is attracting much interest in medicine. Technically, the problem of explainability is as old as AI itself and classic AI represented comprehensible retraceable approaches. However, their weakness was in dealing with uncertainties of the real world. Through the introduction of probabilistic learning, applications became increasingly successful, but increasingly opaque. Explainable AI deals with the implementation of transparency and traceability of statistical black‐box machine learning methods, particularly deep learning (DL). We argue that there is a need to go beyond explainable AI. To reach a level of explainable medicine we need causability. In the same way that usability encompasses measurements for the quality of use, causability encompasses measurements for the quality of explanations. In this article, we provide some necessary definitions to discriminate between explainability and causability as well as a use‐case of DL interpretation and of human explanation in histopathology. The main contribution of this article is the notion of causability, which is differentiated from explainability in that causability is a property of a person, while explainability is a property of a system This article is categorized under: Fundamental Concepts of Data and Knowledge > Human Centricity and User Interaction",
+    "original_metadata": {
+      "year": "2019",
+      "title": "Causability and explainability of artificial intelligence in medicine",
+      "domain": "artificial intelligence",
+      "url": "https://doi.org/10.1002/widm.1312"
+    },
+    "original_document": "\nTitle:\nCausability and explainability of artificial intelligence in medicine\n\nAuthors:\nAndreas Holzinger, Georg Langs, Helmut Denk, Kurt Zatloukal, Heimo Müller\n\nDomain:\nartificial intelligence\n\nYear:\n2019\n\nAbstract:\nExplainable artificial intelligence (AI) is attracting much interest in medicine. Technically, the problem of explainability is as old as AI itself and classic AI represented comprehensible retraceable approaches. However, their weakness was in dealing with uncertainties of the real world. Through the introduction of probabilistic learning, applications became increasingly successful, but increasingly opaque. Explainable AI deals with the implementation of transparency and traceability of statistical black‐box machine learning methods, particularly deep learning (DL). We argue that there is a need to go beyond explainable AI. To reach a level of explainable medicine we need causability. In the same way that usability encompasses measurements for the quality of use, causability encompasses measurements for the quality of explanations. In this article, we provide some necessary definitions to discriminate between explainability and causability as well as a use‐case of DL interpretation and of human explanation in histopathology. The main contribution of this article is the notion of causability, which is differentiated from explainability in that causability is a property of a person, while explainability is a property of a system This article is categorized under: Fundamental Concepts of Data and Knowledge > Human Centricity and User Interaction\n"
+  },
+  {
+    "id": "https:__openalex.org_W2906295032",
+    "type": "project",
+    "title": "The practical implementation of artificial intelligence technologies in medicine",
+    "year": "2018",
+    "domain": "artificial intelligence",
+    "url": "https://doi.org/10.1038/s41591-018-0307-0",
+    "authors": "",
+    "abstract": "Research paper about artificial intelligence.",
+    "original_metadata": {
+      "title": "The practical implementation of artificial intelligence technologies in medicine",
+      "url": "https://doi.org/10.1038/s41591-018-0307-0",
+      "domain": "artificial intelligence",
+      "year": "2018"
+    },
+    "original_document": "\nTitle:\nThe practical implementation of artificial intelligence technologies in medicine\n\nAuthors:\nJianxing He, Sally L. Baxter, Jie Xu, Jiming Xu, Xingtao Zhou, Kang Zhang\n\nDomain:\nartificial intelligence\n\nYear:\n2018\n\nAbstract:\nResearch paper about artificial intelligence.\n"
+  },
+  {
+    "id": "https:__openalex.org_W2953384591",
+    "type": "project",
+    "title": "TensorFlow: A system for large-scale machine learning",
+    "year": "2016",
+    "domain": "machine learning",
+    "url": "http://arxiv.org/abs/1605.08695",
+    "authors": "",
+    "abstract": "TensorFlow is a machine learning system that operates at large scale and in heterogeneous environments. TensorFlow uses dataflow graphs to represent computation, shared state, and the operations that mutate that state. It maps the nodes of a dataflow graph across many machines in a cluster, and within a machine across multiple computational devices, including multicore CPUs, general-purpose GPUs, and custom designed ASICs known as Tensor Processing Units (TPUs). This architecture gives flexibility to the application developer: whereas in previous \"parameter server\" designs the management of shared state is built into the system, TensorFlow enables developers to experiment with novel optimizations and training algorithms. TensorFlow supports a variety of applications, with particularly strong support for training and inference on deep neural networks. Several Google services use TensorFlow in production, we have released it as an open-source project, and it has become widely used for machine learning research. In this paper, we describe the TensorFlow dataflow model in contrast to existing systems, and demonstrate the compelling performance that TensorFlow achieves for several real-world applications.",
+    "original_metadata": {
+      "year": "2016",
+      "title": "TensorFlow: A system for large-scale machine learning",
+      "url": "http://arxiv.org/abs/1605.08695",
+      "domain": "machine learning"
+    },
+    "original_document": "\nTitle:\nTensorFlow: A system for large-scale machine learning\n\nAuthors:\nMartı́n Abadi, Paul Barham, Jianmin Chen, Zhifeng Chen, Andy Davis, Jay B. Dean, Matthieu Devin, Sanjay Ghemawat, Geoffrey Irving, Michael Isard, Manjunath Kudlur, Josh Levenberg, Rajat Monga, Sherry Moore, Derek G. Murray, Benoit Steiner, Paul A. Tucker, Vijay Vasudevan, Pete Warden, Martin Wicke, Yuan Yu, Xiaoqiang Zheng\n\nDomain:\nmachine learning\n\nYear:\n2016\n\nAbstract:\nTensorFlow is a machine learning system that operates at large scale and in heterogeneous environments. TensorFlow uses dataflow graphs to represent computation, shared state, and the operations that mutate that state. It maps the nodes of a dataflow graph across many machines in a cluster, and within a machine across multiple computational devices, including multicore CPUs, general-purpose GPUs, and custom designed ASICs known as Tensor Processing Units (TPUs). This architecture gives flexibility to the application developer: whereas in previous \"parameter server\" designs the management of shared state is built into the system, TensorFlow enables developers to experiment with novel optimizations and training algorithms. TensorFlow supports a variety of applications, with particularly strong support for training and inference on deep neural networks. Several Google services use TensorFlow in production, we have released it as an open-source project, and it has become widely used for machine learning research. In this paper, we describe the TensorFlow dataflow model in contrast to existing systems, and demonstrate the compelling performance that TensorFlow achieves for several real-world applications.\n"
+  },
+  {
+    "id": "https:__openalex.org_W2402144811",
+    "type": "project",
+    "title": "TensorFlow: a system for large-scale machine learning",
+    "year": "2016",
+    "domain": "machine learning",
+    "url": "https://www.usenix.org/system/files/conference/osdi16/osdi16-abadi.pdf",
+    "authors": "",
+    "abstract": "TensorFlow is a machine learning system that operates at large scale and in heterogeneous environments. Tensor-Flow uses dataflow graphs to represent computation, shared state, and the operations that mutate that state. It maps the nodes of a dataflow graph across many machines in a cluster, and within a machine across multiple computational devices, including multicore CPUs, general-purpose GPUs, and custom-designed ASICs known as Tensor Processing Units (TPUs). This architecture gives flexibility to the application developer: whereas in previous parameter server designs the management of shared state is built into the system, TensorFlow enables developers to experiment with novel optimizations and training algorithms. TensorFlow supports a variety of applications, with a focus on training and inference on deep neural networks. Several Google services use TensorFlow in production, we have released it as an open-source project, and it has become widely used for machine learning research. In this paper, we describe the TensorFlow dataflow model and demonstrate the compelling performance that TensorFlow achieves for several real-world applications.",
+    "original_metadata": {
+      "domain": "machine learning",
+      "url": "https://www.usenix.org/system/files/conference/osdi16/osdi16-abadi.pdf",
+      "year": "2016",
+      "title": "TensorFlow: a system for large-scale machine learning"
+    },
+    "original_document": "\nTitle:\nTensorFlow: a system for large-scale machine learning\n\nAuthors:\nMartı́n Abadi, Paul Barham, Jianmin Chen, Zhifeng Chen, Andy Davis, Jay B. Dean, Matthieu Devin, Sanjay Ghemawat, Geoffrey Irving, Michael Isard, Manjunath Kudlur, Josh Levenberg, Rajat Monga, Sherry Moore, Derek G. Murray, Benoit Steiner, Paul A. Tucker, Vijay Vasudevan, Pete Warden, Martin Wicke, Yuan Yu, Xiaoqiang Zheng\n\nDomain:\nmachine learning\n\nYear:\n2016\n\nAbstract:\nTensorFlow is a machine learning system that operates at large scale and in heterogeneous environments. Tensor-Flow uses dataflow graphs to represent computation, shared state, and the operations that mutate that state. It maps the nodes of a dataflow graph across many machines in a cluster, and within a machine across multiple computational devices, including multicore CPUs, general-purpose GPUs, and custom-designed ASICs known as Tensor Processing Units (TPUs). This architecture gives flexibility to the application developer: whereas in previous parameter server designs the management of shared state is built into the system, TensorFlow enables developers to experiment with novel optimizations and training algorithms. TensorFlow supports a variety of applications, with a focus on training and inference on deep neural networks. Several Google services use TensorFlow in production, we have released it as an open-source project, and it has become widely used for machine learning research. In this paper, we describe the TensorFlow dataflow model and demonstrate the compelling performance that TensorFlow achieves for several real-world applications.\n"
+  },
+  {
+    "id": "https:__openalex.org_W2271840356",
+    "type": "project",
+    "title": "TensorFlow: Large-Scale Machine Learning on Heterogeneous Distributed Systems",
+    "year": "2016",
+    "domain": "machine learning",
+    "url": "http://arxiv.org/abs/1603.04467",
+    "authors": "",
+    "abstract": "TensorFlow is an interface for expressing machine learning algorithms, and an implementation for executing such algorithms. A computation expressed using TensorFlow can be executed with little or no change on a wide variety of heterogeneous systems, ranging from mobile devices such as phones and tablets up to large-scale distributed systems of hundreds of machines and thousands of computational devices such as GPU cards. The system is flexible and can be used to express a wide variety of algorithms, including training and inference algorithms for deep neural network models, and it has been used for conducting research and for deploying machine learning systems into production across more than a dozen areas of computer science and other fields, including speech recognition, computer vision, robotics, information retrieval, natural language processing, geographic information extraction, and computational drug discovery. This paper describes the TensorFlow interface and an implementation of that interface that we have built at Google. The TensorFlow API and a reference implementation were released as an open-source package under the Apache 2.0 license in November, 2015 and are available at www.tensorflow.org.",
+    "original_metadata": {
+      "domain": "machine learning",
+      "title": "TensorFlow: Large-Scale Machine Learning on Heterogeneous Distributed Systems",
+      "url": "http://arxiv.org/abs/1603.04467",
+      "year": "2016"
+    },
+    "original_document": "\nTitle:\nTensorFlow: Large-Scale Machine Learning on Heterogeneous Distributed Systems\n\nAuthors:\nMartı́n Abadi, Ashish Agarwal, Paul Barham, Eugene Brevdo, Zhifeng Chen, Craig Citro, Gregory S. Corrado, Andy Davis, Jay B. Dean, Matthieu Devin, Sanjay Ghemawat, Ian Goodfellow, Andrew Harp, Geoffrey Irving, Michael Isard, Yangqing Jia, Rafał Józefowicz, Łukasz Kaiser, Manjunath Kudlur, Josh Levenberg, Dan Mané, Rajat Monga, Sherry Moore, Derek G. Murray, Chris Olah, Mike Schuster, Jonathon Shlens, Benoit Steiner, Ilya Sutskever, Kunal Talwar, Paul A. Tucker, Vincent Vanhoucke, Vijay Vasudevan, Fernanda Viégas, Oriol Vinyals, Pete Warden, Martin Wattenberg, Martin Wicke, Yuan Yu, Xiaoqiang Zheng\n\nDomain:\nmachine learning\n\nYear:\n2016\n\nAbstract:\nTensorFlow is an interface for expressing machine learning algorithms, and an implementation for executing such algorithms. A computation expressed using TensorFlow can be executed with little or no change on a wide variety of heterogeneous systems, ranging from mobile devices such as phones and tablets up to large-scale distributed systems of hundreds of machines and thousands of computational devices such as GPU cards. The system is flexible and can be used to express a wide variety of algorithms, including training and inference algorithms for deep neural network models, and it has been used for conducting research and for deploying machine learning systems into production across more than a dozen areas of computer science and other fields, including speech recognition, computer vision, robotics, information retrieval, natural language processing, geographic information extraction, and computational drug discovery. This paper describes the TensorFlow interface and an implementation of that interface that we have built at Google. The TensorFlow API and a reference implementation were released as an open-source package under the Apache 2.0 license in November, 2015 and are available at www.tensorflow.org.\n"
+  },
+  {
+    "id": "https:__openalex.org_W2031213082",
+    "type": "project",
+    "title": "Natural language processing",
+    "year": "2003",
+    "domain": "natural language processing",
+    "url": "https://doi.org/10.1002/aris.1440370103",
+    "authors": "",
+    "abstract": "Previous ARIST chapters (Haas, 1996;Warner, 1987) described a number of theoretical developments that have influenced research in NLP.The most recent theoretical developments can be grouped into four classes: (i) statistical and corpus-based methods in NLP, (ii) recent efforts to use WordNet for NLP research, (iii) the resurgence of interest in finite-state and other computationally lean approaches to NLP, and (iv) the initiation of collaborative projects to create large grammar and NLP tools.Statistical methods are used in NLP for a number of purposes, e.g., for word sense disambiguation, for generating grammars and parsing, for determining stylistic evidences of authors and speakers, and so on.Charniak (1995) points out that 90% accuracy can be obtained in assigning part-of-speech tag to a word by applying simple statistical measures.Jelinek (1999) is a widely cited source on the use of statistical methods in NLP, especially in speech processing.Rosenfield (2000) reviews statistical language models for speech processing and argues for a Bayesian approach to the integration of linguistic theories of data.Mihalcea & Moldovan (1999) mention that although thus far statistical approaches have been considered the best for word sense disambiguation, they are useful only in a small set of texts.They propose the use of WordNet to improve the results of statistical analyses of natural language texts.WordNet is an online lexical reference system developed at Princeton University.This is an excellent NLP tool containing English nouns, verbs, adjectives and adverbs organized into synonym sets, each representing one underlying lexical concept.Details of WordNet is available in Fellbaum ( 1998) and on the web (http://www.cogsci.princeton.edu/~wn/).WordNet is now used in a number of NLP research and applications.One of the major applications of WordNet in NLP has been in Europe with the formation EuroWordNet in 1996.EuroWordNet is a multilingual database with WordNets for several European languages including Dutch, Italian, Spanish, German, French, Czech and Estonian, structured in the same way as the WordNet for English (http://www.hum.uva.nl/~ewn/).The finite-state automation is the mathematical device used to implement regular expressions -the standard notation for characterizing text sequences.Variations of automata such as finite-state transducers, Hidden Markov Models, and n-gram grammars are important components of speech recognition and speech synthesis, spell-checking, and information extraction which are the important applications of NLP.Different applications of the Finite State methods in NLP have been discussed by Jurafsky & Martin (2000), Kornai (1999) and Roche & Shabes (1997).The work of NLP researchers has been greatly facilitated by the availability of large-scale grammar for parsing and generation.Researchers can get access to large-scale grammars and tools through several websites, for example Lingo",
+    "original_metadata": {
+      "domain": "natural language processing",
+      "title": "Natural language processing",
+      "url": "https://doi.org/10.1002/aris.1440370103",
+      "year": "2003"
+    },
+    "original_document": "\nTitle:\nNatural language processing\n\nAuthors:\nGobinda Chowdhury\n\nDomain:\nnatural language processing\n\nYear:\n2003\n\nAbstract:\nPrevious ARIST chapters (Haas, 1996;Warner, 1987) described a number of theoretical developments that have influenced research in NLP.The most recent theoretical developments can be grouped into four classes: (i) statistical and corpus-based methods in NLP, (ii) recent efforts to use WordNet for NLP research, (iii) the resurgence of interest in finite-state and other computationally lean approaches to NLP, and (iv) the initiation of collaborative projects to create large grammar and NLP tools.Statistical methods are used in NLP for a number of purposes, e.g., for word sense disambiguation, for generating grammars and parsing, for determining stylistic evidences of authors and speakers, and so on.Charniak (1995) points out that 90% accuracy can be obtained in assigning part-of-speech tag to a word by applying simple statistical measures.Jelinek (1999) is a widely cited source on the use of statistical methods in NLP, especially in speech processing.Rosenfield (2000) reviews statistical language models for speech processing and argues for a Bayesian approach to the integration of linguistic theories of data.Mihalcea & Moldovan (1999) mention that although thus far statistical approaches have been considered the best for word sense disambiguation, they are useful only in a small set of texts.They propose the use of WordNet to improve the results of statistical analyses of natural language texts.WordNet is an online lexical reference system developed at Princeton University.This is an excellent NLP tool containing English nouns, verbs, adjectives and adverbs organized into synonym sets, each representing one underlying lexical concept.Details of WordNet is available in Fellbaum ( 1998) and on the web (http://www.cogsci.princeton.edu/~wn/).WordNet is now used in a number of NLP research and applications.One of the major applications of WordNet in NLP has been in Europe with the formation EuroWordNet in 1996.EuroWordNet is a multilingual database with WordNets for several European languages including Dutch, Italian, Spanish, German, French, Czech and Estonian, structured in the same way as the WordNet for English (http://www.hum.uva.nl/~ewn/).The finite-state automation is the mathematical device used to implement regular expressions -the standard notation for characterizing text sequences.Variations of automata such as finite-state transducers, Hidden Markov Models, and n-gram grammars are important components of speech recognition and speech synthesis, spell-checking, and information extraction which are the important applications of NLP.Different applications of the Finite State methods in NLP have been discussed by Jurafsky & Martin (2000), Kornai (1999) and Roche & Shabes (1997).The work of NLP researchers has been greatly facilitated by the availability of large-scale grammar for parsing and generation.Researchers can get access to large-scale grammars and tools through several websites, for example Lingo\n"
+  },
+  {
+    "id": "https:__openalex.org_W2611684114",
+    "type": "project",
+    "title": "Computer Vision",
+    "year": "2001",
+    "domain": "computer vision",
+    "url": "https://dl.acm.org/citation.cfm?id=558008",
+    "authors": "",
+    "abstract": "From the Publisher:\r\nComputer Vision presents the necessary theory and techniques for students and practitioners who will work in fields where significant information must be extracted automatically from images. It will be a useful resource automatically from images. It will be a useful resource book for professionals and a core text for both undergraduate and beginning graduate computer vision and imaging courses.\r\n\r\nFeatures\r\n\r\n\r\nTopics include image databases an virtual and augmented reality in addition to classical topics.\r\nOffers a complete view of two real-world systems that use computer vision.\r\nContains applications from industry, medicine, land use, multimedia, and computer graphics.\r\nIncludes over 250 exercises and programming projects, 48 separately defined algorithms, and 360 figures.\r\nThe companion website features include image archive, sample",
+    "original_metadata": {
+      "url": "https://dl.acm.org/citation.cfm?id=558008",
+      "domain": "computer vision",
+      "year": "2001",
+      "title": "Computer Vision"
+    },
+    "original_document": "\nTitle:\nComputer Vision\n\nAuthors:\nGeorge Stockman, Linda G. Shapiro\n\nDomain:\ncomputer vision\n\nYear:\n2001\n\nAbstract:\nFrom the Publisher:\r\nComputer Vision presents the necessary theory and techniques for students and practitioners who will work in fields where significant information must be extracted automatically from images. It will be a useful resource automatically from images. It will be a useful resource book for professionals and a core text for both undergraduate and beginning graduate computer vision and imaging courses.\r\n\r\nFeatures\r\n\r\n\r\nTopics include image databases an virtual and augmented reality in addition to classical topics.\r\nOffers a complete view of two real-world systems that use computer vision.\r\nContains applications from industry, medicine, land use, multimedia, and computer graphics.\r\nIncludes over 250 exercises and programming projects, 48 separately defined algorithms, and 360 figures.\r\nThe companion website features include image archive, sample\n"
+  },
+  {
+    "id": "https:__openalex.org_W1555614281",
+    "type": "project",
+    "title": "Introductory Techniques for 3-D Computer Vision",
+    "year": "1998",
+    "domain": "computer vision",
+    "url": "https://ci.nii.ac.jp/ncid/BA37001059",
+    "authors": "",
+    "abstract": "From the Publisher:\r\nFEATURES:\r\n\r\n\r\nProvides a guide to well-tested theory and algorithms including solutions of problems encountered in modern computer vision.\r\nContains many practical hints highlighted in the book.\r\nDevelops two parallel tracks in the presentation, showing how fundamental problems are solved using both intensity and range images, the most popular types of images used today.\r\nEach chapter contains notes on the literature, review questions, numerical exercises, and projects.\r\nProvides an Internet list for accessing links to test images, demos, archives and additional learning material.",
+    "original_metadata": {
+      "domain": "computer vision",
+      "year": "1998",
+      "title": "Introductory Techniques for 3-D Computer Vision",
+      "url": "https://ci.nii.ac.jp/ncid/BA37001059"
+    },
+    "original_document": "\nTitle:\nIntroductory Techniques for 3-D Computer Vision\n\nAuthors:\nEmanuele Trucco, Alessandro Verri\n\nDomain:\ncomputer vision\n\nYear:\n1998\n\nAbstract:\nFrom the Publisher:\r\nFEATURES:\r\n\r\n\r\nProvides a guide to well-tested theory and algorithms including solutions of problems encountered in modern computer vision.\r\nContains many practical hints highlighted in the book.\r\nDevelops two parallel tracks in the presentation, showing how fundamental problems are solved using both intensity and range images, the most popular types of images used today.\r\nEach chapter contains notes on the literature, review questions, numerical exercises, and projects.\r\nProvides an Internet list for accessing links to test images, demos, archives and additional learning material.\n"
+  },
+  {
+    "id": "https:__openalex.org_W2028310195",
+    "type": "project",
+    "title": "Three-dimensional computer vision: a geometric viewpoint",
+    "year": "1994",
+    "domain": "computer vision",
+    "url": "https://doi.org/10.5860/choice.32-0357",
+    "authors": "",
+    "abstract": "Projective geometry modelling and calibrating cameras edge detection representing geometric primitives and their uncertainty stereo vision determining discrete motion from points and lines tracking tokens over time motion fields of curves interpolating and approximating three-dimensional data recognizing and locating objects and places answers to problems. Appendices: constrained optimization some results from algebraic geometry differential geometry.",
+    "original_metadata": {
+      "title": "Three-dimensional computer vision: a geometric viewpoint",
+      "domain": "computer vision",
+      "year": "1994",
+      "url": "https://doi.org/10.5860/choice.32-0357"
+    },
+    "original_document": "\nTitle:\nThree-dimensional computer vision: a geometric viewpoint\n\nAuthors:\n\n\nDomain:\ncomputer vision\n\nYear:\n1994\n\nAbstract:\nProjective geometry modelling and calibrating cameras edge detection representing geometric primitives and their uncertainty stereo vision determining discrete motion from points and lines tracking tokens over time motion fields of curves interpolating and approximating three-dimensional data recognizing and locating objects and places answers to problems. Appendices: constrained optimization some results from algebraic geometry differential geometry.\n"
+  },
+  {
+    "id": "https:__openalex.org_W1564419782",
+    "type": "project",
+    "title": "Computer and Robot Vision",
+    "year": "1991",
+    "domain": "computer vision",
+    "url": "http://cds.cern.ch/record/338554",
+    "authors": "",
+    "abstract": "From the Publisher:\r\nThis two-volume set is an authoritative, comprehensive, modern work on computer vision that covers all of the different areas of vision with a balanced and unified approach. The discussion in Volume I focuses on image in, and image out or feature set out. Volume II covers the higher level techniques of illumination, perspective projection, analytical photogrammetry, motion, image matching, consistent labeling, model matching, and knowledge-based vision systems.",
+    "original_metadata": {
+      "title": "Computer and Robot Vision",
+      "domain": "computer vision",
+      "url": "http://cds.cern.ch/record/338554",
+      "year": "1991"
+    },
+    "original_document": "\nTitle:\nComputer and Robot Vision\n\nAuthors:\nRobert M. Haralock, Linda G. Shapiro\n\nDomain:\ncomputer vision\n\nYear:\n1991\n\nAbstract:\nFrom the Publisher:\r\nThis two-volume set is an authoritative, comprehensive, modern work on computer vision that covers all of the different areas of vision with a balanced and unified approach. The discussion in Volume I focuses on image in, and image out or feature set out. Volume II covers the higher level techniques of illumination, perspective projection, analytical photogrammetry, motion, image matching, consistent labeling, model matching, and knowledge-based vision systems.\n"
+  }
+]
