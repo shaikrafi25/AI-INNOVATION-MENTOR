@@ -70,7 +70,11 @@ export const Header: React.FC = () => {
 
             <div className="status-badge">
               <Sparkles size={14} color="#38bdf8" />
-              <span>Gemini LLM • ChromaDB RAG</span>
+              <span>
+                {health?.gemini_configured
+                  ? 'Gemini Ready • Knowledge Base'
+                  : 'Knowledge-Base Mode • Local Index'}
+              </span>
             </div>
 
             <button

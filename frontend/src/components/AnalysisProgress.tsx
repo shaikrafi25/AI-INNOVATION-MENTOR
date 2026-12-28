@@ -38,6 +38,13 @@ export const AnalysisProgress: React.FC = () => {
         <p>
           Executing grounded knowledge retrieval, multi-factor complexity scoring, and dynamic roadmap synthesis.
         </p>
+        <div
+          className="loading-shimmer-track"
+          role="progressbar"
+          aria-label="Analysis in progress"
+        >
+          <div className="loading-shimmer-bar" />
+        </div>
       </div>
 
       <div className="progress-grid">

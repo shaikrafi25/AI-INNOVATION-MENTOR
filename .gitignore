@@ -1,29 +1,61 @@
 # Environment & secrets
 .env
+.env.*
+!.env.example
 *.env.local
+*.pem
+*.key
+*.crt
+credentials.json
+secrets.json
 
 # Python
 venv/
 .venv/
+env/
 __pycache__/
-*.py[oc]
+*.py[ocd]
+*.pyd
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 *.egg-info/
+.coverage
+htmlcov/
 
 # Frontend / Node
 node_modules/
+frontend/node_modules/
 frontend/dist/
 dist/
 dist-ssr/
+coverage/
+.vitest/
+.nyc_output/
+*.tsbuildinfo
 
-# Local vector stores & generated files
+# Logs & temporary files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+tmp/
+
+# Local vector stores, runtime uploads & generated files
 backend_project/chroma_db/
 backend_project/chroma_db_backup/
 backend_project/data/chroma_db/
 backend_project/output/
+data/approved_resources.json
 
-# IDE & OS
+# IDE, OS & platform metadata
 .vscode/
 .idea/
+.aistudio/
+*.sw?
 .DS_Store
 Thumbs.db
+

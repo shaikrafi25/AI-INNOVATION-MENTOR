@@ -117,9 +117,9 @@ export const ComplexityCard: React.FC<ComplexityCardProps> = ({ complexity }) =>
         <h3 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '1rem', color: 'var(--text-main)' }}>
           Six Weighted Complexity Dimensions
         </h3>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1rem' }}>
+        <div className="stagger-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1rem' }}>
           {factors.map((f: { factor: string; score: number; weight: number; reason?: string }, idx: number) => (
-            <div key={idx} style={{ background: 'var(--bg-card-subtle)', padding: '1rem', borderRadius: 'var(--radius-md)', border: '1px solid var(--border-light)' }}>
+            <div key={idx} className="card-interactive" style={{ background: 'var(--bg-card-subtle)', padding: '1rem', borderRadius: 'var(--radius-md)', border: '1px solid var(--border-light)' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.4rem' }}>
                 <span style={{ fontSize: '0.9rem', fontWeight: 700, color: 'var(--text-main)' }}>
                   {f.factor}
@@ -152,7 +152,7 @@ export const ComplexityCard: React.FC<ComplexityCardProps> = ({ complexity }) =>
       {/* Challenges & Assumptions Grid */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem' }}>
         {complexity.key_challenges && complexity.key_challenges.length > 0 && (
-          <div style={{ background: '#fffbeb', border: '1px solid #fde68a', borderRadius: 'var(--radius-md)', padding: '1.25rem' }}>
+          <div className="card-interactive" style={{ background: '#fffbeb', border: '1px solid #fde68a', borderRadius: 'var(--radius-md)', padding: '1.25rem' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem', color: '#b45309' }}>
               <AlertTriangle size={18} />
               <h4 style={{ fontSize: '0.95rem', fontWeight: 700 }}>Key Challenges & Bottlenecks</h4>
@@ -166,7 +166,7 @@ export const ComplexityCard: React.FC<ComplexityCardProps> = ({ complexity }) =>
         )}
 
         {complexity.assumptions && complexity.assumptions.length > 0 && (
-          <div style={{ background: 'var(--bg-card-subtle)', border: '1px solid var(--border-light)', borderRadius: 'var(--radius-md)', padding: '1.25rem' }}>
+          <div className="card-interactive" style={{ background: 'var(--bg-card-subtle)', border: '1px solid var(--border-light)', borderRadius: 'var(--radius-md)', padding: '1.25rem' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem', color: 'var(--text-main)' }}>
               <CheckSquare size={18} color="var(--accent-blue)" />
               <h4 style={{ fontSize: '0.95rem', fontWeight: 700 }}>Architectural Assumptions</h4>

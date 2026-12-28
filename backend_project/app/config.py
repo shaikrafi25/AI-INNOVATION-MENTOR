@@ -1,11 +1,13 @@
 import logging
+import secrets
+from pathlib import Path
 from typing import List, Union
 from pydantic import field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 logger = logging.getLogger("app.config")
 
-_DEFAULT_JWT_SECRET = "super-secret-jwt-key-change-in-production-ai-mentor"
+_BACKEND_DIR = Path(__file__).resolve().parent.parent
 
 
 class Settings(BaseSettings):
@@ -26,7 +28,7 @@ class Settings(BaseSettings):
     # ===========================
     # JWT Settings
     # ===========================
-    JWT_SECRET_KEY: str = _DEFAULT_JWT_SECRET
+    JWT_SECRET_KEY: str = ""
     JWT_ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 60 * 24  # 24 hours
 
@@ -57,7 +59,7 @@ class Settings(BaseSettings):
         return v
 
     model_config = SettingsConfigDict(
-        env_file=".env",
+        env_file=str(_BACKEND_DIR / ".env"),
         env_file_encoding="utf-8",
         case_sensitive=True,
         extra="ignore",
@@ -66,7 +68,13 @@ class Settings(BaseSettings):
 
 settings = Settings()
 
-if settings.JWT_SECRET_KEY == _DEFAULT_JWT_SECRET:
+if not settings.JWT_SECRET_KEY or not settings.JWT_SECRET_KEY.strip():
+    settings.JWT_SECRET_KEY = secrets.token_urlsafe(32)
     logger.warning(
-        "Using default JWT_SECRET_KEY. Set a strong random secret in .env before deploying."
+        "JWT_SECRET_KEY is not configured. Using an ephemeral in-memory key for this process; set a strong random secret in backend_project/.env before deploying."
+    )
+
+if not settings.GEMINI_API_KEY or not settings.GEMINI_API_KEY.strip():
+    logger.warning(
+        "GEMINI_API_KEY is not configured. Add it to backend_project/.env or deployment secrets to enable Gemini synthesis."
     )

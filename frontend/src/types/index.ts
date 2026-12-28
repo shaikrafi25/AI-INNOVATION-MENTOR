@@ -63,8 +63,11 @@ export interface Complexity {
   effort_weeks?: string
   estimated_effort?: {
     weeks?: string
+    estimated_weeks?: string
     min_hours?: number
     max_hours?: number
+    unit?: string
+    basis?: string
   }
   factors?: ComplexityFactor[]
   key_challenges?: string[]
@@ -141,11 +144,24 @@ export interface AnalysisSummary {
   innovation_highlights?: string[]
   recommended_models?: string[]
   recommended_datasets?: any[]
-  research_guidance?: string[]
+  research_guidance?: Array<
+    | string
+    | {
+        paper: string
+        paper_id?: string
+        year?: string | number
+        domain?: string
+        url?: string
+        relevance?: string
+        type?: string
+      }
+  >
   risk_analysis?: string[]
   improvements?: string[]
   final_recommendation?: string
   status?: string
+  llm_enabled?: boolean
+  llm_notice?: string
 }
 
 export interface ProjectAnalysisData {
@@ -186,4 +202,127 @@ export interface BackendHealth {
   status: string
   version: string
   database_connected: boolean
+  storage_mode?: string
+  gemini_configured?: boolean
+  gemini_model?: string
+  knowledge_base_records?: {
+    papers: number
+    datasets: number
+    algorithms: number
+    projects: number
+  }
+}
+
+export type ResourceType =
+  | 'paper'
+  | 'dataset'
+  | 'algorithm'
+  | 'technology'
+  | 'repository'
+  | 'documentation'
+
+export interface ResourceQuantityRow {
+  category: string
+  recommended_quantity: string
+  min: number
+  max: number
+  priority: string
+}
+
+export interface ResourceAdditionalItem {
+  name: string
+  category: string
+  purpose: string
+  priority: string
+  source: string
+}
+
+export interface ResourceRequirementReport {
+  project_title: string
+  domain: string
+  complexity_level: string
+  complexity_score: number
+  summary_table: ResourceQuantityRow[]
+  recommended_counts: {
+    papers: number
+    datasets: number
+    algorithms: number
+    technologies: number
+    additional_tools: number
+    total: number
+  }
+  missing_gaps: string[]
+  papers: Array<Record<string, any>>
+  datasets: Array<Record<string, any>>
+  algorithms: Array<Record<string, any>>
+  technologies: Array<Record<string, any>>
+  additional_resources: ResourceAdditionalItem[]
+  approved_resources_count: number
+  prompt_question: string
+  supported_inputs: string[]
+}
+
+export interface ResourceSubmission {
+  resource_type: ResourceType
+  title: string
+  domain: string
+  url?: string
+  doi?: string
+  authors?: string
+  year?: string
+  license?: string
+  description?: string
+  filename?: string
+  file_size_bytes?: number
+  row_count?: number
+  columns?: string[]
+  project_title?: string
+  project_description?: string
+}
+
+export interface ResourceValidationResult {
+  validation_status: 'verified_ready' | 'duplicate' | 'needs_review' | 'rejected'
+  can_approve: boolean
+  requires_explicit_approval: boolean
+  normalized: {
+    resource_type: ResourceType
+    collection: string
+    title: string
+    domain: string
+    url: string
+    doi: string
+    authors: string
+    year: string
+    license: string
+    description: string
+    filename: string
+    file_size_bytes?: number
+    format: string
+    row_count?: number
+    columns: string[]
+    project_title: string
+  }
+  checks: Array<{ check: string; status: 'pass' | 'warn' | 'fail'; detail: string }>
+  duplicate_check: { isDuplicate: boolean; matchReason?: string; existingId?: string; existingTitle?: string }
+  missing_fields: string[]
+  relevance_score: number
+  licensing_note: string
+}
+
+export interface ApprovedResourceRecord {
+  id: string
+  resource_type: ResourceType
+  collection: string
+  title: string
+  domain: string
+  url?: string
+  doi?: string
+  authors?: string
+  year?: string | number
+  license?: string
+  description?: string
+  filename?: string
+  format?: string
+  approved_at: string
+  source: string
 }

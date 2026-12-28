@@ -45,6 +45,7 @@ export const ReportDownloads: React.FC<ReportDownloadsProps> = ({ data }) => {
 
         {statusMessage && (
           <div
+            className="toast-fade"
             style={{
               margin: '1.25rem auto 0',
               padding: '0.75rem 1.25rem',
@@ -131,7 +132,7 @@ export const ReportDownloads: React.FC<ReportDownloadsProps> = ({ data }) => {
         </div>
 
         <div style={{ marginTop: '1.25rem', fontSize: '0.75rem', color: '#64748b' }}>
-          * Deterministically generated via ReportLab Platypus (PDF), python-docx (DOCX), and python-pptx (PPTX).
+          * Deterministically generated via pdfkit (PDF), docx (DOCX), and pptxgenjs (PPTX).
         </div>
       </div>
     </section>

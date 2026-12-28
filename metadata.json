@@ -1,0 +1,8 @@
+{
+  "name": "AI Innovation Mentor",
+  "description": "Domain identification, grounded research paper and dataset retrieval, algorithm recommendations, 6-factor complexity estimation, dynamic dependency roadmaps, and PDF/DOCX/PPTX report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

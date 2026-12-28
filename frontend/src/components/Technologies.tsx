@@ -23,13 +23,14 @@ export const Technologies: React.FC<TechnologiesProps> = ({ technologies }) => {
           <p style={{ fontWeight: 600 }}>No technology recommendations were returned.</p>
         </div>
       ) : (
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.25rem' }}>
+        <div className="stagger-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.25rem' }}>
           {technologies.map((tech, idx) => {
             const isKB = tech.source === 'knowledge_base'
 
             return (
               <div
                 key={idx}
+                className="card-interactive"
                 style={{
                   background: 'var(--bg-card-subtle)',
                   border: '1px solid var(--border-light)',

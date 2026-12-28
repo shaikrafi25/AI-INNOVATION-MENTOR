@@ -1,6 +1,7 @@
 import React from 'react'
 import { BookOpen, ExternalLink, Calendar, User, CheckCircle2 } from 'lucide-react'
 import type { Paper } from '../types'
+import { safeHttpUrl } from '../services/api'
 
 interface ResearchPapersProps {
   papers: Paper[]
@@ -84,9 +85,9 @@ export const ResearchPapers: React.FC<ResearchPapersProps> = ({ papers, retrieva
                       )}
                     </td>
                     <td>
-                      {paper.url ? (
+                      {safeHttpUrl(paper.url) ? (
                         <a
-                          href={paper.url}
+                          href={safeHttpUrl(paper.url)!}
                           target="_blank"
                           rel="noopener noreferrer"
                           style={{

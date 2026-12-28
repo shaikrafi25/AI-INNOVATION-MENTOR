@@ -1,8 +1,25 @@
 // frontend/src/services/api.ts
 
-import type { ApiResponse, BackendHealth, ProjectAnalysisData } from '../types'
+import type {
+  ApiResponse,
+  ApprovedResourceRecord,
+  BackendHealth,
+  ProjectAnalysisData,
+  ResourceRequirementReport,
+  ResourceSubmission,
+  ResourceValidationResult,
+} from '../types'
 
-const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:8000').replace(/\/$/, '')
+function resolveApiBaseUrl(): string {
+  const configured = (import.meta.env.VITE_API_BASE_URL || '').trim().replace(/\/$/, '')
+  // In single-process Node/Vite mode, ignore stale local port 8000 backend URLs from env
+  if (!configured || /^https?:\/\/(127\.0\.0\.1|localhost):8000$/i.test(configured)) {
+    return ''
+  }
+  return configured
+}
+
+const API_BASE_URL = resolveApiBaseUrl()
 const API_V1 = `${API_BASE_URL}/api/v1`
 
 export class ApiError extends Error {
@@ -17,6 +34,18 @@ export class ApiError extends Error {
   }
 }
 
+export function safeHttpUrl(url?: string | null): string | null {
+  if (!url || typeof url !== 'string') return null
+  const trimmed = url.trim()
+  if (!trimmed) return null
+  try {
+    const parsed = new URL(trimmed)
+    return parsed.protocol === 'http:' || parsed.protocol === 'https:' ? parsed.toString() : null
+  } catch {
+    return null
+  }
+}
+
 export function normalizeErrorMessage(error: any): string {
   if (error instanceof ApiError) {
     if (error.statusCode === 429) {
@@ -27,6 +56,9 @@ export function normalizeErrorMessage(error: any): string {
     }
     if (error.statusCode === 404) {
       return 'Requested project or report could not be found.'
+    }
+    if (error.statusCode === 503 || error.statusCode === 403) {
+      return error.message || 'AI service configuration is required. Please check Settings > Secrets.'
     }
     if (error.statusCode >= 500) {
       return 'Backend analysis failure. Please retry your request.'
@@ -273,5 +305,73 @@ export const api = {
       if (err instanceof ApiError) throw err
       throw new ApiError('Unable to connect to the AI Innovation Mentor backend.', 0, err)
     }
-  }
+  },
+
+  /**
+   * Generate a complexity-scaled Project Resource Requirement Report
+   */
+  async getResourceRequirements(projectOrId: ProjectAnalysisData | string): Promise<ResourceRequirementReport> {
+    const requestBody = typeof projectOrId === 'string'
+      ? { project_id: projectOrId }
+      : { project_data: projectOrId }
+    const response = await fetch(`${API_V1}/resources/requirements`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(requestBody),
+    })
+    const json: ApiResponse<ResourceRequirementReport> = await response.json()
+    if (!response.ok) {
+      throw new ApiError(json.message || 'Failed to generate resource requirements.', response.status)
+    }
+    return json.data
+  },
+
+  /**
+   * Validate a user-provided resource WITHOUT modifying the knowledge base
+   */
+  async validateResource(submission: ResourceSubmission): Promise<ResourceValidationResult> {
+    const response = await fetch(`${API_V1}/resources/validate`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(submission),
+    })
+    const json: ApiResponse<ResourceValidationResult> = await response.json()
+    if (!response.ok) {
+      throw new ApiError(json.message || 'Failed to validate resource.', response.status)
+    }
+    return json.data
+  },
+
+  /**
+   * Explicitly approve and index a validated resource into the knowledge base
+   */
+  async approveResource(
+    submission: ResourceSubmission
+  ): Promise<{ record: ApprovedResourceRecord; retrieval_verified: boolean; validation: ResourceValidationResult }> {
+    const response = await fetch(`${API_V1}/resources/approve`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({ ...submission, explicit_approval: true }),
+    })
+    const json = await response.json()
+    if (!response.ok) {
+      throw new ApiError(json.message || 'Failed to approve and index resource.', response.status)
+    }
+    return json.data
+  },
+
+  /**
+   * Fetch all user-approved indexed resources
+   */
+  async getApprovedResources(): Promise<{ records: ApprovedResourceRecord[]; counts: Record<string, number> }> {
+    const response = await fetch(`${API_V1}/resources/approved`, {
+      method: 'GET',
+      headers: { 'Accept': 'application/json' },
+    })
+    const json = await response.json()
+    if (!response.ok) {
+      throw new ApiError(json.message || 'Failed to load approved resources.', response.status)
+    }
+    return json.data
+  },
 }

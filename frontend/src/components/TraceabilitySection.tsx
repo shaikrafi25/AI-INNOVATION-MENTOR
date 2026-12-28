@@ -1,5 +1,5 @@
-import React from 'react'
-import { ShieldCheck, FileCheck } from 'lucide-react'
+import React, { useEffect, useRef, useState } from 'react'
+import { ShieldCheck, FileCheck, Copy, Check } from 'lucide-react'
 import type { ProjectAnalysisData } from '../types'
 
 interface TraceabilitySectionProps {
@@ -7,10 +7,36 @@ interface TraceabilitySectionProps {
 }
 
 export const TraceabilitySection: React.FC<TraceabilitySectionProps> = ({ data }) => {
+  const [copied, setCopied] = useState(false)
+  const timerRef = useRef<number | null>(null)
   const trace = data.traceability || {}
   const paperIds = trace.paper_ids || data.papers?.map((p) => p.paper_id).filter(Boolean) || []
   const datasetIds = trace.dataset_ids || data.datasets?.map((d) => d.dataset_id || d.id).filter(Boolean) || []
   const algoIds = trace.algorithm_ids || data.algorithms?.map((a) => a.algorithm_id || a.id).filter(Boolean) || []
+
+  useEffect(() => {
+    return () => {
+      if (timerRef.current !== null) window.clearTimeout(timerRef.current)
+    }
+  }, [])
+
+  const handleCopyIds = async () => {
+    const summary = [
+      `Domain: ${trace.domain || data.domain}`,
+      `Paper IDs (${paperIds.length}): ${paperIds.length > 0 ? paperIds.join(', ') : 'None'}`,
+      `Dataset IDs (${datasetIds.length}): ${datasetIds.length > 0 ? datasetIds.join(', ') : 'None'}`,
+      `Algorithm IDs (${algoIds.length}): ${algoIds.length > 0 ? algoIds.join(', ') : 'Implementation Reasoning'}`,
+    ].join('\n')
+
+    try {
+      await navigator.clipboard?.writeText(summary)
+      setCopied(true)
+      if (timerRef.current !== null) window.clearTimeout(timerRef.current)
+      timerRef.current = window.setTimeout(() => setCopied(false), 2000)
+    } catch {
+      // Clipboard API may be blocked in restricted iframe contexts
+    }
+  }
 
   return (
     <section className="card" id="traceability">
@@ -25,10 +51,21 @@ export const TraceabilitySection: React.FC<TraceabilitySectionProps> = ({ data }
       </div>
 
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem', marginBottom: '1.5rem' }}>
-        <div style={{ background: 'var(--bg-card-subtle)', border: '1px solid var(--border-light)', borderRadius: 'var(--radius-md)', padding: '1.25rem' }}>
-          <h3 style={{ fontSize: '0.95rem', fontWeight: 700, color: 'var(--text-main)', marginBottom: '0.75rem' }}>
-            Retrieved Knowledge Base Identifiers
-          </h3>
+        <div className="card-interactive" style={{ background: 'var(--bg-card-subtle)', border: '1px solid var(--border-light)', borderRadius: 'var(--radius-md)', padding: '1.25rem' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem' }}>
+            <h3 style={{ fontSize: '0.95rem', fontWeight: 700, color: 'var(--text-main)' }}>
+              Retrieved Knowledge Base Identifiers
+            </h3>
+            <button
+              type="button"
+              className={`copy-chip-btn${copied ? ' copied' : ''}`}
+              onClick={handleCopyIds}
+              aria-label="Copy retrieved knowledge base identifiers"
+            >
+              {copied ? <Check size={13} /> : <Copy size={13} />}
+              <span>{copied ? 'Copied' : 'Copy IDs'}</span>
+            </button>
+          </div>
 
           <div style={{ fontSize: '0.85rem', marginBottom: '0.6rem' }}>
             <strong>Resolved Domain:</strong> {trace.domain || data.domain}
@@ -56,7 +93,7 @@ export const TraceabilitySection: React.FC<TraceabilitySectionProps> = ({ data }
           </div>
         </div>
 
-        <div style={{ background: 'var(--accent-teal-subtle)', border: '1.5px solid #99f6e4', borderRadius: 'var(--radius-md)', padding: '1.25rem' }}>
+        <div className="card-interactive" style={{ background: 'var(--accent-teal-subtle)', border: '1.5px solid #99f6e4', borderRadius: 'var(--radius-md)', padding: '1.25rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', color: 'var(--accent-teal)', marginBottom: '0.5rem' }}>
             <FileCheck size={20} />
             <h3 style={{ fontSize: '1rem', fontWeight: 800 }}>Rigorous Anti-Fabrication Guarantee</h3>

@@ -14,16 +14,20 @@ import { RoadmapTimeline } from './components/RoadmapTimeline'
 import { ValidationStrategy } from './components/ValidationStrategy'
 import { RisksSection } from './components/RisksSection'
 import { TraceabilitySection } from './components/TraceabilitySection'
+import { ResourceRequirementAnalyzer } from './components/ResourceRequirementAnalyzer'
 import { ReportDownloads } from './components/ReportDownloads'
 import { api, normalizeErrorMessage } from './services/api'
 import type { ProjectAnalysisData } from './types'
 import { AlertCircle, RefreshCw } from 'lucide-react'
+import { usePointerMotion } from './hooks/usePointerMotion'
 
 export const App: React.FC = () => {
   const [isAnalyzing, setIsAnalyzing] = useState<boolean>(false)
   const [analysisResult, setAnalysisResult] = useState<ProjectAnalysisData | null>(null)
   const [errorMessage, setErrorMessage] = useState<string | null>(null)
   const [lastPayload, setLastPayload] = useState<{ title?: string; description: string; domain?: string } | null>(null)
+
+  usePointerMotion(analysisResult ? `${analysisResult.project_id || ''}:${analysisResult.title}` : null)
 
   const handleAnalyze = async (payload: { title?: string; description: string; domain?: string }) => {
     setIsAnalyzing(true)
@@ -84,6 +88,31 @@ export const App: React.FC = () => {
           <>
             <Navbar />
 
+            {analysisResult.analysis?.llm_notice && (
+              <div
+                role="status"
+                className="toast-fade"
+                style={{
+                  marginTop: '1.25rem',
+                  padding: '0.85rem 1.15rem',
+                  borderRadius: 'var(--radius-md)',
+                  background: '#fffbeb',
+                  border: '1px solid #fde68a',
+                  color: '#92400e',
+                  display: 'flex',
+                  alignItems: 'flex-start',
+                  gap: '0.65rem',
+                  fontSize: '0.9rem',
+                  lineHeight: 1.5,
+                }}
+              >
+                <AlertCircle size={18} style={{ flexShrink: 0, marginTop: '2px' }} />
+                <div>
+                  <strong>Knowledge-Base Mode:</strong> {analysisResult.analysis.llm_notice}
+                </div>
+              </div>
+            )}
+
             <div style={{ marginTop: '2rem' }}>
               <ProjectOverview data={analysisResult} />
               <ResearchPapers
@@ -112,6 +141,7 @@ export const App: React.FC = () => {
                 }
               />
               <TraceabilitySection data={analysisResult} />
+              <ResourceRequirementAnalyzer data={analysisResult} />
               <ReportDownloads data={analysisResult} />
             </div>
           </>

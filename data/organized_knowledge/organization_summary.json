@@ -1,0 +1,10 @@
+{
+  "total_records": 616,
+  "categories": {
+    "papers": 303,
+    "projects": 40,
+    "datasets": 145,
+    "algorithms": 128
+  },
+  "classification_method": "Existing metadata type/category where available; keyword-based classification for unknown records"
+}

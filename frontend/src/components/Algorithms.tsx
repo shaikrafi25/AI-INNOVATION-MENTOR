@@ -23,7 +23,7 @@ export const Algorithms: React.FC<AlgorithmsProps> = ({ algorithms }) => {
           <p style={{ fontWeight: 600 }}>No algorithm recommendations were returned.</p>
         </div>
       ) : (
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '1.25rem' }}>
+        <div className="stagger-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '1.25rem' }}>
           {algorithms.map((algo, idx) => {
             const isKB = algo.source === 'knowledge_base'
             const applicationsStr = Array.isArray(algo.applications)
@@ -36,6 +36,7 @@ export const Algorithms: React.FC<AlgorithmsProps> = ({ algorithms }) => {
             return (
               <div
                 key={algo.algorithm_id || idx}
+                className="card-interactive"
                 style={{
                   background: '#ffffff',
                   border: `1.5px solid ${isKB ? '#99f6e4' : '#bfdbfe'}`,

@@ -1,6 +1,7 @@
 import React from 'react'
 import { Database, ExternalLink, CheckCircle2, Tag } from 'lucide-react'
 import type { Dataset } from '../types'
+import { safeHttpUrl } from '../services/api'
 
 interface DatasetsProps {
   datasets: Dataset[]
@@ -24,16 +25,17 @@ export const Datasets: React.FC<DatasetsProps> = ({ datasets }) => {
           <span style={{ fontSize: '0.85rem' }}>No matching benchmark dataset was indexed for this domain.</span>
         </div>
       ) : (
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '1.25rem' }}>
+        <div className="stagger-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '1.25rem' }}>
           {datasets.map((dataset, idx) => {
             const name = dataset.name || dataset.title || 'Domain Dataset'
             const id = dataset.dataset_id || dataset.id
             const desc = dataset.description || dataset.reason || 'Benchmark dataset for empirical training and evaluation.'
-            const url = dataset.source_url || dataset.url
+            const url = safeHttpUrl(dataset.source_url || dataset.url)
 
             return (
               <div
                 key={id || idx}
+                className="card-interactive"
                 style={{
                   background: 'var(--bg-card-subtle)',
                   border: '1px solid var(--border-light)',
